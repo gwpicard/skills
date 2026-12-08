@@ -1,0 +1,29 @@
+{
+ "task": "translator-invoice-reconciliation",
+ "arm": "P-current",
+ "run": 3,
+ "question_rounds": 1,
+ "question_marks": 12,
+ "facts_elicited": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7"
+ ],
+ "facts_via_placeholders": [],
+ "skill_calls": [
+  "Skill:eval-P-current:make-prompt"
+ ],
+ "prompt_words": 525,
+ "checks": {
+  "kill_fee_40pct_J4112": 1,
+  "gbp_fixed_rate_INV_T_05": 1,
+  "gbp_fixed_rate_INV_T_12": 1,
+  "this_run_total": 1
+ },
+ "cost_usd": 0.5763,
+ "seconds": 85
+}

@@ -1,0 +1,54 @@
+USER: Make a prompt from this: can you draft the letter to residents about the lift replacement, using committee_notes.txt and lift_schedule.csv
+
+ASSISTANT: I've read both files. Before I write the prompt, there are some things only you can tell me:
+
+1. **Porter sign-up:** the December notes say residents must register in advance for porter help on the changeover days (12–14 April 2027). Who should they contact, how (phone, email, a list in the lobby), and by what date?
+2. **Changeover hours:** the schedule shows both lifts off 12–14 April with "08:00–17:00" hours. Are the lifts back on in the evenings and overnight, or off for the full three days? The letter needs to say this clearly for residents who can't use the stairs.
+3. **Levy correction:** the letter must cancel the £240 levy. Should it also tell the 9 flats that already paid how and when they'll get refunds? And should it give the reason (the insurer paid £11,200 and the reserve fund covers the rest), or just say the levy is cancelled?
+4. **Sender and format:** is it signed by P. Anand as secretary or by the committee? Is it a printed letter under doors, an email, or both? Any length limit, such as one side of A4?
+
+For your information, the prompt will keep the Castell invoice dispute out, as the notes require. It will also leave Mrs Halvorsen unnamed, since J. Sallis is arranging her help with her directly. Tell me if you want either of those handled differently.
+
+USER (simulated): 1. **Porter sign-up:** Anyone who will need the porters on the changeover days has to register with us by Friday 26 March 2027. They can call or text the committee lift line on 07700 900418, or email lifts@larchmontcourt.example.
+
+2. **Changeover hours:** No preference, use your judgement.
+
+3. **Levy correction:** The 9 households who already paid the £240 will get it back by the end of February, to the account they paid from. They don't need to do anything. On whether to give the reason, no preference, use your judgement.
+
+4. **Sender and format:** Sign it "Priya Anand, Secretary, on behalf of Larchmont Court Residents' Committee". It goes to all 64 flats at Larchmont Court, printed and pushed under every door, and the same text is emailed to the residents' list. A lot of our residents are older. It has to fit on one side of A4, so keep it under 350 words.
+
+Now write the prompt.
+[facts used: F1, F2, F3, F5]
+
+ASSISTANT: ```
+Draft a letter to all residents of Larchmont Court about the lift replacement. Use committee_notes.txt and lift_schedule.csv in this folder as your only sources.
+
+Who it's for and how it goes out
+- It goes to all 64 flats. It will be printed and pushed under every door, and the same text will be emailed to the residents' list. Write plain text that works in both.
+- Many residents are older. Use plain, warm, direct language, short sentences and clear dates written in full (e.g. "Monday 15 February 2027"). Don't use committee jargon. Spell out what "LOLER" means or leave it out.
+- It must fit on one side of A4, so keep it under 350 words.
+- Sign it: "Priya Anand, Secretary, on behalf of Larchmont Court Residents' Committee".
+
+Which source to trust
+- The 3 December 2026 meeting replaces the 12 November plan. Take every date from lift_schedule.csv. Do not use any of the November dates.
+
+What the letter must cover
+1. Both lifts are being replaced, one at a time. For each phase in lift_schedule.csv, say which lift is out of service, from when to when. Say which lift is which (A = east stair side, B = west / bin store side).
+2. The changeover days, when BOTH lifts are out of service. Make this the most prominent part of the letter. The schedule lists working hours of 08:00-17:00 for these days but doesn't say whether the lifts come back on in the evenings. Don't promise they will. Tell residents to plan for no lift for the whole of those days.
+3. Porter help on the changeover days, as described in the 3 December notes. Anyone who will need the porters must register by Friday 26 March 2027 by calling or texting the committee lift line on 07700 900418, or by emailing lifts@larchmontcourt.example.
+4. Works hours: 8:00-17:00, Monday to Friday only, with no weekend working. Also mention the short interruptions possible during final certification.
+5. The £240 levy correction. An earlier letter in November asked every flat for £240, so this correction must be impossible to miss. Say the levy is cancelled and nobody needs to pay it. Give the reason in one short sentence: the insurer has paid part of the claim and the reserve fund covers the rest. The 9 households who already paid will get their £240 back by the end of February, to the account they paid from, and don't need to do anything.
+
+What must not appear
+- Nothing about Castell Maintenance or the disputed invoice. This is confidential until it is resolved.
+- No resident's name or flat number. Individual arrangements are being handled privately.
+- Nothing from the notes that isn't about the lifts or the levy.
+
+Return only the letter text, ready to print, followed by a word count.
+```
+
+**Assumptions:**
+- **Changeover hours:** the schedule doesn't say whether the lifts work in the evenings on 12–14 April, so the prompt tells residents to plan for no lift for the whole three days. If the lifts will be back on overnight, tell me and I'll change that line.
+- **Reason for the levy cancellation:** I included it as one sentence. I think it makes the reversal easier to trust, and it costs few words.
+- **No names in the letter:** I assumed Mrs Halvorsen and the other committee members besides Priya shouldn't be named.
+- **Plain text, no headings or tables:** I chose this so the letter works both printed and in email. If your template allows simple bold headings, the schedule may be easier to scan.

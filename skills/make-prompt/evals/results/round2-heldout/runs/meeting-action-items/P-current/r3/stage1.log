@@ -1,0 +1,42 @@
+USER: Make a prompt from this: Pull every action item out of meeting_notes.txt into a table with owner, task and due date (the actual date, not 'Friday' etc), sorted by due date. Leave out anything that was dropped or already done in the meeting, and use whoever ended up owning it.
+
+ASSISTANT: I've read `meeting_notes.txt` (Hollin & Vey's weekly projects meeting on Wed 4 Nov 2026). Before I write the prompt, one question:
+
+**What's the table for?**
+- A one-off list for this meeting, to send to the team or paste into an email or tracker
+- A reusable prompt you'll run on each week's meeting notes
+- Something else, like feeding a task tool or a personal to-do list
+
+USER (simulated): It's going into our team chat, so a plain markdown table is fine.
+
+Now write the prompt.
+[facts used: F2]
+
+ASSISTANT: ```
+Read meeting_notes.txt and pull out every action item into a markdown table I can paste into our team chat. Use three columns: Owner, Task, Due date.
+
+- Owner: whoever ended up owning the task by the end of the meeting. If it was reassigned later in the notes, use the new owner.
+- Task: a short, plain description, prefixed with the project name (e.g. "Marsh Lane: ...").
+- Due date: the actual calendar date, e.g. "Fri 6 Nov 2026", never "Friday", "Monday", "next Wednesday" or "end of the month". Work out relative dates from the meeting date at the top of the notes. If a deadline was changed during the meeting, use the final one. For "before X" deadlines, use [the date of X].
+- Leave out anything that was dropped or decided against, and anything the notes say was already done.
+- Sort by due date, earliest first. Put items with no deadline at the bottom with "No date" in the Due date column [rather than leaving them out].
+
+Output only the table, with no intro or commentary.
+```
+
+**Assumptions** (the parts in brackets):
+- When something is due "before" a date (e.g. renewing the plotter contract before it lapses on 20 Nov), I listed that date as the deadline.
+- "No rush" items with no deadline stay in the table as "No date" instead of being dropped.
+- "Lucía to circulate these notes today" counts as an action item. If it's already done, you could drop it.
+
+USER filled placeholders:
+Read meeting_notes.txt and pull out every action item into a markdown table I can paste into our team chat. Use three columns: Owner, Task, Due date.
+
+- Owner: whoever ended up owning the task by the end of the meeting. If it was reassigned later in the notes, use the new owner.
+- Task: a short, plain description, prefixed with the project name (e.g. "Marsh Lane: ...").
+- Due date: the actual calendar date, e.g. "Fri 6 Nov 2026", never "Friday", "Monday", "next Wednesday" or "end of the month". Work out relative dates from the meeting date at the top of the notes. If a deadline was changed during the meeting, use the final one. For "before X" deadlines, use the date of X.
+- Leave out anything that was dropped or decided against, and anything the notes say was already done.
+- Sort by due date, earliest first. Put items with no deadline at the bottom with "No date" in the Due date column rather than leaving them out.
+
+Output only the table, with no intro or commentary.
+[facts used: F1]

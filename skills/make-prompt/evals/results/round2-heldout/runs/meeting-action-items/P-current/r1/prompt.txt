@@ -1,0 +1,10 @@
+Read meeting_notes.txt and pull out every action item into a plain markdown table for our team chat, with columns Owner | Task | Due date.
+
+- Use the date the person actually has to do it by, not "Friday", "next Wednesday" or "end of the month". Work these out from the meeting date in the notes' header, and write them like "Fri 6 Nov 2026".
+- Leave out anything the meeting dropped or that was already done during the meeting.
+- If an item changed hands or its deadline changed later in the meeting, use the final owner and final date.
+- Keep each task short and include the project name (e.g. "Corran Street: send updated programme to client").
+- Sort by due date, earliest first. Items with no due date go at the bottom of the table, marked "no date".
+- For "before X" deadlines, use X as the due date.
+
+Output only the table, with nothing before or after it, so I can paste it straight into chat.

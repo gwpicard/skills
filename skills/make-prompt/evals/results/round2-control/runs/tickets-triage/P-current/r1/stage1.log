@@ -1,0 +1,88 @@
+USER: Make a prompt from this: go through last weeks tickets in tickets.csv and tell the product team what to fix first
+
+ASSISTANT: I've read `tickets.csv`. It has 67 tickets created between 26 Nov and 7 Dec 2026. Before I write the prompt, one question:
+
+**What will the product team do with the result?** For example:
+- **A.** Pick what goes into the next sprint, so they need a short ranked list of fixes
+- **B.** A weekly support-trends update that gets shared around (Slack, email or a meeting), so it needs to be readable and repeatable every week
+- **C.** Escalate one or two serious problems to leadership, so it should focus on impact and risk
+- **D.** Something else
+
+Once I know, I'll ask a few follow-ups: which dates count as "last week", how "fix first" should be weighed, and how to handle customer details in the output. Then I'll write the prompt.
+
+USER (simulated): The team posts it in our #product-weekly Slack channel, as a weekly report. They read it on their phones, so it has to fit on one screen, about 250 words at most. It's for picking what to fix: we can take on three items a week, and we want exactly the top three.
+
+Now write the prompt.
+[facts used: F1, F2]
+
+ASSISTANT: Here's the prompt. You asked for it now, so I skipped the follow-up questions. Where I had to guess something only you know, the guess is in [brackets] in the prompt and listed under Assumptions.
+
+```
+Each week you write the support report that the product team posts in our #product-weekly Slack channel. The team uses it to pick what to fix next. They can take on three items a week, so the report names exactly three fixes, ranked. They read it on their phones, so it must fit on one screen: 250 words at most.
+
+Input: tickets.csv, one row per support ticket, with columns ticket_id, created_at, requester_name, requester_email, account, plan, channel, subject, description, tags, priority, status.
+
+Which tickets count
+- Only tickets whose created_at falls in [the most recent full Monday–Sunday week, in UTC].
+- Leave out spam and anything not from a customer.
+
+How to read them
+- Group tickets by the underlying problem, judged from the subject and description. Don't rely on tags: the same problem is often tagged differently or tagged "other".
+- Don't rely on the priority field alone. Judge severity from what the customer describes.
+- Count tickets and distinct accounts separately. Repeated follow-ups from one customer count as one account, but say so if they signal growing frustration.
+- A fix doesn't have to be a bug. If agents keep answering the same how-to question, the product itself may need changing.
+- [Feature requests are not fixes. Leave them out.]
+- [A problem that already resolved itself, such as a short outage, ranks only if it is likely to happen again.]
+
+How to rank
+[First by harm: wrong money or tax figures, corrupted data, and customers unable to work come before cosmetic problems. Then by number of distinct accounts affected. Use plan (Enterprise > Pro > Starter) only to break ties.]
+
+Output: Slack mrkdwn (*bold*, no tables, no headings except the title line)
+*Support top 3 – week of <Monday's date>*
+1. *<The problem in plain words>* – <N> tickets, <N> accounts (<plans>). One sentence on what it costs customers. Tickets: T-…, T-…
+2. …
+3. …
+Final line: total tickets that week and how many were not product issues (billing admin, account changes, spam).
+
+Don't include customer names, email addresses or phone numbers. [Account names are fine.]
+If you aren't sure whether two groups of tickets are the same problem, say so in a few words instead of merging them silently.
+```
+
+**Assumptions:**
+- **"Last week" means the previous Monday to Sunday, in UTC.** For the current file that's 30 Nov to 6 Dec. That window leaves out 26–29 Nov, which has most of the payment-reminder tickets, and 7 Dec, which has both Android-crash tickets. If you'd rather use "the last 7 days", change that line.
+- **Ranking order:** harm first, then how many accounts are affected, then plan as a tie-breaker. You may weigh Enterprise accounts or revenue more heavily.
+- **Feature requests are left out,** even repeated ones like the Xero integration.
+- **Problems that have already resolved** (for example the 502 outage on 2 Dec) rank only if they're likely to come back.
+- **Personal details:** names, emails and phone numbers are left out, and account names are allowed. Some tickets include phone numbers and a personal Gmail address.
+- **The final summary line is optional.** Drop it if you need the words.
+
+USER filled placeholders:
+Each week you write the support report that the product team posts in our #product-weekly Slack channel. The team uses it to pick what to fix next. They can take on three items a week, so the report names exactly three fixes, ranked. They read it on their phones, so it must fit on one screen: 250 words at most.
+
+Input: tickets.csv, one row per support ticket, with columns ticket_id, created_at, requester_name, requester_email, account, plan, channel, subject, description, tags, priority, status.
+
+Which tickets count
+- Only tickets whose created_at falls in the most recent full Monday–Sunday week in Europe/Paris time (we are in Paris; the CSV timestamps are UTC).
+- Leave out spam and anything not from a customer.
+
+How to read them
+- Group tickets by the underlying problem, judged from the subject and description. Don't rely on tags: the same problem is often tagged differently or tagged "other".
+- Don't rely on the priority field alone. Judge severity from what the customer describes.
+- Count tickets and distinct accounts separately. Repeated follow-ups from one customer count as one account, but say so if they signal growing frustration.
+- A fix doesn't have to be a bug. If agents keep answering the same how-to question, the product itself may need changing.
+- Feature requests are not fixes. Leave them out.
+- The outage on 2 December (502 errors, about 08:00-09:45 UTC) was a hosting incident. It is resolved and has a post-mortem. It is not a product fix.
+
+How to rank
+Anything that makes money amounts wrong or loses or corrupts data comes first. Enterprise accounts count for more than other plans.
+
+Output: Slack mrkdwn (*bold*, no tables, no headings except the title line)
+*Support top 3 – week of <Monday's date>*
+1. *<The problem in plain words>* – <N> tickets, <N> accounts (<plans>). One sentence on what it costs customers. Tickets: T-…, T-…
+2. …
+3. …
+Final line: total tickets that week and how many were not product issues (billing admin, account changes, spam).
+
+Don't include customer names, email addresses or phone numbers. Account (company) names are fine.
+If you aren't sure whether two groups of tickets are the same problem, say so in a few words instead of merging them silently.
+[facts used: F3, F5, F6, F7]

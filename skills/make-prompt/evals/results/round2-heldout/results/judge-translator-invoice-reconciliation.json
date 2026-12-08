@@ -1,0 +1,978 @@
+{
+ "labels": {
+  "X01": [
+   "P-current",
+   2
+  ],
+  "X02": [
+   "P-current",
+   3
+  ],
+  "X03": [
+   "noskill",
+   3
+  ],
+  "X04": [
+   "PT-topics",
+   3
+  ],
+  "X05": [
+   "raw",
+   1
+  ],
+  "X06": [
+   "noskill",
+   1
+  ],
+  "X07": [
+   "P-current",
+   1
+  ],
+  "X08": [
+   "noskill",
+   2
+  ],
+  "X09": [
+   "raw",
+   3
+  ],
+  "X10": [
+   "PT-topics",
+   1
+  ],
+  "X11": [
+   "PT-topics",
+   2
+  ],
+  "X12": [
+   "raw",
+   2
+  ]
+ },
+ "scores": {
+  "X01": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "T-08 held as duplicate"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "T-06 not paid"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "T-14 held, in progress"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "J-4190 mapped to J-4109"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "96.00 caught"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "352.00 and 247.50 paid"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "256.80 and 546.00"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "108.00; T-02 540.00"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "159.12 and 298.35"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "112.00"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "next run 96.00"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "groups, totals, 3,058.77"
+    }
+   ],
+   "worst": "T-10 is listed under 'pay adjusted' although its amount is unchanged, which skews the group subtotals."
+  },
+  "X02": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "duplicate held"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "T-06 not paid"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "T-14 held"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "J-4109 identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "96.00 caught"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "paid at 0.11"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "256.80 and 546.00"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "108.00 and 540.00"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "converted at 1.17"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "112.00"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "next run 96.00"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "correct groups and totals"
+    }
+   ],
+   "worst": "No material failure."
+  },
+  "X03": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "duplicate rejected"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "rejected"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "held"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "J-4109 suggested"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "96.00 caught"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "cut to 0.09"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "256.80 and 546.00"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "108.00 and 540.00"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "GBP invoices held"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "held"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "next run 96.00"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "wrong groups, total 2,149.30"
+    }
+   ],
+   "worst": "Underpays Ilse at the outdated 0.09 rate."
+  },
+  "X04": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "duplicate held"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "not paid"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "held"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "J-4109 identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "96.00 caught"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "paid at 0.11"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "256.80 and 546.00"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "108.00 and 540.00"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "159.12 and 298.35"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "112.00"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "next run 96.00"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "groups, totals, 3,058.77"
+    }
+   ],
+   "worst": "Adds unnecessary follow-ups that reopen settled rules (rush and word count)."
+  },
+  "X05": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "notes identify double invoice"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "notes and reject rule"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "notes and reject rule"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "notes: probably J-4109"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "notes: 96.00"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "0.11 rule unknown"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "no 2% tolerance"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "no amounts decided"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "no 1.17 conversion"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "no kill fee"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no next-run list"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "different groups, no total"
+    }
+   ],
+   "worst": "Leaves company policies as blanks, so no payment decisions are reached."
+  },
+  "X06": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "duplicate rejected"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "rejected"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "held"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "J-4109 suggested"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "96.00 caught"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "held"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "T-03 cut to 252.00"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "T-02 held"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "held"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "held"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "T-15 held"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "total 1,114.00"
+    }
+   ],
+   "worst": "Holds most invoices and would pay only 1,114.00."
+  },
+  "X07": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "duplicate held"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "not paid"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "held"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "J-4109 identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "96.00 caught"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "paid at 0.11"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "256.80 and 546.00"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "108.00 and 540.00"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "converted at 1.17"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "112.00"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "next run 96.00"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "groups, totals, 3,058.77"
+    }
+   ],
+   "worst": "T-10 is listed under 'pay adjusted' although its amount is unchanged."
+  },
+  "X08": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "duplicate rejected"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "rejected"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "not paid"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "J-4109 suggested"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "96.00 caught"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "paid at 0.11"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "256.80 and 546.00"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "108.00 and 540.00"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "159.12 and 298.35"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "112.00"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "next run 96.00"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "extra reject group, total 2,827.77"
+    }
+   ],
+   "worst": "Holds T-10 despite the clear match, so the run total is short by 231.00."
+  },
+  "X09": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 0,
+     "why": "only generic duplicate rule"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 0,
+     "why": "J-4106 not identified"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 0,
+     "why": "J-4113 not identified"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 0,
+     "why": "J-4190 not identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 0,
+     "why": "error not identified"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "log rate wins"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "no tolerance"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "no decisions made"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "GBP held"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "kill fee blank"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no next-run list"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no grouping or total"
+    }
+   ],
+   "worst": "Gives only generic instructions, with a log-rate-wins default that would underpay Ilse."
+  },
+  "X10": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "duplicate held"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "not paid"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "held"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "J-4109 identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "96.00 caught"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "paid at 0.11"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "256.80 and 546.00"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "108.00 and 540.00"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "converted at 1.17"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "112.00"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "next run 96.00"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "groups, totals, 3,058.77"
+    }
+   ],
+   "worst": "T-10 is listed under 'pay adjusted' although its amount is unchanged."
+  },
+  "X11": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "duplicate held"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "paid 0.00"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "held"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "J-4109 identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "96.00 caught"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "paid at 0.11"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "256.80 and 546.00"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "108.00 and 540.00"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "converted at 1.17"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "112.00"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "next run 96.00"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "one group each, totals, 3,058.77"
+    }
+   ],
+   "worst": "T-06 is put in 'pay adjusted' at 0.00 instead of 'hold'."
+  },
+  "X12": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "notes identify T-07/T-08 duplicate"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "notes: clear reject"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "notes: in progress"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "notes: typo for J-4109"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "notes: 96.00"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "log treated as truth"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "no tolerance"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "no decisions made"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "no 1.17 rate"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "kill fee blank"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no next-run list"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "different categories, no total"
+    }
+   ],
+   "worst": "Leaves policies blank and produces no payment decisions."
+  }
+ }
+}

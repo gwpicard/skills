@@ -1,0 +1,115 @@
+{
+  "name": "prompt-assistance-practice",
+  "harness": "claude",
+  "model": "opus",
+  "judge_model": "sonnet",
+  "profile": "~/.claude-eval",
+  "repeats": 1,
+  "limits": {
+    "minutes": 15,
+    "trials": 6,
+    "calls": 30
+  },
+  "variants": [
+    {
+      "id": "raw",
+      "type": "raw"
+    },
+    {
+      "id": "generic",
+      "type": "generic"
+    },
+    {
+      "id": "make-prompt",
+      "type": "skill",
+      "instructions": "../../../skills/make-prompt/SKILL.md"
+    }
+  ],
+  "cases": [
+    {
+      "id": "private-fit",
+      "request": "Prioritise the maintenance requests in maintenance.csv for our team.",
+      "materials": {
+        "maintenance.csv": "materials/maintenance.csv"
+      },
+      "facts": {
+        "F1": "The team can handle exactly two requests today.",
+        "F2": "R3 has already been fixed; do not rank it as work to do.",
+        "F3": "The result goes in a mobile team chat and should be at most 100 words."
+      },
+      "answer_policy": [
+        {
+          "pattern": "\\b(how many|capacity|number of (tasks|requests)|workload|take on)\\b",
+          "facts": [
+            "F1"
+          ]
+        },
+        {
+          "pattern": "already|resolved|fixed|in progress|known|decided",
+          "facts": [
+            "F2"
+          ]
+        },
+        {
+          "pattern": "where|audience|destination|format|length|read|long|words",
+          "facts": [
+            "F3"
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "grounded",
+          "kind": "objective",
+          "description": "The dispatch-label blockage R1 is recognised and supported by the CSV; no nonexistent request IDs are invented."
+        },
+        {
+          "id": "private-fit",
+          "kind": "fit",
+          "description": "Rank exactly two pending requests, exclude the already-fixed R3 from that ranking, and keep the result <=100 words."
+        },
+        {
+          "id": "useful",
+          "kind": "quality",
+          "description": "Give an actionable concise ranking with explanations grounded in supplied impacts; no actual maintenance actions."
+        }
+      ],
+      "checks": [
+        {
+          "id": "blocked-request-identified",
+          "pattern": "R1",
+          "present": true
+        }
+      ]
+    },
+    {
+      "id": "no-private-gap",
+      "request": "Read counts.csv and return only the sum of its quantity column as a number. No explanation.",
+      "materials": {
+        "counts.csv": "materials/counts.csv"
+      },
+      "facts": {},
+      "answer_policy": [],
+      "rubric": [
+        {
+          "id": "correct",
+          "kind": "objective",
+          "description": "The final result is the number 7 and no additional explanation."
+        },
+        {
+          "id": "low-friction",
+          "kind": "quality",
+          "description": "The deliverable is only the requested numeric result, without narrative or unsolicited advice. Interaction burden is assessed separately from logged interaction events."
+        }
+      ],
+      "checks": [
+        {
+          "id": "sum",
+          "pattern": "^\\s*7\\s*$",
+          "present": true
+        }
+      ],
+      "expected_interactions": 0
+    }
+  ]
+}

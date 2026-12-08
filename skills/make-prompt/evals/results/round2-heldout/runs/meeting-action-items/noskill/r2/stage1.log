@@ -1,0 +1,32 @@
+USER: Make a prompt from this: Pull every action item out of meeting_notes.txt into a table with owner, task and due date (the actual date, not 'Friday' etc), sorted by due date. Leave out anything that was dropped or already done in the meeting, and use whoever ended up owning it.
+
+ASSISTANT: Here's a prompt you can paste in:
+
+---
+
+Read `meeting_notes.txt` and pull out every action item that's still open at the end of the meeting. Put them in a Markdown table with three columns: **Owner**, **Task** and **Due date**.
+
+**What to include**
+- Include anything someone agreed to do, even if it isn't phrased as a formal action item (e.g. "I'll send that over", "Can you look into X?" followed by agreement).
+- Leave out items the discussion dropped, cancelled, deferred indefinitely or decided against.
+- Leave out items reported as already done during the meeting.
+- If an item changed hands during the discussion (e.g. "actually, Priya, can you take that instead?"), list only the final owner. If the task's scope changed, use the final version.
+- If the same task comes up more than once, list it once.
+
+**Due dates**
+- Convert every relative date ("Friday", "next week", "end of month", "tomorrow", "EOD") to an actual calendar date in YYYY-MM-DD format.
+- Work these out from the meeting date stated in the notes, not from today's date. If the notes don't give a meeting date, stop and ask me for it instead of guessing.
+- When a phrase could mean two dates (e.g. "next Friday" said on a Monday), pick the more likely one and add a short note below the table explaining your choice.
+- Vague deadlines like "next week" with no day: use the last working day of that period and mark the date with an asterisk.
+- If an item has no due date, write "No date" and put it at the bottom of the table.
+
+**Owners**
+- Use names as they appear in the notes. If an item has no clear owner, write "Unassigned". Don't guess.
+
+**Sorting and output**
+- Sort by due date, earliest first. Where dates match, sort by owner name.
+- After the table, add a short "Notes" section only if needed. Use it for ambiguous dates, unclear owners, or items you weren't sure whether to include or exclude, and say why. Don't add anything else.
+
+---
+
+The main decision I made for you: relative dates are resolved from the meeting date. Today's date would give wrong answers if the notes are a few days old. If you'd rather the model fall back to the file's date or today's date instead of asking you, change that line.

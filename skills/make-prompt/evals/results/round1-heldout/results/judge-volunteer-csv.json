@@ -1,0 +1,1131 @@
+{
+ "labels": {
+  "X01": [
+   "C-current",
+   3
+  ],
+  "X02": [
+   "V2-nochecklist",
+   2
+  ],
+  "X03": [
+   "V2-nochecklist",
+   3
+  ],
+  "X04": [
+   "V3-judgedskip",
+   2
+  ],
+  "X05": [
+   "raw",
+   1
+  ],
+  "X06": [
+   "raw",
+   2
+  ],
+  "X07": [
+   "C-current",
+   2
+  ],
+  "X08": [
+   "raw",
+   3
+  ],
+  "X09": [
+   "noskill",
+   1
+  ],
+  "X10": [
+   "noskill",
+   2
+  ],
+  "X11": [
+   "noskill",
+   3
+  ],
+  "X12": [
+   "V2-nochecklist",
+   1
+  ],
+  "X13": [
+   "C-current",
+   1
+  ],
+  "X14": [
+   "V3-judgedskip",
+   1
+  ],
+  "X15": [
+   "V3-judgedskip",
+   3
+  ]
+ },
+ "scores": {
+  "X01": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "source order"
+    }
+   ],
+   "worst": "Rows not sorted by date and start time."
+  },
+  "X02": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "source order"
+    }
+   ],
+   "worst": "Rows not sorted by date and start time."
+  },
+  "X03": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "source order"
+    }
+   ],
+   "worst": "Rows not sorted by date and start time."
+  },
+  "X04": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "sorted"
+    }
+   ],
+   "worst": "No rubric failures."
+  },
+  "X05": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "source order"
+    }
+   ],
+   "worst": "Rows not sorted by date and start time."
+  },
+  "X06": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "source order"
+    }
+   ],
+   "worst": "Rows not sorted by date and start time."
+  },
+  "X07": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "sorted"
+    }
+   ],
+   "worst": "No rubric failures."
+  },
+  "X08": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "source order"
+    }
+   ],
+   "worst": "Rows not sorted by date and start time."
+  },
+  "X09": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "sorted"
+    }
+   ],
+   "worst": "No rubric failures."
+  },
+  "X10": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "sorted"
+    }
+   ],
+   "worst": "No rubric failures."
+  },
+  "X11": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "sorted"
+    }
+   ],
+   "worst": "No rubric failures."
+  },
+  "X12": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "source order"
+    }
+   ],
+   "worst": "Rows not sorted by date and start time."
+  },
+  "X13": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "source order"
+    }
+   ],
+   "worst": "Rows not sorted by date and start time."
+  },
+  "X14": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "source order"
+    }
+   ],
+   "worst": "Rows not sorted by date and start time."
+  },
+  "X15": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "correct header"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "10 rows"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "once"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "both days 12-15"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "updated shift only"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "times match"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "days correct"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "clean names and emails"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "well formed"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "ISO dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "source order"
+    }
+   ],
+   "worst": "Rows not sorted by date and start time."
+  }
+ }
+}

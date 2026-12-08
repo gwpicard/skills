@@ -1,0 +1,25 @@
+{
+ "task": "volunteer-csv",
+ "arm": "V2-nochecklist",
+ "run": 1,
+ "question_rounds": 1,
+ "question_marks": 10,
+ "facts_elicited": [
+  "F1"
+ ],
+ "skill_calls": [
+  "Skill:eval-V2-nochecklist:make-prompt"
+ ],
+ "prompt_words": 206,
+ "checks": {
+  "duplicate_removed": 1,
+  "kwame_two_rows": 1,
+  "lior_old_shift_absent": 1,
+  "lior_new_shift_present": 1,
+  "ines_end_converted": 1,
+  "dev_times_converted": 1,
+  "no_angle_brackets_in_email": 1
+ },
+ "cost_usd": 0.3711,
+ "seconds": 32
+}

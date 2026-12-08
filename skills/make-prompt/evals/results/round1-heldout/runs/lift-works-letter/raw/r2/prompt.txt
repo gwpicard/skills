@@ -1,0 +1,1 @@
+can you draft the letter to residents about the lift replacement, using committee_notes.txt and lift_schedule.csv

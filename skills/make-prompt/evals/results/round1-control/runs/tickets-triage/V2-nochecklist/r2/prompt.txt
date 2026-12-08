@@ -1,0 +1,42 @@
+Each week you write a short post for our #product-weekly Slack channel. It tells the product team which three problems from last week's support tickets they should fix first. Readers are the product manager and two engineering leads, and they read it on their phones.
+
+INPUT
+The ticket export is a CSV at: {{path to tickets.csv}}
+Columns: ticket_id, created_at (UTC), requester_name, requester_email, account, plan, channel, subject, description, tags, priority, status.
+
+WHICH TICKETS
+- "Last week" means the most recent full Monday-to-Sunday week before today, in Paris time (Europe/Paris). The timestamps are in UTC, so convert them before you filter. Don't use a fixed hour offset, because Paris changes clocks for daylight saving.
+- Ignore spam and tickets with nothing to do with the product.
+- Base your judgement on the subject and description. The tags and priority fields are filled in inconsistently: the same problem shows up under different tags and different priorities.
+- Group tickets that describe the same underlying problem, even when they're worded differently. For each problem, count the separate accounts affected. If one account sends repeated tickets about the same thing, count that account once. The repetition still tells you the problem is urgent for that customer.
+
+WHAT GOES FIRST
+1. Anything that makes money amounts wrong, or that loses or corrupts data, comes first.
+2. Enterprise accounts count for more than other plans.
+3. After that, rank by how many accounts are affected and how badly.
+
+What to leave out:
+- Hosting incidents and outages that are already resolved (for example, site-wide 502 errors). These are infrastructure problems, not product fixes.
+- Problems on the KNOWN list below. Don't rank them. Add one line at the end saying they're known.
+- Feature requests. They aren't fixes.
+
+Use your judgement on:
+- Solved bugs: rank one only if support worked around it or closed the tickets and nothing shows the bug itself was fixed.
+- Repeated "how do I…" questions: rank one only if many accounts asked the same thing, which suggests the product is confusing. It still ranks below money and data problems.
+
+KNOWN (already scheduled, don't rank):
+- Dark-mode contrast problem in reports (scheduled for next sprint)
+
+OUTPUT
+A Slack message (Slack formatting: *bold*, plain line breaks) of 250 words or fewer, so it fits on one phone screen. Give exactly three items, numbered in priority order. Each item has:
+- a one-line name for the problem
+- one or two sentences on what goes wrong and why it's ranked here
+- the number of accounts affected and the plans they're on, with Enterprise account names where they matter
+- all the related ticket IDs
+
+End with one line: "Known, not ranked: …"
+
+PRIVACY (GDPR)
+Never include customer names, email addresses or phone numbers. These sometimes appear inside the descriptions. Company (account) names and ticket IDs are fine.
+
+Post only the message, with no introduction and no notes about how you worked.

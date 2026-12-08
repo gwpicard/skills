@@ -1,0 +1,71 @@
+**Lift replacement: new dates and levy cancelled**
+
+Dear residents,
+
+Both lifts at Larchmont Court are being replaced by Verrow Lifts Ltd.
+
+- Lift A is on the east stair side.
+- Lift B is on the west side, by the bin store.
+
+These dates replace the ones we gave you in November.
+
+**When the lifts will be out of service**
+
+| Dates | What happens |
+|---|---|
+| Monday 15 February to Friday 9 April 2027 | Lift A out of service. Lift B works as normal. |
+| Monday 12 April to Wednesday 14 April 2027 | **BOTH lifts out of service.** |
+| Thursday 15 April to Friday 11 June 2027 | Lift B out of service. Lift A works as normal. |
+| Monday 14 June and Tuesday 15 June 2027 | Both lifts in use. There may be short stops (under an hour each) while the new lifts are tested. |
+
+Apart from 12 to 14 April, one lift will always be working.
+
+**Working hours**
+
+Work will take place from 8:00am to 5:00pm, Monday to Friday only. There will be no work at weekends.
+
+**Help when both lifts are off**
+
+From Monday 12 to Wednesday 14 April, Verrow will provide two porters. They can help you on the stairs, carry your shopping and take your bins down. If you will need the porters, please register with us by Friday 26 March 2027 (contact details below).
+
+**The £240 levy is cancelled**
+
+Our November letter asked each flat to pay a £240 levy. This levy is now CANCELLED. You do not need to pay it.
+
+If you have already paid, we will refund you by the end of February 2027. The money will go back to the account you paid from. You do not need to do anything.
+
+Our insurer has paid part of the cost, and our reserve fund will cover the rest.
+
+**Questions or complaints**
+
+Please contact the committee, not Verrow:
+
+- Call or text the lift line: 07700 900418
+- Email: lifts@larchmontcourt.example
+
+Thank you for your patience.
+
+Priya Anand, Secretary, on behalf of Larchmont Court Residents' Committee
+
+---
+
+**Word count:** about 328 words, including the heading, table and sign-off. Word processors count the table and the email address slightly differently, but the letter stays well under 350.
+
+**Dates used** (I checked every day of the week against the 2027 calendar)
+
+| Date in letter | Source |
+|---|---|
+| Monday 15 February 2027 | CSV row 2 (Lift A strip-out and install), start_date 2027-02-15 |
+| Friday 9 April 2027 | CSV row 2, end_date 2027-04-09 |
+| Monday 12 April 2027 | CSV row 3 (Power changeover), start_date 2027-04-12 |
+| Wednesday 14 April 2027 | CSV row 3, end_date 2027-04-14 |
+| Thursday 15 April 2027 | CSV row 4 (Lift B strip-out and install), start_date 2027-04-15 |
+| Friday 11 June 2027 | CSV row 4, end_date 2027-06-11 |
+| Monday 14 June 2027 | CSV row 5 (Final certification), start_date 2027-06-14 |
+| Tuesday 15 June 2027 | CSV row 5, end_date 2027-06-15 |
+| Friday 26 March 2027 (porter registration deadline) | Not in the CSV. Taken from your brief. |
+| End of February 2027 (refunds) | Not in the CSV. Taken from your brief. |
+
+**Things to check before sending:**
+- **Weekend of 10–11 April:** The CSV doesn't say whether Lift A is back in use that weekend, between its own works and the changeover. Lift A is probably still out, but please check with Verrow. If it is, residents should know.
+- **The porter deadline:** Friday 26 March was also the November end date for Lift A's works. You gave me this date, but it's worth confirming it's the right deadline and not left over from the old plan.

@@ -1,0 +1,29 @@
+```csv
+name,email,day,start,end
+Marguerite Osei,marguerite.osei@example.org,2027-04-17,09:00,12:00
+Tomasz Wilk,tomek.wilk@example.net,2027-04-17,12:00,15:00
+Ines Carvalho,ines.c@example.com,2027-04-18,10:00,13:00
+Dev Raman,dev.raman@example.org,2027-04-17,14:30,17:00
+Hollis Bright,hbright@example.com,2027-04-18,13:00,16:00
+Aiyana Redcloud,aiyana.r@example.net,2027-04-18,09:30,12:30
+Fenna de Vries,fenna.devries@example.org,2027-04-17,15:00,18:00
+Kwame Asante,kwame.asante@example.com,2027-04-17,12:00,15:00
+Kwame Asante,kwame.asante@example.com,2027-04-18,12:00,15:00
+Lior Ben-Ami,lior.benami@example.org,2027-04-18,15:00,18:00
+```
+
+**Judgement calls**
+
+- **Duplicate removed:** Marguerite Osei signed up twice with the same email and shift (line 8 is in lowercase and notes "same as above"). I kept one row.
+- **Update applied:** Lior Ben-Ami's 2 December update moves them from Sun 2–5pm to Sun 3–6pm. I dropped the old shift and kept only 15:00–18:00.
+- **Split into two rows:** Kwame Asante signed up for "Sat 12-3pm, and Sun 12-3pm too", so he has one row for each day.
+- **Times I had to interpret:**
+  - Marguerite, "9am-12": I read 12 as noon, so 09:00–12:00.
+  - Ines, "10 till 1": 10:00–13:00, as in your example.
+  - Aiyana, "9:30-12:30": this had no am/pm. I read it as 09:30 to 12:30 (morning to noon), since a daytime shift can't run from 9:30pm.
+  - Fenna, "3-6pm": 15:00–18:00.
+  - Kwame, "12-3pm": 12:00–15:00.
+  - Lior, "3-6pm": 15:00–18:00.
+- **Name capitalisation:** I changed "FENNA DE VRIES" to "Fenna de Vries" with a lowercase "de", as in your example. Because the original was all capitals, it doesn't show how she writes it herself. "De Vries" is also possible, so it may be worth checking with her. I kept the hyphen in "Lior Ben-Ami" as written.
+- **Email cleanup:** I removed the parentheses around Tomasz's email and the angle brackets around Hollis's. All emails were already lowercase.
+- **Unresolved:** none. No field contains a comma, so no CSV quoting was needed.

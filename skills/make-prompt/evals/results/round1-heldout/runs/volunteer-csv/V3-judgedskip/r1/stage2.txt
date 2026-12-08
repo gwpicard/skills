@@ -1,0 +1,29 @@
+I've converted all 9 people into 10 shift rows. The file says Saturday 17 April and Sunday 18 April 2027, and I checked that 17 April 2027 is a Saturday, so the dates are correct.
+
+```csv
+name,email,day,start,end
+Marguerite Osei,marguerite.osei@example.org,2027-04-17,09:00,12:00
+Tomasz Wilk,tomek.wilk@example.net,2027-04-17,12:00,15:00
+Ines Carvalho,ines.c@example.com,2027-04-18,10:00,13:00
+Dev Raman,dev.raman@example.org,2027-04-17,14:30,17:00
+Hollis Bright,hbright@example.com,2027-04-18,13:00,16:00
+Aiyana Redcloud,aiyana.r@example.net,2027-04-18,09:30,12:30
+Fenna de Vries,fenna.devries@example.org,2027-04-17,15:00,18:00
+Kwame Asante,kwame.asante@example.com,2027-04-17,12:00,15:00
+Kwame Asante,kwame.asante@example.com,2027-04-18,12:00,15:00
+Lior Ben-Ami,lior.benami@example.org,2027-04-18,15:00,18:00
+```
+
+None of the fields contain a comma, so nothing needed quotes.
+
+**Entries I interpreted, merged, dropped or changed:**
+
+- **Marguerite Osei (line 8):** Dropped as a duplicate of line 4. Same person and the same Saturday 9am–12 shift; only the capitalisation was different.
+- **Marguerite Osei (line 4):** I read "9am-12" as ending at 12:00 (noon).
+- **Tomasz Wilk:** Took the email out of the brackets.
+- **Ines Carvalho:** I read "10 till 1" as 10:00–13:00, since 1am isn't possible.
+- **Dev Raman:** Changed "2:30pm to 5pm" to 14:30–17:00.
+- **Hollis Bright:** Took the email out of the < > brackets.
+- **Fenna de Vries:** Changed the name from all caps, keeping "de" lowercase. I read "3-6pm" as 15:00–18:00.
+- **Kwame Asante:** Split into two rows, one for Saturday and one for Sunday, both 12:00–15:00.
+- **Lior Ben-Ami:** The 2 December update replaced the Sunday 2–5pm shift (dropped) with Sunday 15:00–18:00 (kept).

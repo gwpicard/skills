@@ -1,0 +1,9 @@
+Read meeting_notes.txt and pull out every action item into a markdown table I can paste into our team chat. Use three columns: Owner, Task, Due date.
+
+- Owner: whoever ended up owning the task by the end of the meeting. If it was reassigned later in the notes, use the new owner.
+- Task: a short, plain description, prefixed with the project name (e.g. "Marsh Lane: ...").
+- Due date: the actual calendar date, e.g. "Fri 6 Nov 2026", never "Friday", "Monday", "next Wednesday" or "end of the month". Work out relative dates from the meeting date at the top of the notes. If a deadline was changed during the meeting, use the final one. For "before X" deadlines, use the date of X.
+- Leave out anything that was dropped or decided against, and anything the notes say was already done.
+- Sort by due date, earliest first. Put items with no deadline at the bottom with "No date" in the Due date column rather than leaving them out.
+
+Output only the table, with no intro or commentary.

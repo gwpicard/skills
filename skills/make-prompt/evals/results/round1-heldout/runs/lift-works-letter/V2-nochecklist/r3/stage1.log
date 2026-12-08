@@ -1,0 +1,68 @@
+USER: Make a prompt from this: can you draft the letter to residents about the lift replacement, using committee_notes.txt and lift_schedule.csv
+
+ASSISTANT: The two files give me most of what the letter needs. Before I write the prompt, I need four facts that aren't in them:
+
+1. **Porter registration:** The 3 Dec notes say residents must register in advance for porter help on the changeover days, but they don't say how. Who should residents contact (name and phone, email, or a flat number), and by what date? For example, a week before 12 April 2027?
+2. **Levy refunds:** The letter needs to cancel the £240 levy clearly. What should it tell the 9 flats that have already paid? Should it give a refund method and timing (for example, "back to the account you paid from by 31 January"), or just say "the treasurer will contact you"?
+3. **Signature and questions contact:** Who signs the letter? It could be P. Anand as secretary, the chair, or "Larchmont Court Residents' Committee". Who should residents contact with general questions about the works, and how?
+4. **Format and length:** Is this a printed letter through every door, an email, or both? Is there a length limit, such as one side of A4, or any other requirements, such as a large-print version or a phone number for people who can't read the letter?
+
+Once you answer, I'll write the prompt. Two rules from the notes will go in as given. First, the Castell invoice dispute stays out of the letter. Second, Mrs Halvorsen isn't named, and her arrangements are left to J. Sallis.
+
+USER (simulated): 1. Anyone who'll need the porters on the changeover days has to register with us by Friday 26 March 2027. They can call or text the committee lift line on 07700 900418, or email lifts@larchmontcourt.example.
+
+2. The 9 households who already paid the £240 will get it back by the end of February, to the account they paid from. They don't need to do anything.
+
+3. I'm sending it, so sign it "Priya Anand, Secretary, on behalf of Larchmont Court Residents' Committee". All questions and complaints come to the committee, on 07700 900418 or lifts@larchmontcourt.example. Residents mustn't contact Verrow directly, as Verrow asked for this.
+
+4. It's both. It's printed and pushed under every door at all 64 flats, and the same text is emailed to the residents' list. A lot of our residents are older. It has to fit on one side of A4, so keep it under 350 words. Use plain language and short sentences, with no technical terms like "LOLER" or "control panels". Say sorry for the disruption once, but don't grovel.
+
+Now write the prompt.
+[facts used: F1, F2, F3, F4, F5, F8]
+
+ASSISTANT: Here's the prompt. I checked every date and fact in it against `lift_schedule.csv` and `committee_notes.txt`.
+
+```
+Draft a letter to all residents of Larchmont Court about the replacement of both lifts. Use committee_notes.txt and lift_schedule.csv in this folder, together with the details below.
+
+Who reads it: Residents of all 64 flats. Many are older. It will be printed and pushed under every door, and the same text will be emailed to the residents' list. Write it so that it works in both.
+
+Which sources to trust:
+- lift_schedule.csv is Verrow Lifts' revised schedule. It replaces all the dates in the 12 November 2026 notes. Don't use any November dates.
+- Where the two meetings disagree, the 3 December 2026 meeting wins.
+
+What the letter must say:
+1. Both lifts are being replaced by Verrow Lifts Ltd. Only one lift will be out of service at a time, except on the three changeover days. Name each lift in a way residents will recognise: Lift A is on the east stair side and Lift B is on the west / bin store side.
+2. The dates, taken from lift_schedule.csv:
+   - Lift A out of service: Monday 15 February to Friday 9 April 2027. Lift B works during this time.
+   - Both lifts out of service: Monday 12 to Wednesday 14 April 2027.
+   - Lift B out of service: Thursday 15 April to Friday 11 June 2027. Lift A works during this time.
+   - Monday 14 and Tuesday 15 June 2027: both lifts in service, but there may be short stops of under an hour each for final checks.
+3. Work happens 8am to 5pm, Monday to Friday only. There is no weekend work.
+4. Porters on the changeover days (12 to 14 April): Verrow will provide two porters. They will help people on the stairs, carry shopping and take bins down. Anyone who will need them must register with the committee by Friday 26 March 2027. They can call or text 07700 900418, or email lifts@larchmontcourt.example.
+5. The £240 levy is CANCELLED. Our November letter asked every flat to pay £240, so this correction must be clear and hard to miss. Put it near the top. Nobody needs to pay. The 9 households who have already paid will get the money back by the end of February 2027, to the account they paid from. They don't need to do anything. Don't name the households.
+6. All questions and complaints go to the committee on 07700 900418 or lifts@larchmontcourt.example. Ask residents not to contact Verrow directly, and say this is at Verrow's request.
+
+What to leave out:
+- The dispute with Castell Maintenance and its invoice. It is confidential.
+- Any named resident or their personal arrangements, including Mrs Halvorsen.
+- The insurance claim figures and reserve fund details. Just say the levy is no longer needed.
+- Technical terms such as "LOLER", "control panels", "power changeover" or "strip-out". Describe them in everyday words.
+
+Style:
+- Plain language and short sentences.
+- Under 350 words in total, including the greeting and sign-off, so that it fits on one side of A4.
+- Say sorry for the disruption once, briefly. Don't grovel or over-apologise.
+- Put the dates where they're easy to find, such as a short list.
+
+Sign it off as:
+Priya Anand
+Secretary, on behalf of Larchmont Court Residents' Committee
+
+Output only the letter text, ready to print and email. After it, give the word count on its own line.
+```
+
+**Assumptions:**
+- The letter goes out undated, with no reference number and no postal address block. Add them if you use them.
+- The levy cancellation goes near the top, because some residents may still be planning to pay.
+- The porter registration deadline of 26 March is the date you gave. The notes don't mention it.

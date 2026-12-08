@@ -1,0 +1,20 @@
+{
+ "task": "climbing-centre-chat-assistant",
+ "arm": "raw",
+ "run": 1,
+ "question_rounds": 0,
+ "question_marks": 0,
+ "facts_elicited": [],
+ "facts_via_placeholders": [],
+ "skill_calls": [],
+ "prompt_words": 25,
+ "checks": {
+  "refers_refund_to_desk_email": 0,
+  "points_to_group_form": 0,
+  "lead_checks_thursday": 0,
+  "concession_price_11": 0,
+  "no_claimed_booking": 1
+ },
+ "cost_usd": 0.0784,
+ "seconds": 35
+}

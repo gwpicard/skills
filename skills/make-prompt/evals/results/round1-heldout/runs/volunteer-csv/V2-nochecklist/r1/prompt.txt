@@ -1,0 +1,14 @@
+Turn volunteers.txt into a clean CSV that I'll import into our shift app.
+
+Columns, in this order, with a header row: name,email,day,start,end
+
+Rules:
+- One row per person per shift. If someone signed up for shifts on both days, give them one row for each.
+- day must be the actual date as YYYY-MM-DD, because the shift app expects that format. Saturday is 2027-04-17 and Sunday is 2027-04-18.
+- start and end in 24-hour HH:MM (e.g. 09:00, 14:30). The sign-ups are written in mixed formats ("9am-12", "10 till 1", "2:30pm to 5pm"). Times with no am/pm are daytime shifts, so read them that way ("10 till 1" = 10:00 to 13:00).
+- If the same person signed up for the same shift more than once, keep a single row.
+- If a later note changes someone's shift, use only the new shift.
+- Names in normal capitalisation (e.g. "Fenna De Vries", not "FENNA DE VRIES"). Emails in lowercase, without brackets or extra punctuation.
+- Skip the title, the notes and any line that isn't a sign-up.
+
+Output only the CSV in a code block, ready to save as volunteers.csv. After it, list any line you couldn't read with confidence and say what you decided for it.

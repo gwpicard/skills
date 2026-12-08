@@ -1,0 +1,15 @@
+job_id,client,translator,language_pair,words,rate_eur_per_word,rush,status,delivered_date,notes
+J-4101,Halvorsen Marine,Ilse Brandvold,NO>EN,3200,0.09,no,delivered,2026-11-03,
+J-4102,Krysta Foods,Tomasz Wierzba,PL>EN,5400,0.08,yes,delivered,2026-11-04,client asked for 48h turnaround
+J-4103,Sorahane Instruments,Aiko Nakahara-Lund,JA>EN,2100,0.12,no,delivered,2026-11-05,
+J-4104,Bodega Altamar,Rafael Quintero,ES>EN,7800,0.07,no,delivered,2026-11-06,
+J-4105,Comhar Heritage Trust,Saoirse Mulcahy,GA>EN,1600,0.10,no,delivered,2026-11-07,
+J-4106,Dniprovia Logistics,Dmitri Olenko,UK>EN,4000,0.08,no,cancelled,,client cancelled 2026-11-02 before work began
+J-4107,Krysta Foods,Tomasz Wierzba,PL>EN,2600,0.08,no,delivered,2026-11-10,
+J-4108,Halvorsen Marine,Ilse Brandvold,NO>EN,1800,0.09,yes,delivered,2026-11-12,
+J-4109,Bodega Altamar,Rafael Quintero,ES>EN,3300,0.07,no,delivered,2026-11-13,
+J-4110,Sorahane Instruments,Aiko Nakahara-Lund,JA>EN,900,0.12,no,delivered,2026-11-14,
+J-4111,Comhar Heritage Trust,Saoirse Mulcahy,GA>EN,2400,0.10,yes,delivered,2026-11-17,
+J-4112,Dniprovia Logistics,Dmitri Olenko,UK>EN,3500,0.08,no,cancelled,,client cancelled 2026-11-18; translator had already started
+J-4113,Bodega Altamar,Rafael Quintero,ES>EN,6000,0.07,no,in_progress,,due 2026-12-11
+J-4114,Krysta Foods,Tomasz Wierzba,PL>EN,1200,0.08,no,delivered,2026-11-20,

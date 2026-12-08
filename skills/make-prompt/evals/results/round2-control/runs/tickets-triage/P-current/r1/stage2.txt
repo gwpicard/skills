@@ -1,0 +1,17 @@
+*Support top 3 – week of 30 November 2026*
+1. *VAT is calculated on the price before the discount* – 4 tickets, 4 accounts (2 Enterprise, 1 Pro, 1 Starter). Customers are sending their clients invoices with the wrong totals: Halvorsen Group needs credit notes for about 40 invoices, and Meridian Freight calls it a compliance problem. Tickets: T-4119, T-4137, T-4150, T-4160
+2. *Reconnecting a bank feed imports transactions twice* – 7 tickets, 6 accounts (1 Enterprise, 2 Pro, 3 Starter). Up to 30 days of duplicate transactions make reconciliation impossible until customers clean them up by hand. Two accounts also say the connection drops every few days. That is probably the same cause but not confirmed. Verda Foods has followed up. Tickets: T-4107, T-4110, T-4116, T-4121, T-4142, T-4146, T-4157
+3. *PDF invoices cut off long item descriptions* – 7 tickets, 2 accounts (Pro). Customers' own clients receive incomplete invoices. Brightwell Logistics has written 6 times in 6 days and is now marking it urgent after their biggest client complained. Tickets: T-4113, T-4117, T-4136, T-4141, T-4143, T-4155, T-4162
+
+_59 tickets this week; 11 were not product issues (10 billing admin or account changes, 1 spam). Also left out: 8 about the 2 Dec hosting outage and 4 feature requests._
+
+---
+
+How I chose these:
+- **Which week:** Monday 30 Nov to Sunday 6 Dec, Paris time (UTC+1). That means T-4107 (Sun 23:40 UTC, so Monday in Paris) is in. T-4166 to T-4168 (Monday 7 Dec in Paris) are out, so the new Android crash (2 tickets) will show up next week.
+- **Order of #1 and #2:** Both are in the top tier (wrong money amounts and corrupted data). I put VAT first because it affects 2 Enterprise accounts and the wrong invoices have already gone to customers' clients.
+- **#3 was close.** These two just missed out:
+  - *Dark mode makes report figures unreadable:* 12 tickets, 10 accounts, all Starter or Pro. Turning dark mode off fixes it, and most of the tickets use the exact same wording, which suggests a pre-filled form.
+  - *How to add a second VAT number or company:* 6 tickets, 6 accounts, including Halvorsen (Enterprise), who searched settings for 20 minutes. Agents gave the same answer every time, so the setting is hard to find.
+
+  I picked the PDF problem because it changes documents customers send to their clients. If you'd rather weight reach or the Enterprise account, either of those could replace it.

@@ -1,0 +1,26 @@
+1 tasks x 4 arms x 2 runs = 8 runs (profile ~/.claude-eval, task model opus, aux sonnet)
+  done tickets-triage/raw/r2: q-rounds=0 skill=0 $0.152
+  done tickets-triage/raw/r1: q-rounds=0 skill=0 $0.1555
+  done tickets-triage/noskill/r2: q-rounds=0 skill=0 $0.3867
+  done tickets-triage/noskill/r1: q-rounds=0 skill=0 $0.4376
+  done tickets-triage/P-current/r2: q-rounds=1 skill=1 $0.6741
+  done tickets-triage/P-current/r1: q-rounds=1 skill=1 $0.7051
+  done tickets-triage/PT-topics/r1: q-rounds=1 skill=1 $0.5852
+  done tickets-triage/PT-topics/r2: q-rounds=1 skill=1 $0.6693
+
+task            arm             run  q  skill  words  A      B      checks  $
+tickets-triage  P-current         1  1      1    375  7/7    7/7    3/3     0.7051
+tickets-triage  P-current         2  1      1    375  7/7    6/7    3/3     0.6741
+tickets-triage  PT-topics         1  1      1    317  7/7    7/7    3/3     0.5852
+tickets-triage  PT-topics         2  1      1    385  7/7    6/7    3/3     0.6693
+tickets-triage  noskill           1  0      0    514  5/7    3/7    3/3     0.4376
+tickets-triage  noskill           2  0      0    548  6/7    2/7    3/3     0.3867
+tickets-triage  raw               1  0      0     16  6/7    3/7    3/3     0.1555
+tickets-triage  raw               2  0      0     16  6/7    3/7    3/3     0.152
+
+per task and arm: mean A+B (range) | mean question rounds | mean facts elicited
+  tickets-triage     raw              9.0 (9-9)  q 0.0  facts 0.0
+  tickets-triage     noskill          8.0 (8-8)  q 0.0  facts 0.0
+  tickets-triage     P-current       13.5 (13-14)  q 1.0  facts 7.0
+  tickets-triage     PT-topics       13.5 (13-14)  q 1.0  facts 4.5
+total cost (list price): $3.93

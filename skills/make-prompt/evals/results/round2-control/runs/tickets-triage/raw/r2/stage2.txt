@@ -1,0 +1,44 @@
+I took "last week" to mean Mon 30 Nov – Sun 6 Dec: 58 tickets, T-4108 to T-4166. Here's a version you can send to the product team. I left out names, phone numbers and personal emails and used ticket IDs and company names instead.
+
+---
+
+## Support summary, week of 30 Nov – 6 Dec: what to fix first
+
+**1. VAT is calculated before line discounts are applied. Fix now.**
+- **Tickets:** T-4119, T-4137, T-4150, T-4160. That's 4 accounts, 2 of them Enterprise (Halvorsen Group, Meridian Freight).
+- **What's wrong:** VAT is worked out on the full price, not the discounted price, so customers are sending out invoices with the wrong totals. Halvorsen has already sent about 40 and now needs credit notes for all of them. Meridian calls it a compliance problem.
+- **Why it's first:** Every day it isn't fixed, more incorrect legal documents go out. Support tagged these tickets low or normal, and under four different tags, so the problem is easy to miss.
+- **Also needed:** A query to find every affected invoice, and a way to help customers issue credit notes.
+
+**2. Reconnecting a bank feed imports transactions twice**
+- **Tickets:** T-4110, T-4116, T-4121, T-4142, T-4146, T-4157. That's 5 accounts, including Castellan Health (Enterprise). T-4107 on 29 Nov is the same issue.
+- **What's wrong:** When a bank connection drops or the bank forces a password reset, the user reconnects and the last ~30 days of transactions come in again. Customers say reconciliation is impossible.
+- **Why it's high:** It corrupts customers' books, all of these tickets are still open, and it will keep happening every time a bank forces a re-login. It's also split across five different tags, so nobody owns it.
+- **Also needed:** Remove the duplicates for affected accounts as well as fixing the import.
+
+**3. PDF export cuts off long item descriptions**
+- **Tickets:** T-4113, T-4117, T-4136, T-4141, T-4155, T-4162 (all Brightwell Logistics), plus T-4143 (Rook Analytics).
+- **What's wrong:** Customers' own clients receive incomplete invoices.
+- **Why it's urgent:** Brightwell has opened six tickets and their biggest client has complained, so this is a churn risk. It's probably a small layout fix.
+
+**4. Dark mode reports table is unreadable (quick win)**
+- **Tickets:** 13 tickets from 10 accounts, mostly on the Starter plan. This is the biggest group by count.
+- **What's wrong:** Report figures show in dark grey on a black background.
+- **Why it's fourth:** It's cosmetic, and users can switch off dark mode as a workaround. But it's probably a single CSS change, and fixing it would remove the noisiest group of tickets.
+- **Caveat:** Three users filed it twice with identical text, so the count overstates how many people are affected.
+
+**5. Adding a second VAT number / entity is hard to find**
+- **Tickets:** 6, all answered with the same help article.
+- **What's wrong:** One Enterprise admin searched settings for 20 minutes. Better labelling or search terms in Settings would remove these tickets.
+
+### Keep an eye on
+- **Android app crashes on open since the Android 15 update.** Two reports on 7 Dec (T-4167, T-4168). This is new and could grow fast.
+- **Xero integration requests.** 3 accounts asked (T-4111, T-4145, T-4161), including Meridian (Enterprise).
+- **502 outage on 2 Dec, about 08:05–09:40.** It produced 8 tickets, all solved. Product doesn't need to fix anything, but a status page or incident banner would have prevented most of those tickets.
+
+### Process note
+Priority and tags aren't reliable. The tax bug was marked "low", and the bank duplicates were tagged as `login`, `other` and `integrations`. Grouping by tag would have hidden the two most serious issues.
+
+---
+
+**Left out:** refunds, cancellations, billing admin, one duplicate refund ticket, one spam ticket, and the payment reminders problem from 26–28 Nov, which was already solved and is outside the week.

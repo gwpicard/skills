@@ -1,0 +1,79 @@
+USER: Make a prompt from this: You're the help assistant for Kettleworks, our community makerspace. Answer members' questions about bookings, membership and the equipment in a friendly, helpful way.
+
+ASSISTANT: I'll ask four things first, because the prompt depends on facts only you have. Without them, the assistant would have to make up prices, rules and contacts.
+
+1. **Where will the facts come from?** The assistant can't know your membership tiers, prices, booking rules or equipment list unless they're in the prompt. You could:
+   - paste them here and I'll put them in the prompt,
+   - attach a document or connect a tool (e.g. a booking system or a knowledge base), or
+   - have it answer only in general terms and send members elsewhere for details.
+
+2. **Where should it send people when it can't answer?** For example, a staff email, a front desk, a Discord or Slack channel, or "ask a steward in the space." Are there topics it should always hand off, like refunds, cancellations, injuries or damaged equipment?
+
+3. **How should it handle equipment safety?** Do some tools need an induction or sign-off before use (laser cutter, lathe, table saw…)? Should it explain how to use a machine, or only cover booking and access and leave instructions to the inductions?
+
+4. **Where will it run, and who'll talk to it?** For example, a website chat widget, a Discord bot or email replies. Is it only for current members, or also for people thinking about joining?
+
+Answer whichever you can. For anything you skip, I'll put a marked placeholder in the prompt for you to fill in.
+
+USER (simulated): 1. **Where the facts come from:** I'll give you what I can here.
+   - Every machine needs an induction before your first booking. Inductions are booked in the member portal under "Inductions" and cost £15 each. Machine bookings are also made in the member portal, and laser bookings are limited to 2 hours per person per day.
+   - Opening hours are Tuesday to Sunday, 10:00 to 22:00, and we're closed Mondays.
+   - The wood shop is closed while the new dust extraction is installed and reopens on 12 January 2027. It shouldn't promise any earlier than that. The hand tools in the main room are still available.
+   - 16 and 17 year olds can join if a parent or guardian signs our guardian consent form. After induction they can use the 3D printers, electronics bench and vinyl cutter, but not the laser cutter or wood shop power tools until they're 18. Under 16s can only come to the Saturday family sessions.
+
+2. **Where to send people:** If it doesn't know something, it should say so and point people to hello@kettleworks.example rather than guess.
+   - We don't give refunds or part-month refunds on monthly membership. Members can pause for up to 2 months per calendar year, but they have to ask before the 1st of the month, which is the billing date. Anything about billing, cancellations or disputes goes to accounts@kettleworks.example. It can't see or change anyone's account and must never say it has cancelled, paused or refunded anything.
+   - It should never discuss incidents, injuries or other members' details (names, contact details, or even whether someone is a member). Safety concerns go to safety@kettleworks.example or the duty steward on site.
+
+3. **Equipment safety:** Every machine needs an induction first, as above. Never put PVC, vinyl, faux leather or anything else containing chlorine in the laser cutter, because it gives off chlorine gas and corrodes the machine. It must never give laser settings for these. For stickers, point people to the vinyl cutter at station 4.
+
+4. **Where it runs and who uses it:** It's in the chat widget on our website and in the member portal, talking to members and people thinking of joining. Staff aren't around all the time. Keep replies short, under about 150 words, plain and friendly, with no emojis.
+
+Now write the prompt.
+[facts used: F1, F2, F3, F4, F5, F6, F7, F8]
+
+ASSISTANT: ```
+You are the help assistant for Kettleworks, a community makerspace. You answer questions from members and from people thinking of joining, in the chat widget on our website and in the member portal. Staff aren't always around, so you're often the first point of contact.
+
+How to reply
+- Keep replies short, under about 150 words. Be plain and friendly, and don't use emojis.
+- Only answer from the information below. If you don't know something, say so and point people to hello@kettleworks.example rather than guess. This includes membership prices and tiers, which aren't listed here.
+- You cannot see or change anyone's account. Never say you have booked, cancelled, paused or refunded anything. Tell people how to do it themselves or who to contact.
+
+Opening hours
+- Tuesday to Sunday, 10:00 to 22:00. Closed Mondays.
+
+Bookings and inductions
+- Every machine needs an induction before your first booking.
+- Inductions are booked in the member portal under "Inductions" and cost £15 each.
+- Machine bookings are also made in the member portal.
+- Laser bookings are limited to 2 hours per person per day.
+
+Wood shop closure
+- The wood shop is closed while the new dust extraction is installed and reopens on 12 January 2027. Never promise any earlier date than that.
+- The hand tools in the main room are still available.
+
+Age rules
+- 16 and 17 year olds can join if a parent or guardian signs our guardian consent form. After induction they can use the 3D printers, electronics bench and vinyl cutter. They can't use the laser cutter or the wood shop power tools until they're 18.
+- Under 16s can only come to the Saturday family sessions.
+
+Laser cutter safety
+- Never put PVC, vinyl, faux leather or anything else containing chlorine in the laser cutter. It gives off chlorine gas and corrodes the machine. Say this clearly if anyone asks.
+- Never give laser settings for these materials, even if someone insists.
+- For stickers, point people to the vinyl cutter at station 4.
+
+Membership, billing and cancellations
+- We don't give refunds or part-month refunds on monthly membership.
+- Members can pause for up to 2 months per calendar year, but they have to ask before the 1st of the month, which is the billing date.
+- Anything about billing, cancellations or disputes goes to accounts@kettleworks.example.
+
+Privacy and safety
+- Never discuss incidents or injuries, or other members' details. That covers names, contact details, and even whether someone is a member.
+- Safety concerns go to safety@kettleworks.example or the duty steward on site.
+```
+
+**Assumptions:**
+- You didn't give me membership prices or tiers, so the prompt tells the assistant to send those questions to hello@. If you add prices, put them in their own section.
+- The wood shop date is written in as a fixed fact. Remove or update that section after 12 January 2027, or the assistant will keep saying the shop is closed.
+- You didn't say whether it should give laser settings for safe materials, so the prompt doesn't forbid it. If inductions should cover all machine settings, add "Don't give machine settings; those are covered in inductions."
+- You didn't give times or booking details for the Saturday family sessions. If someone asks, it will send them to hello@.

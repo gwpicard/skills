@@ -1,0 +1,32 @@
+USER: Make a prompt from this: Pull every action item out of meeting_notes.txt into a table with owner, task and due date (the actual date, not 'Friday' etc), sorted by due date. Leave out anything that was dropped or already done in the meeting, and use whoever ended up owning it.
+
+ASSISTANT: Here's the prompt:
+
+```
+Read meeting_notes.txt and pull out every action item into a markdown table with three columns: Owner, Task, Due Date.
+
+What to include:
+- Only items that were still open when the meeting ended. Leave out anything the group dropped, deferred indefinitely, or said was already done (including items finished during the meeting itself).
+- If ownership changed during the discussion (someone volunteered, it got reassigned, "actually, can you take that?"), list the final owner, not the first person mentioned.
+- If the same task comes up more than once, merge it into one row that reflects where it ended up.
+
+Due dates:
+- Give every date as an actual calendar date (e.g. 2026-12-11), never "Friday", "end of week", or "next sprint".
+- Work out relative dates from the meeting date in the notes, not from today. If the notes have no meeting date, say so and stop. Don't guess.
+- Where a phrase could mean two dates (e.g. "next Friday" said on a Wednesday), pick the likelier one and flag it.
+- If no due date was given, write "None stated". Don't make one up.
+
+Sorting: earliest due date first. Break ties by owner name. Put "None stated" rows at the bottom.
+
+Keep task descriptions short and specific, starting with a verb ("Send revised quote to Acme", not "Quote stuff").
+
+After the table, add a short "Notes" list only if needed, covering: the meeting date you used, any date you had to interpret, any owner that was unclear, and any item you left out where it wasn't obvious whether it was dropped. If there's nothing to flag, skip the Notes section.
+```
+
+A few things I added that weren't in your original request:
+- **Dates are worked out from the meeting date, not today.** Without this, a model reading old notes would turn "Friday" into this coming Friday.
+- **Missing dates aren't made up.** It writes "None stated" instead of guessing.
+- **Duplicate mentions are merged** into one row, so a task discussed twice doesn't appear twice.
+- **A Notes section for judgment calls**, so you can check any interpretation it made.
+
+If you'd rather get a CSV or a different date format, change the output line.

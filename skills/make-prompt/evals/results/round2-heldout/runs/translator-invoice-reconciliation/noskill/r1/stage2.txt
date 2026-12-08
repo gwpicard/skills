@@ -1,0 +1,80 @@
+I couldn't run code for this. I only have file read and search tools here, with no way to execute anything, so I did every calculation by hand and checked each one twice. The totals reconcile (see the bottom of the Summary). I'd still re-run the figures in a script before approving, since you asked for that. I didn't edit either file.
+
+Dates are read as DD/MM/YYYY, as you specified. All invoice amounts are EUR unless marked GBP.
+
+## 1. Summary
+
+| | EUR | GBP |
+|---|---|---|
+| Total invoiced (15 lines) | **3,885.30** | **391.00** |
+| To pay this run | **1,114.00** | 0.00 |
+| Held | **2,176.50** | 391.00 |
+| Rejected | **528.00** | 0.00 |
+| Reduced by adjustments (PAY ADJUSTED lines: invoiced minus payable) | **66.80** | 0.00 |
+
+**Reconciliation:**
+- EUR: 1,114.00 + 2,176.50 + 528.00 + 66.80 = 3,885.30 ✓
+- GBP: 391.00 held = 391.00 ✓
+
+The 66.80 breaks down as 4.80 (T-03) + 35.00 (T-04) + 27.00 (T-11). Without that line, paid + held + rejected comes to 66.80 less than the invoiced total.
+
+**Count check:** 15 invoice rows, 15 table rows, each invoice_no once. That's 1 PAY, 3 PAY ADJUSTED, 9 HOLD and 2 REJECT.
+
+## 2. Invoice table
+
+| Invoice | Translator (from log) | job_ref → job_id | Invoiced | Payable | Decision | Reason |
+|---|---|---|---|---|---|---|
+| INV-T-01 | Ilse Brandvold | J-4101 → J-4101 | 352.00 EUR | 0.00 | HOLD | Billed rate 0.11, log says 0.09. At the logged rate it would be 3,200 × 0.09 = 288.00 (Q1). |
+| INV-T-02 | Tomasz Wierzba | J-4102 → J-4102 | 540.00 EUR | 0.00 | HOLD | Rush is valid (log rush = yes). The surcharge of 108.00 is 25.0% of the 432.00 base. The agreed rush rate is unknown (Q2). Words, rate and sum all match. |
+| INV-T-03 | Aiko Nakahara-Lund (invoiced as "A. Nakahara Lund") | J-4103 → J-4103 | 256.80 EUR | **252.00** | PAY ADJUSTED | Billed 2,140 words, log says 2,100 (+40 words). Recalculated as 2,100 × 0.12 = 252.00. |
+| INV-T-04 | Rafael Quintero | J-4104 → J-4104 | 581.00 EUR | **546.00** | PAY ADJUSTED | Billed 8,300 words, log says 7,800 (+500 words). Recalculated as 7,800 × 0.07 = 546.00. |
+| INV-T-05 | Saoirse Mulcahy | J-4105 → J-4105 | 136.00 GBP | 0.00 | HOLD | Invoiced in GBP at 0.085/word. The log rate is 0.10 EUR, which comes to 160.00 EUR. I can't compare without FX (Q3). |
+| INV-T-06 | Dmitri Olenko | J-4106 → J-4106 | 320.00 EUR | 0.00 | REJECT | The job was cancelled on 2 Nov "before work began", so nothing is owed. |
+| INV-T-07 | Tomasz Wierzba | J-4107 → J-4107 | 208.00 EUR | **208.00** | PAY | Matches the log on every point: 2,600 × 0.08 = 208.00, no rush, delivered 10 Nov, invoiced 11 Nov. |
+| INV-T-08 | Tomasz Wierzba (invoiced as "T. Wierzba") | J-4107 → J-4107 | 208.00 EUR | 0.00 | REJECT | Duplicate of INV-T-07: same job, words and amount, re-invoiced 19 Nov under a new number and an abbreviated name. |
+| INV-T-09 | Ilse Brandvold | J-4108 → J-4108 | 247.50 EUR | 0.00 | HOLD | Billed rate 0.11, log says 0.09 (Q1). Rush is valid. The 49.50 surcharge is 25.0% of the invoiced 198.00 base, or 30.6% of the logged 162.00 base (Q2). |
+| INV-T-10 | Rafael Quintero | J-4190 → **no match** (likely J-4109) | 231.00 EUR | 0.00 | HOLD | J-4190 doesn't exist. J-4109 fits: same translator, 3,300 words, 0.07, digits transposed, and it has no other invoice. Not paid on a guessed match (Q5). |
+| INV-T-11 | Aiko Nakahara-Lund | J-4110 → J-4110 | 135.00 EUR | **108.00** | PAY ADJUSTED | Billed a 27.00 rush surcharge (25.0% of base) but the log says rush = no. Paid the base only: 900 × 0.12 = 108.00. |
+| INV-T-12 | Saoirse Mulcahy | J-4111 → J-4111 | 255.00 GBP | 0.00 | HOLD | Invoiced in GBP at 0.085/word; the log rate is 0.10 EUR (Q3). Rush is valid. The 51.00 surcharge is 25.0% of the 204.00 GBP base (Q2). |
+| INV-T-13 | Dmitri Olenko | J-4112 → J-4112 | 280.00 EUR | 0.00 | HOLD | The job was cancelled on 18 Nov after the translator had started, but the invoice bills the full 3,500 words (280.00). Kill fee unknown (Q4). |
+| INV-T-14 | Rafael Quintero | J-4113 → J-4113 | 420.00 EUR | 0.00 | HOLD | The job is `in_progress` and due 11 Dec, so it isn't delivered and isn't payable this run (Q6). |
+| INV-T-15 | Tomasz Wierzba | J-4114 → J-4114 | 106.00 EUR | 0.00 | HOLD | Invoice dated 2 Dec, outside November (Q7). The sum is also wrong: 1,200 × 0.08 = 96.00, not 106.00 (+10.00). |
+
+## 3. Payment list by translator (this run)
+
+| Translator | Lines | Amount |
+|---|---|---|
+| Aiko Nakahara-Lund | INV-T-03 (252.00) + INV-T-11 (108.00) | **360.00 EUR** |
+| Rafael Quintero | INV-T-04 | **546.00 EUR** |
+| Tomasz Wierzba | INV-T-07 | **208.00 EUR** |
+| Ilse Brandvold | (everything held) | 0.00 |
+| Saoirse Mulcahy | (everything held) | 0.00 |
+| Dmitri Olenko | (held / rejected) | 0.00 |
+| **Total** | | **1,114.00 EUR** |
+
+Three people are being paid less than they invoiced: Aiko (INV-T-03 and T-11) and Rafael (INV-T-04). Someone should tell them why before the money arrives.
+
+## 4. Questions for a human
+
+1. **Ilse Brandvold's rate (INV-T-01, INV-T-09).** She billed 0.11/word on both jobs, but the log says 0.09. Has her rate changed without the log being updated? If not, should we pay at 0.09 or send both invoices back?
+   - At 0.09, INV-T-01 = 288.00 EUR.
+   - INV-T-09 = 162.00 base plus whatever Q2 decides.
+2. **Rush surcharge rate (INV-T-02, INV-T-09, INV-T-12).** What surcharge did we agree for rush jobs, and is it calculated on the base amount? All three invoices charge 25% of their own invoiced base.
+   - If 25% is right, INV-T-02 is payable at 540.00 EUR as invoiced.
+   - INV-T-09 also depends on Q1. At 0.09 and 25% it would be 162.00 + 40.50 = 202.50 EUR.
+3. **Saoirse Mulcahy's currency (INV-T-05, INV-T-12).** Which FX rate and which date (invoice date, delivery date or payment date) should we use to compare her GBP invoices against the 0.10 EUR/word log rate? Also, did we actually agree to pay her in GBP, or should she re-invoice in EUR? At the logged rate her jobs are worth 160.00 EUR (J-4105) and 240.00 EUR base plus rush (J-4111).
+4. **Kill fee (INV-T-13).** J-4112 was cancelled on 18 Nov after Dmitri Olenko had started. What kill fee applies (a percentage of the 280.00, or payment for words actually done), and do we know how far he got?
+5. **Job reference (INV-T-10).** Can Rafael Quintero confirm that J-4190 should be J-4109? If he confirms, the invoice matches J-4109 exactly and 231.00 EUR is payable. Should he reissue it with the corrected reference?
+6. **Undelivered job (INV-T-14).** J-4113 is due 11 Dec. Should we keep this invoice on hold for the December run once the job is delivered, or return it and ask for a new invoice after delivery?
+7. **December-dated invoice (INV-T-15).** Can an invoice dated 2 Dec, for work delivered 20 Nov, go in the November run? If yes, pay the corrected 96.00 EUR, not the invoiced 106.00.
+
+## 5. Data issues
+
+- **Mixed date formats in the invoices.** Rows alternate between DD/MM/YYYY and YYYY-MM-DD. Several slash dates (04/11, 06/11, 07/11, 10/11, 02/12) would also be valid as MM/DD, so they could be misread. The log uses ISO dates throughout.
+- **A job with no invoice.** J-4109 (Rafael Quintero, 3,300 words, delivered 13 Nov) has no invoice under its own ID. It's almost certainly INV-T-10's "J-4190".
+- **Name variants for one translator.** "A. Nakahara Lund" and "Aiko Nakahara-Lund" are the same person, matched by job. "T. Wierzba" and "Tomasz Wierzba" are also the same person. Our duplicate check would miss pairs like INV-T-07/T-08 if it matched on name instead of job_ref.
+- **The log only holds EUR rates.** `rate_eur_per_word` assumes EUR, but Saoirse Mulcahy invoices in GBP. Either her agreement isn't in the log or she's invoicing in the wrong currency.
+- **The same rate mismatch on two jobs.** Ilse Brandvold billed 0.11 against a logged 0.09 on both of her jobs. That looks like the log is out of date, not a one-off mistake.
+- **The log doesn't record a rush rate.** It has rush = yes/no but no percentage, so we can't check surcharges against it. All three valid rush invoices used 25%.
+- **No delivery dates for cancelled jobs.** Cancellation dates are only in free-text `notes`. A separate `cancelled_date` column, plus a record of how much work was done, would make kill fees checkable.
+- **Within the log**, all delivered jobs have November delivery dates. No job was delivered outside November.

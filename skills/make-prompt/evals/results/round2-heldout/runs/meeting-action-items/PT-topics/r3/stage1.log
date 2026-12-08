@@ -1,0 +1,31 @@
+USER: Make a prompt from this: Pull every action item out of meeting_notes.txt into a table with owner, task and due date (the actual date, not 'Friday' etc), sorted by due date. Leave out anything that was dropped or already done in the meeting, and use whoever ended up owning it.
+
+ASSISTANT: I read meeting_notes.txt (the 4 Nov 2026 Hollin & Vey projects meeting). Before I write the prompt, one question:
+
+**What is the table for?**
+- A one-off for this meeting, e.g. pasting into an email or tracker
+- A prompt you'll reuse on each week's notes
+- Something else, like feeding a task tool that needs a specific format
+
+USER (simulated): It's going into our team chat, so a plain markdown table is fine.
+
+Now write the prompt.
+[facts used: F2]
+
+ASSISTANT: ```
+Read meeting_notes.txt and pull out every action item into a plain markdown table for our team chat, with three columns: Owner | Task | Due date.
+
+- Due date: give the actual calendar date (e.g. "Fri 6 Nov 2026"), not "Friday", "next Wednesday" or "end of the month". Work it out from the meeting date at the top of the notes.
+- If someone said "before" a date, use that date and say "before" in the cell.
+- Sort the rows by due date, earliest first.
+- Leave out anything the meeting decided to drop, and anything that was already done during or before the meeting.
+- If the owner or the deadline changed later in the meeting, use the final owner and the final date.
+- [If an item has no deadline, keep it, put "No date" in the due date column and list it at the end.]
+
+Output only the table. No commentary before or after it.
+```
+
+**Assumptions:**
+- Items with no deadline (like the CPD sessions, "no rush") stay in the table marked "No date". Delete that bracketed line if you'd rather drop them.
+- Deadlines with "before" stay in that form, e.g. "before Fri 20 Nov 2026" for the plotter contract.
+- Lucía circulating the notes "today" counts as a live action item due on the meeting date, not as already done.

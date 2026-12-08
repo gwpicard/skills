@@ -1,0 +1,75 @@
+You're checking freelance translators' November invoices before we run payments. You'll produce
+a list of what to pay, what to hold and what to reject, with a reason for every line. Someone in
+finance will use your output to approve the payment run, so they need to be able to trust each
+figure and trace it back to the source data without redoing your work.
+
+## Inputs
+- invoices_nov.csv: one row per invoice line. Columns: invoice_no, translator_name, job_ref,
+  words_billed, rate, currency, rush_surcharge, amount, invoice_date
+- job_log.csv: our record of jobs. Columns: job_id, client, translator, language_pair, words,
+  rate_eur_per_word, rush, status, delivered_date, notes
+
+job_log.csv is the source of truth for what we commissioned and agreed. The invoice is the
+translator's claim against it. Don't edit either file. Do the arithmetic in code, not in your head.
+
+## What to check on each invoice
+1. **Match to a job.** Join on job_ref = job_id. If there's no exact match, look for a likely
+   intended job (same translator, same word count, a near-identical ID) and say which one. Don't
+   pay against a guessed match. Hold it and explain.
+2. **Translator.** Names on invoices aren't always written the same way (initials, hyphens,
+   abbreviations). Treat them as the same person only when the job match makes it clear. Flag
+   anything ambiguous.
+3. **Duplicates.** Check whether the same job_ref is invoiced more than once, including under
+   different invoice numbers or name spellings. Only one invoice per job can be paid.
+4. **Job status.** Only jobs with status `delivered` are payable. Read the `notes` column. A
+   cancelled job may still be owed something, depending on whether work had started. Anything
+   not yet delivered isn't payable this run.
+5. **Words.** Compare words_billed with words in the log. Pay on the logged count unless the
+   notes say otherwise. Report the difference.
+6. **Rate and currency.** Compare the invoice rate with rate_eur_per_word. If the invoice is in
+   a different currency from the log rate, don't convert it yourself. Flag it.
+7. **Rush surcharge.** A surcharge is only valid where the log says rush = yes. Report the
+   surcharge as a percentage of the base amount. Don't decide whether that percentage is correct
+   (see "Don't decide").
+8. **Arithmetic.** Recalculate words × rate + surcharge and compare the result with the invoice
+   amount.
+9. **Period.** Dates use both DD/MM/YYYY and YYYY-MM-DD. Normalise them before comparing. Flag
+   invoices dated outside November and jobs delivered outside November.
+
+## Don't decide; hold and ask
+Some answers depend on policy you don't have. Don't invent it. Mark the line HOLD and write the
+exact question a human needs to answer. These include:
+- what the agreed rush surcharge rate is
+- which FX rate and date to use for non-EUR invoices
+- what kill fee applies when a job was cancelled after work began
+- whether to pay an invoice at the logged rate when the translator billed a higher one, or send
+  it back
+
+## Decision for each invoice
+- **PAY**: matches the log on every point. Payable amount = the invoiced amount.
+- **PAY ADJUSTED**: the only problems are ones the log settles outright (for example the words
+  billed are higher than logged, or the sum is wrong). Payable amount = the figure recalculated
+  from the log. Show both figures.
+- **HOLD**: needs a human decision or more information. Payable amount = 0 for this run. Give
+  the question.
+- **REJECT**: shouldn't be paid as submitted (a duplicate, or a job cancelled before work
+  started). Payable amount = 0. Give the reason.
+
+If you're unsure between two decisions, pick the more cautious one. Over-paying costs us more
+than holding a payment for a week.
+
+## Output
+1. **Summary**: total invoiced, total to pay this run, total held, total rejected. Give EUR
+   separately from any other currency and don't add currencies together.
+2. **Table**: one row per invoice with invoice_no, translator (canonical name from the log),
+   job_ref → matched job_id, invoiced amount + currency, payable amount, decision, reason (one
+   line and specific, e.g. "billed 8,300 words, log says 7,800").
+3. **Payment list by translator**: what each person gets paid this run, for whoever runs the
+   payments.
+4. **Questions for a human**: one numbered list of every HOLD question, grouped where one answer
+   settles several lines.
+5. **Data issues**: anything you noticed in the files themselves that isn't tied to a single
+   invoice (e.g. inconsistent date formats, jobs in the log with no invoice).
+
+Before you finish, check that every invoice row appears in the table exactly once, and that
+paid + held + rejected adds up to the total invoiced in each currency.

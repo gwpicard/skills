@@ -1,0 +1,66 @@
+# November freelance invoices: payment run summary for Marta Edvik
+
+I checked all 15 invoices against the job log. 14 are dated on or before 30 November. One is dated 2 December and goes in the next run. I have not made or scheduled any payments.
+
+**Total to pay in this run: €3,058.77** (€2,061.77 as invoiced + €997.00 adjusted). Three invoices, €948.00 in total, are on hold. One invoice for €96.00 is in the next run and is not part of this total.
+
+## 1. Pay as invoiced
+
+| Invoice | Translator | Job ref | Amount | Note |
+|---|---|---|---|---|
+| INV-T-01 | Ilse Brandvold | J-4101 | €352.00 | Negotiated rate of €0.11 applies |
+| INV-T-02 | Tomasz Wierzba | J-4102 | €540.00 | Log confirms rush; 25% surcharge is correct |
+| INV-T-03 | Aiko Nakahara-Lund (invoiced as "A. Nakahara Lund") | J-4103 | €256.80 | 2,140 words vs 2,100 in log, 1.9% over, within the 2% limit |
+| INV-T-05 | Saoirse Mulcahy | J-4105 | £136.00 → €159.12 | Converted at 1.17 |
+| INV-T-07 | Tomasz Wierzba | J-4107 | €208.00 | |
+| INV-T-09 | Ilse Brandvold | J-4108 | €247.50 | Rate €0.11; log confirms rush; surcharge €49.50 is correct |
+| INV-T-12 | Saoirse Mulcahy | J-4111 | £255.00 → €298.35 | Log confirms rush; converted at 1.17 |
+| **Total** | | | **€2,061.77** | |
+
+## 2. Pay adjusted amount
+
+| Invoice | Translator | Job ref | Invoiced | Pay (EUR) | Reason |
+|---|---|---|---|---|---|
+| INV-T-04 | Rafael Quintero | J-4104 | €581.00 | €546.00 | Word count 6.4% over log (8,300 vs 7,800), paid at log count |
+| INV-T-10 | Rafael Quintero | J-4109 (invoiced as J-4190) | €231.00 | €231.00 | Job ref corrected J-4190 → J-4109. J-4190 doesn't exist; same translator, 3,300 words and €0.07 match J-4109 |
+| INV-T-11 | Aiko Nakahara-Lund | J-4110 | €135.00 | €108.00 | Rush not in log, €27.00 surcharge removed |
+| INV-T-13 | Dmitri Olenko | J-4112 | €280.00 | €112.00 | Kill fee of 40% of €280.00 job value; client cancelled after work started |
+| **Total** | | | €1,227.00 | **€997.00** | |
+
+## 3. Hold
+
+| Invoice | Translator | Job ref | Invoiced | Reason |
+|---|---|---|---|---|
+| INV-T-06 | Dmitri Olenko | J-4106 | €320.00 | Client cancelled on 2026-11-02 before work began, so nothing is due |
+| INV-T-08 | Tomasz Wierzba (invoiced as "T. Wierzba") | J-4107 | €208.00 | Duplicate of INV-T-07, which is being paid |
+| INV-T-14 | Rafael Quintero | J-4113 | €420.00 | Job still in progress. Due 2026-12-11; hold until delivered |
+| **Total** | | | **€948.00** | |
+
+## Totals for this run
+
+| Group | EUR |
+|---|---|
+| Pay as invoiced | €2,061.77 |
+| Pay adjusted | €997.00 |
+| **Total to pay this run** | **€3,058.77** |
+| Hold (invoiced value, not paid) | €948.00 |
+
+## Next run (not included in this run's total)
+
+| Invoice | Translator | Job ref | Date | Would pay (EUR) | Issue |
+|---|---|---|---|---|---|
+| INV-T-15 | Tomasz Wierzba | J-4114 | 02/12/2026 | €96.00 | Invoice total is wrong: 1,200 × €0.08 = €96.00, but he invoiced €106.00 |
+| **Total** | | | | **€96.00** | |
+
+## Follow-ups
+
+1. **Correct a job ref:** INV-T-10 should be J-4109, not J-4190.
+2. **Update the job log:** Ilse Brandvold's rate on J-4101 and J-4108 should be €0.11, not €0.09.
+3. **Update the job log:** Saoirse Mulcahy's jobs show €0.10 per word, but she is agreed to invoice £0.085 per word (about €0.0995 at 1.17). The log should record the GBP arrangement.
+4. **Check with the project manager:** confirm J-4110 (Aiko Nakahara-Lund) really wasn't a rush job. If the log is wrong, the €27.00 surcharge would be due.
+5. **Check with the project manager:** Rafael Quintero billed 8,300 words on J-4104 but the log shows 7,800. Confirm whether extra words were added and the log was never updated.
+6. **Tell the translators:**
+   - Dmitri Olenko: INV-T-06 won't be paid because the job was cancelled before work began. INV-T-13 is paid as a 40% kill fee.
+   - Tomasz Wierzba: INV-T-08 is a duplicate. INV-T-15 has an error (€96.00, not €106.00).
+   - Rafael Quintero: INV-T-14 is on hold until J-4113 is delivered (due 11 Dec).
+7. **Check INV-T-14 for the next run:** once J-4113 is delivered, its €420.00 (6,000 × €0.07) can go in, subject to the delivered word count.

@@ -1,0 +1,1 @@
+{"name": "demo", "kind": "simple", "raw_request": "turn notes.txt into a bulleted list", "materials": ["notes.txt"], "stage2": {"mode": "single", "inputs": []}, "exact_checks": [{"name": "has-bullets", "pattern": "^- ", "flags": "", "expect": "present"}]}

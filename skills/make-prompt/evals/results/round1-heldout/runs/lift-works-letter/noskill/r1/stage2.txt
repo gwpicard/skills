@@ -1,0 +1,64 @@
+**Larchmont Court Residents' Committee**
+
+[DATE]
+
+Dear Resident,
+
+**Replacing both lifts at Larchmont Court**
+
+**First, about the £240 levy: you do not need to pay it.** In November we wrote asking each flat for £240 towards the lift works. That levy is now **cancelled**. Our insurer has agreed to cover part of the cost, and the building's reserve fund will cover the rest.
+
+**If you have already paid**, you will get your £240 back by the end of February 2027. It will go back to the account you paid from. You don't need to do anything.
+
+**Why the lifts are being replaced**
+
+Both lifts failed their safety inspection in September, so they need to be replaced completely. The work will be done by Verrow Lifts Ltd.
+
+**When the work will happen**
+
+We will replace one lift at a time, so **one lift will keep working throughout**. The only exception is a three-day power changeover in April, when **both lifts will be off**.
+
+| Dates | Lift A (east, stair side) | Lift B (west, bin store side) |
+|---|---|---|
+| Mon 15 Feb – Fri 9 Apr 2027 | Out of service | **Working** |
+| **Mon 12 – Wed 14 Apr 2027** | **Out of service** | **Out of service** |
+| Thu 15 Apr – Fri 11 Jun 2027 | **Working** | Out of service |
+| Mon 14 – Tue 15 Jun 2027 | Working* | Working* |
+
+\*Final safety checks: a lift may stop for short spells of less than an hour each time.
+
+**Working hours:** 8:00am to 5:00pm, Monday to Friday only. There will be no work at weekends.
+
+**Help on the days when both lifts are off (12–14 April)**
+
+Verrow will have porters on site to help you on the stairs, carry your shopping and take your bins down.
+
+> **REGISTRATION DEADLINE (this is not a works date): Friday 26 March 2027**
+> If you will need the porters, please let us know by this date so we can plan for the right number of people.
+> **Call or text:** 07700 900418 (committee lift line)
+> **Email:** lifts@larchmontcourt.example
+
+**If you have mobility needs or other worries**
+
+If the lift works will make things difficult for you or someone in your home, please contact the committee lift line on **07700 900418**. We will work with you to make arrangements.
+
+Thank you for your patience while this work is done. Afterwards Larchmont Court will have two new, safe and reliable lifts.
+
+Yours sincerely,
+
+P. Anand
+Secretary, on behalf of the Larchmont Court Residents' Committee
+
+---
+
+**Things in the sources that looked inconsistent or unclear**
+
+1. **Lift B takes a bit longer than 8 weeks.** The 3 December notes say each lift takes 8 weeks. Lift A's dates (Mon 15 Feb to Fri 9 Apr) fit that. Lift B's dates (Thu 15 Apr to Fri 11 Jun) come to 8 weeks and 2 days. I used the dates in the schedule, but it's worth checking with Verrow.
+2. **Whether the lifts are off overnight during the changeover.** The schedule shows working hours of 8:00–17:00 on 12–14 April, but it also says both lifts are "out of service". It doesn't say whether either lift works in the evenings or overnight. That matters a lot for residents who can't use the stairs, so I didn't make a claim either way.
+3. **When the porters are available.** The sources say there will be two porters "on site" on the changeover days but don't give their hours. I assumed they match the working hours but didn't put that in the letter.
+4. **Hours for the final safety checks.** The working hours field is blank for 14–15 June, so I didn't say when the short interruptions might happen.
+5. **The registration deadline matches an old works date.** Friday 26 March 2027 was the end date for Lift A in the November plan. Residents probably never saw that plan, but anyone who did might be confused. That's why the letter labels it clearly as a deadline.
+6. **Payments still on their way.** The levy was due by 31 January, so some residents may pay between now and then, for example by standing order. The letter covers them with "if you have already paid". The treasurer may need to check whether a refund by the end of February can still be met for those late payments.
+7. **Lift A after its replacement.** The schedule shows Lift A as out of service during the changeover even though it has been replaced by then. I took that to mean it comes back into use on Thu 15 April.
+
+As you asked, the letter leaves out the Castell dispute, any named residents, and the internal task notes. It also leaves out the insurance figure (£11,200) and the number of flats that have already paid.

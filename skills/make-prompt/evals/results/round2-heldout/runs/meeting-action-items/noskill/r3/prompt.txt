@@ -1,0 +1,19 @@
+Read meeting_notes.txt and pull out every action item into a markdown table with three columns: Owner, Task, Due Date.
+
+How to decide what goes in the table:
+
+- Leave out any item that was dropped, cancelled or deferred indefinitely during the meeting, and any item someone said was already done.
+- If an item was handed from one person to another during the discussion, list only the final owner. If ownership was never settled, put "Unassigned".
+- If the same task comes up more than once, merge it into one row using the latest details (owner, scope, deadline).
+- Write each task as a short, specific action, e.g. "Send revised pricing deck to client" rather than "pricing stuff".
+
+Due dates:
+
+- Turn every relative date ("Friday", "next week", "end of month", "EOD tomorrow") into an actual calendar date in YYYY-MM-DD format. Count from the meeting date written in the notes, not from today.
+- If the notes don't say when the meeting took place, stop and ask me for the date. Don't guess.
+- If a deadline is vague ("next week", "end of Q1"), use the last working day of that period and add "(approx.)".
+- If an item has no deadline at all, put "None".
+
+Sorting: sort by due date, earliest first. Put "None" rows at the bottom.
+
+Below the table, add a short "Excluded / unclear" list. Include each dropped or completed item you left out, with a few words on why, and anything where the owner or date was ambiguous. This lets me check what you decided.

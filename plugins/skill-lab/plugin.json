@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "skill-lab",
+  "version": "0.1.0",
+  "description": "Create, inspect, test and improve agent skills and plugins. Experimental.",
+  "author": {
+    "name": "Guillaume Picard"
+  },
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "evaluation",
+    "optimisation"
+  ]
+}

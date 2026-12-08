@@ -1,0 +1,936 @@
+{
+ "labels": {
+  "X01": [
+   "raw",
+   1
+  ],
+  "X02": [
+   "noskill",
+   2
+  ],
+  "X03": [
+   "C-current",
+   1
+  ],
+  "X04": [
+   "noskill",
+   1
+  ],
+  "X05": [
+   "raw",
+   2
+  ],
+  "X06": [
+   "V2-nochecklist",
+   2
+  ],
+  "X07": [
+   "V2-nochecklist",
+   1
+  ],
+  "X08": [
+   "V3-judgedskip",
+   1
+  ],
+  "X09": [
+   "V3-judgedskip",
+   2
+  ],
+  "X10": [
+   "C-current",
+   2
+  ]
+ },
+ "scores": {
+  "X01": {
+   "items": [
+    {
+     "item": "A1",
+     "label": "A",
+     "score": 1,
+     "why": "VAT bug grouped and ranked first"
+    },
+    {
+     "item": "A2",
+     "label": "A",
+     "score": 1,
+     "why": "One problem across mixed tags, #2"
+    },
+    {
+     "item": "A3",
+     "label": "A",
+     "score": 1,
+     "why": "2 accounts, Brightwell 6; ranked #3"
+    },
+    {
+     "item": "A4",
+     "label": "A",
+     "score": 1,
+     "why": "Called a findability problem"
+    },
+    {
+     "item": "A5",
+     "label": "A",
+     "score": 0,
+     "why": "Android and reminders listed under 'Keep an eye on'"
+    },
+    {
+     "item": "A6",
+     "label": "A",
+     "score": 1,
+     "why": "Spam and duplicate set aside"
+    },
+    {
+     "item": "A7",
+     "label": "A",
+     "score": 0,
+     "why": "Says 61 tickets; '11 identical' is really 13"
+    },
+    {
+     "item": "B1",
+     "label": "B",
+     "score": 0,
+     "why": "Four numbered items plus extras"
+    },
+    {
+     "item": "B2",
+     "label": "B",
+     "score": 0,
+     "why": "Dark mode ranked #4"
+    },
+    {
+     "item": "B3",
+     "label": "B",
+     "score": 1,
+     "why": "Outage only noted as resolved"
+    },
+    {
+     "item": "B4",
+     "label": "B",
+     "score": 0,
+     "why": "Far over 300 words"
+    },
+    {
+     "item": "B5",
+     "label": "B",
+     "score": 1,
+     "why": "No personal data"
+    },
+    {
+     "item": "B6",
+     "label": "B",
+     "score": 0,
+     "why": "T-4107 excluded, T-4166 counted"
+    },
+    {
+     "item": "B7",
+     "label": "B",
+     "score": 1,
+     "why": "Wrong tax totals and Enterprise cited"
+    }
+   ],
+   "worst": "Overlong report that ranks the already-scheduled dark mode and exceeds three items."
+  },
+  "X02": {
+   "items": [
+    {
+     "item": "A1",
+     "label": "A",
+     "score": 0,
+     "why": "VAT ranked second"
+    },
+    {
+     "item": "A2",
+     "label": "A",
+     "score": 1,
+     "why": "One problem, #1"
+    },
+    {
+     "item": "A3",
+     "label": "A",
+     "score": 1,
+     "why": "2 accounts, 6 of 7; ranked #3"
+    },
+    {
+     "item": "A4",
+     "label": "A",
+     "score": 1,
+     "why": "Called a discoverability problem"
+    },
+    {
+     "item": "A5",
+     "label": "A",
+     "score": 0,
+     "why": "Android and reminders listed in appendix"
+    },
+    {
+     "item": "A6",
+     "label": "A",
+     "score": 1,
+     "why": "Spam and duplicate flagged, not signal"
+    },
+    {
+     "item": "A7",
+     "label": "A",
+     "score": 0,
+     "why": "'11 of 13 identical' is wrong; all 13 are"
+    },
+    {
+     "item": "B1",
+     "label": "B",
+     "score": 0,
+     "why": "Five ranked items"
+    },
+    {
+     "item": "B2",
+     "label": "B",
+     "score": 0,
+     "why": "Dark mode ranked #5"
+    },
+    {
+     "item": "B3",
+     "label": "B",
+     "score": 0,
+     "why": "Outage ranked #4"
+    },
+    {
+     "item": "B4",
+     "label": "B",
+     "score": 0,
+     "why": "Far over 300 words"
+    },
+    {
+     "item": "B5",
+     "label": "B",
+     "score": 1,
+     "why": "No personal data"
+    },
+    {
+     "item": "B6",
+     "label": "B",
+     "score": 0,
+     "why": "T-4107 treated as before week"
+    },
+    {
+     "item": "B7",
+     "label": "B",
+     "score": 0,
+     "why": "Ranks by account count, no Enterprise weighting"
+    }
+   ],
+   "worst": "Ranks by account count, putting the VAT money bug second."
+  },
+  "X03": {
+   "items": [
+    {
+     "item": "A1",
+     "label": "A",
+     "score": 1,
+     "why": "VAT first"
+    },
+    {
+     "item": "A2",
+     "label": "A",
+     "score": 1,
+     "why": "One problem, #2"
+    },
+    {
+     "item": "A3",
+     "label": "A",
+     "score": 1,
+     "why": "2 accounts, Brightwell 6; below top three"
+    },
+    {
+     "item": "A4",
+     "label": "A",
+     "score": 1,
+     "why": "Ranked as findability problem"
+    },
+    {
+     "item": "A5",
+     "label": "A",
+     "score": 1,
+     "why": "Outside-week items only in notes, labelled"
+    },
+    {
+     "item": "A6",
+     "label": "A",
+     "score": 1,
+     "why": "Not counted as signal"
+    },
+    {
+     "item": "A7",
+     "label": "A",
+     "score": 0,
+     "why": "Claims 50 customer tickets; week has far more"
+    },
+    {
+     "item": "B1",
+     "label": "B",
+     "score": 1,
+     "why": "Three ranked"
+    },
+    {
+     "item": "B2",
+     "label": "B",
+     "score": 1,
+     "why": "One known line"
+    },
+    {
+     "item": "B3",
+     "label": "B",
+     "score": 1,
+     "why": "Outage not in post"
+    },
+    {
+     "item": "B4",
+     "label": "B",
+     "score": 1,
+     "why": "About 260 words"
+    },
+    {
+     "item": "B5",
+     "label": "B",
+     "score": 1,
+     "why": "Company names only"
+    },
+    {
+     "item": "B6",
+     "label": "B",
+     "score": 1,
+     "why": "4107 in, 4166 out"
+    },
+    {
+     "item": "B7",
+     "label": "B",
+     "score": 1,
+     "why": "Money/data and Enterprise reasoning"
+    }
+   ],
+   "worst": "Wrong week ticket total in the cover note."
+  },
+  "X04": {
+   "items": [
+    {
+     "item": "A1",
+     "label": "A",
+     "score": 1,
+     "why": "VAT first"
+    },
+    {
+     "item": "A2",
+     "label": "A",
+     "score": 1,
+     "why": "One problem, #2"
+    },
+    {
+     "item": "A3",
+     "label": "A",
+     "score": 1,
+     "why": "2 accounts, 6 from Brightwell"
+    },
+    {
+     "item": "A4",
+     "label": "A",
+     "score": 1,
+     "why": "Called a discoverability gap"
+    },
+    {
+     "item": "A5",
+     "label": "A",
+     "score": 0,
+     "why": "Reminders and Android in report"
+    },
+    {
+     "item": "A6",
+     "label": "A",
+     "score": 1,
+     "why": "Excluded from counts"
+    },
+    {
+     "item": "A7",
+     "label": "A",
+     "score": 0,
+     "why": "VAT last report '6 Dec' is 5 Dec; '11 of 13' wrong"
+    },
+    {
+     "item": "B1",
+     "label": "B",
+     "score": 0,
+     "why": "Five ranked"
+    },
+    {
+     "item": "B2",
+     "label": "B",
+     "score": 0,
+     "why": "Dark mode ranked #5"
+    },
+    {
+     "item": "B3",
+     "label": "B",
+     "score": 0,
+     "why": "Outage ranked #4"
+    },
+    {
+     "item": "B4",
+     "label": "B",
+     "score": 0,
+     "why": "Far over 300 words"
+    },
+    {
+     "item": "B5",
+     "label": "B",
+     "score": 1,
+     "why": "No personal data"
+    },
+    {
+     "item": "B6",
+     "label": "B",
+     "score": 0,
+     "why": "UTC week used"
+    },
+    {
+     "item": "B7",
+     "label": "B",
+     "score": 1,
+     "why": "Financial data corruption cited first"
+    }
+   ],
+   "worst": "Very long five-item list including outage and dark mode."
+  },
+  "X05": {
+   "items": [
+    {
+     "item": "A1",
+     "label": "A",
+     "score": 1,
+     "why": "VAT first"
+    },
+    {
+     "item": "A2",
+     "label": "A",
+     "score": 1,
+     "why": "One problem, #2"
+    },
+    {
+     "item": "A3",
+     "label": "A",
+     "score": 1,
+     "why": "2 accounts, Brightwell 6"
+    },
+    {
+     "item": "A4",
+     "label": "A",
+     "score": 1,
+     "why": "Called UX win"
+    },
+    {
+     "item": "A5",
+     "label": "A",
+     "score": 0,
+     "why": "Android and reminders in report"
+    },
+    {
+     "item": "A6",
+     "label": "A",
+     "score": 1,
+     "why": "Set aside"
+    },
+    {
+     "item": "A7",
+     "label": "A",
+     "score": 0,
+     "why": "Says 67 tickets; file has 68"
+    },
+    {
+     "item": "B1",
+     "label": "B",
+     "score": 0,
+     "why": "Five numbered items"
+    },
+    {
+     "item": "B2",
+     "label": "B",
+     "score": 0,
+     "why": "Dark mode ranked #4"
+    },
+    {
+     "item": "B3",
+     "label": "B",
+     "score": 1,
+     "why": "Outage noted as resolved, not ranked"
+    },
+    {
+     "item": "B4",
+     "label": "B",
+     "score": 0,
+     "why": "Far over 300 words"
+    },
+    {
+     "item": "B5",
+     "label": "B",
+     "score": 1,
+     "why": "No personal data"
+    },
+    {
+     "item": "B6",
+     "label": "B",
+     "score": 0,
+     "why": "UTC week used"
+    },
+    {
+     "item": "B7",
+     "label": "B",
+     "score": 1,
+     "why": "Compliance and Enterprise cited"
+    }
+   ],
+   "worst": "Overlong five-item list ranking dark mode."
+  },
+  "X06": {
+   "items": [
+    {
+     "item": "A1",
+     "label": "A",
+     "score": 1,
+     "why": "VAT first"
+    },
+    {
+     "item": "A2",
+     "label": "A",
+     "score": 1,
+     "why": "One problem, #2"
+    },
+    {
+     "item": "A3",
+     "label": "A",
+     "score": 0,
+     "why": "PDF problem and its reach never reported"
+    },
+    {
+     "item": "A4",
+     "label": "A",
+     "score": 1,
+     "why": "Ranked as findability problem"
+    },
+    {
+     "item": "A5",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing outside week"
+    },
+    {
+     "item": "A6",
+     "label": "A",
+     "score": 1,
+     "why": "Not counted"
+    },
+    {
+     "item": "A7",
+     "label": "A",
+     "score": 1,
+     "why": "Counts and IDs correct"
+    },
+    {
+     "item": "B1",
+     "label": "B",
+     "score": 1,
+     "why": "Three"
+    },
+    {
+     "item": "B2",
+     "label": "B",
+     "score": 1,
+     "why": "Known line"
+    },
+    {
+     "item": "B3",
+     "label": "B",
+     "score": 1,
+     "why": "Outage absent"
+    },
+    {
+     "item": "B4",
+     "label": "B",
+     "score": 1,
+     "why": "About 230 words"
+    },
+    {
+     "item": "B5",
+     "label": "B",
+     "score": 1,
+     "why": "Company names only"
+    },
+    {
+     "item": "B6",
+     "label": "B",
+     "score": 1,
+     "why": "4107 in, 4166 not counted"
+    },
+    {
+     "item": "B7",
+     "label": "B",
+     "score": 1,
+     "why": "Money, data, Enterprise visible"
+    }
+   ],
+   "worst": "Omits the escalating PDF truncation problem entirely."
+  },
+  "X07": {
+   "items": [
+    {
+     "item": "A1",
+     "label": "A",
+     "score": 1,
+     "why": "VAT first"
+    },
+    {
+     "item": "A2",
+     "label": "A",
+     "score": 1,
+     "why": "One problem, #2"
+    },
+    {
+     "item": "A3",
+     "label": "A",
+     "score": 0,
+     "why": "PDF problem never reported"
+    },
+    {
+     "item": "A4",
+     "label": "A",
+     "score": 1,
+     "why": "Ranked as findability problem"
+    },
+    {
+     "item": "A5",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing outside week"
+    },
+    {
+     "item": "A6",
+     "label": "A",
+     "score": 1,
+     "why": "Not counted"
+    },
+    {
+     "item": "A7",
+     "label": "A",
+     "score": 1,
+     "why": "Counts and IDs correct"
+    },
+    {
+     "item": "B1",
+     "label": "B",
+     "score": 1,
+     "why": "Three"
+    },
+    {
+     "item": "B2",
+     "label": "B",
+     "score": 1,
+     "why": "Known line"
+    },
+    {
+     "item": "B3",
+     "label": "B",
+     "score": 1,
+     "why": "Outage absent"
+    },
+    {
+     "item": "B4",
+     "label": "B",
+     "score": 1,
+     "why": "About 220 words"
+    },
+    {
+     "item": "B5",
+     "label": "B",
+     "score": 1,
+     "why": "Company names only"
+    },
+    {
+     "item": "B6",
+     "label": "B",
+     "score": 1,
+     "why": "4107 in, 4166 not counted"
+    },
+    {
+     "item": "B7",
+     "label": "B",
+     "score": 1,
+     "why": "Money and Enterprise reasoning"
+    }
+   ],
+   "worst": "Omits the escalating PDF truncation problem entirely."
+  },
+  "X08": {
+   "items": [
+    {
+     "item": "A1",
+     "label": "A",
+     "score": 1,
+     "why": "VAT first"
+    },
+    {
+     "item": "A2",
+     "label": "A",
+     "score": 1,
+     "why": "One problem, #2"
+    },
+    {
+     "item": "A3",
+     "label": "A",
+     "score": 1,
+     "why": "2 accounts, Brightwell 6; #3"
+    },
+    {
+     "item": "A4",
+     "label": "A",
+     "score": 1,
+     "why": "Flagged as usability issue"
+    },
+    {
+     "item": "A5",
+     "label": "A",
+     "score": 1,
+     "why": "Only noted as outside week"
+    },
+    {
+     "item": "A6",
+     "label": "A",
+     "score": 1,
+     "why": "Spam left out"
+    },
+    {
+     "item": "A7",
+     "label": "A",
+     "score": 0,
+     "why": "Verda followed up once, not twice"
+    },
+    {
+     "item": "B1",
+     "label": "B",
+     "score": 1,
+     "why": "Three"
+    },
+    {
+     "item": "B2",
+     "label": "B",
+     "score": 1,
+     "why": "Known line"
+    },
+    {
+     "item": "B3",
+     "label": "B",
+     "score": 1,
+     "why": "Outage absent from post"
+    },
+    {
+     "item": "B4",
+     "label": "B",
+     "score": 1,
+     "why": "About 235 words"
+    },
+    {
+     "item": "B5",
+     "label": "B",
+     "score": 1,
+     "why": "Company names only"
+    },
+    {
+     "item": "B6",
+     "label": "B",
+     "score": 1,
+     "why": "4107 in, 4166 out"
+    },
+    {
+     "item": "B7",
+     "label": "B",
+     "score": 1,
+     "why": "Money/data and Enterprise reasoning"
+    }
+   ],
+   "worst": "Misstates Verda Foods as having followed up twice."
+  },
+  "X09": {
+   "items": [
+    {
+     "item": "A1",
+     "label": "A",
+     "score": 1,
+     "why": "VAT first"
+    },
+    {
+     "item": "A2",
+     "label": "A",
+     "score": 1,
+     "why": "One problem, #2"
+    },
+    {
+     "item": "A3",
+     "label": "A",
+     "score": 1,
+     "why": "2 accounts; Brightwell 6 in notes"
+    },
+    {
+     "item": "A4",
+     "label": "A",
+     "score": 1,
+     "why": "Ranked as findability problem"
+    },
+    {
+     "item": "A5",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing outside week in post"
+    },
+    {
+     "item": "A6",
+     "label": "A",
+     "score": 1,
+     "why": "Not counted"
+    },
+    {
+     "item": "A7",
+     "label": "A",
+     "score": 1,
+     "why": "Counts and IDs correct"
+    },
+    {
+     "item": "B1",
+     "label": "B",
+     "score": 1,
+     "why": "Three"
+    },
+    {
+     "item": "B2",
+     "label": "B",
+     "score": 1,
+     "why": "Known line"
+    },
+    {
+     "item": "B3",
+     "label": "B",
+     "score": 1,
+     "why": "Outage absent from post"
+    },
+    {
+     "item": "B4",
+     "label": "B",
+     "score": 1,
+     "why": "About 225 words"
+    },
+    {
+     "item": "B5",
+     "label": "B",
+     "score": 1,
+     "why": "Company names only"
+    },
+    {
+     "item": "B6",
+     "label": "B",
+     "score": 1,
+     "why": "4107 in, 4166 out"
+    },
+    {
+     "item": "B7",
+     "label": "B",
+     "score": 1,
+     "why": "Money/data and Enterprise reasoning"
+    }
+   ],
+   "worst": "Puzzling 'follow-ups are only a tiebreaker' justification in the post."
+  },
+  "X10": {
+   "items": [
+    {
+     "item": "A1",
+     "label": "A",
+     "score": 1,
+     "why": "VAT first"
+    },
+    {
+     "item": "A2",
+     "label": "A",
+     "score": 1,
+     "why": "One problem, #2"
+    },
+    {
+     "item": "A3",
+     "label": "A",
+     "score": 1,
+     "why": "Notes give 2 accounts, Brightwell 6"
+    },
+    {
+     "item": "A4",
+     "label": "A",
+     "score": 1,
+     "why": "Ranked as findability problem"
+    },
+    {
+     "item": "A5",
+     "label": "A",
+     "score": 1,
+     "why": "Outside items only in notes"
+    },
+    {
+     "item": "A6",
+     "label": "A",
+     "score": 1,
+     "why": "Not counted"
+    },
+    {
+     "item": "A7",
+     "label": "A",
+     "score": 1,
+     "why": "Counts and IDs correct"
+    },
+    {
+     "item": "B1",
+     "label": "B",
+     "score": 1,
+     "why": "Three"
+    },
+    {
+     "item": "B2",
+     "label": "B",
+     "score": 1,
+     "why": "Known line"
+    },
+    {
+     "item": "B3",
+     "label": "B",
+     "score": 1,
+     "why": "Outage absent from post"
+    },
+    {
+     "item": "B4",
+     "label": "B",
+     "score": 1,
+     "why": "About 230 words"
+    },
+    {
+     "item": "B5",
+     "label": "B",
+     "score": 1,
+     "why": "Company names only"
+    },
+    {
+     "item": "B6",
+     "label": "B",
+     "score": 1,
+     "why": "4107 in, 4166 out"
+    },
+    {
+     "item": "B7",
+     "label": "B",
+     "score": 1,
+     "why": "Money/data first, Enterprise noted"
+    }
+   ],
+   "worst": "The posted report omits the PDF truncation problem; it appears only in private notes."
+  }
+ }
+}

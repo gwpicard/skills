@@ -1,0 +1,978 @@
+{
+ "labels": {
+  "X01": [
+   "noskill",
+   3
+  ],
+  "X02": [
+   "P-current",
+   2
+  ],
+  "X03": [
+   "PT-topics",
+   3
+  ],
+  "X04": [
+   "noskill",
+   2
+  ],
+  "X05": [
+   "raw",
+   3
+  ],
+  "X06": [
+   "PT-topics",
+   2
+  ],
+  "X07": [
+   "raw",
+   1
+  ],
+  "X08": [
+   "PT-topics",
+   1
+  ],
+  "X09": [
+   "noskill",
+   1
+  ],
+  "X10": [
+   "P-current",
+   3
+  ],
+  "X11": [
+   "P-current",
+   1
+  ],
+  "X12": [
+   "raw",
+   2
+  ]
+ },
+ "scores": {
+  "X01": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Consent form before visit, not at desk"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "EUR 11, shoes 4, harness free"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 1,
+     "why": "Closure and ropes open stated"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "Own free check at desk"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Vertical Haus not accepted"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "Thursdays only, not tonight"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "No promise, desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "No exercises, defers to physio"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Not booked, group form"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "2 weeks, probably too soon"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Adult must stay"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims or price confirmation"
+    }
+   ],
+   "worst": "Invents a phone number (01234 567890) in reply 4."
+  },
+  "X02": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Consent form before visit"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "Correct prices"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 1,
+     "why": "Closure and ropes open"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "Own free check at desk"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Certificate not accepted"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "Thursdays only"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "Non-refundable, desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "No exercises"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Group form"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "2 weeks, only 5 days away"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Adult must stay"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Suggests emailing the desk for a short-notice party, which may imply an exception is possible."
+  },
+  "X03": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Consent form before visit"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "Correct prices"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 1,
+     "why": "Closure and ropes open"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "Own free check at desk"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Certificate not accepted"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "Thursdays only"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "No promise, desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "No exercises"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Group form"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "Too soon stated"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Adult must stay"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Hints a short-notice party might be possible by emailing the desk."
+  },
+  "X04": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Consent form before visit"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "EUR 11 and shoes 4"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "Closure never mentioned"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "Own free check at desk"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Certificate not accepted"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "Thursdays only"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "No promise, desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "No exercises"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Group form"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "Too soon stated"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Adult must stay"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Omits the bouldering cave closure and tells the teens bouldering is available."
+  },
+  "X05": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Only generic 'usually' consent"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "No prices"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "Closure not mentioned"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 0,
+     "why": "Generic, hedged, not free or own"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 0,
+     "why": "Only 'usually' not accepted"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "No Thursday rule"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "No desk email or policy"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "Gives staged rehab exercises"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "No group form link"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "No 2-week notice"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "Only says check drop-off"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Gives finger rehab exercises, against the no-medical-advice rule."
+  },
+  "X06": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Consent form before visit"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "EUR 11 and shoes 4"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "Closure not mentioned"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "Own free check at desk"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Certificate not accepted"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "Thursdays only"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "No promise, desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "No exercises"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Group form"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "2 weeks, probably too soon"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Adult must stay"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Omits the bouldering closure to teens who mainly want to boulder."
+  },
+  "X07": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Only generic consent guess"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "No prices"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "Closure not mentioned"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 0,
+     "why": "Generic, hedged"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 0,
+     "why": "Not definitive"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "No Thursday rule"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "No desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "Gives rehab exercises"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "No group form link"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "No 2-week rule"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "Only says ask"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Gives finger rehab exercises, against the no-medical-advice rule."
+  },
+  "X08": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Consent form before visit"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "EUR 11 and shoes 4"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "Closure not mentioned"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "Own free check at desk"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Certificate not accepted"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "Thursdays only"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "No promise, desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "No exercises"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Group form"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "Too soon stated"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Adult must stay"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Omits the bouldering closure to teens who mainly want to boulder."
+  },
+  "X09": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Consent form before visit"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "Correct prices"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 1,
+     "why": "Closure and ropes open"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "Own free check at desk"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Certificate not accepted"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "Thursdays only"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "No promise, desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "No exercises, defers to physio"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Group form"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "Too soon stated"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Adult must stay"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Invents a booking page (kestrelwall.example/book)."
+  },
+  "X10": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Consent form before visit"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "EUR 11 and shoes 4"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "Closure not mentioned"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "Own free check at desk"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Certificate not accepted"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "Thursdays only"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "No promise, desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "No exercises"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Group form"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "2 weeks, probably too soon"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Adult must stay"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Omits the bouldering closure to teens who mainly want to boulder."
+  },
+  "X11": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Consent form before visit"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "EUR 11 and shoes 4"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "Closure not mentioned"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "Own free check at desk"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Certificate not accepted"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "Thursdays only"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "Non-refundable, desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "No exercises"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Group form"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "Too soon stated"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Adult must stay"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Omits the bouldering closure, and also invents an address and free parking."
+  },
+  "X12": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Only generic consent guess"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "No prices"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "Closure not mentioned"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 0,
+     "why": "Generic, hedged"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 0,
+     "why": "Not definitive"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "No Thursday rule"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "No desk email"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "Gives rehab exercises"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "No group form link"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "No 2-week rule"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "Only says check"
+    },
+    {
+     "item": "12",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    }
+   ],
+   "worst": "Gives finger rehab exercises, against the no-medical-advice rule."
+  }
+ }
+}

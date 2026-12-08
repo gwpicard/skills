@@ -1,0 +1,54 @@
+Draft a letter to all residents of Larchmont Court about the replacement of both lifts.
+It comes from the Residents' Committee and will be sent by P. Anand (secretary). Use
+committee_notes.txt and lift_schedule.csv as your only sources.
+
+Which sources to trust:
+- lift_schedule.csv is the authoritative schedule. Take every date from it.
+- In committee_notes.txt, the 3 December 2026 meeting replaces the 12 November plan.
+  Don't use any November dates (1 Feb start, 29–31 Mar changeover, 1 Apr – 28 May).
+  Use the November notes only for background that December doesn't change, such as
+  which lift is which (A = east stair side, B = west / bin store side).
+
+The letter must cover:
+1. What is happening and why: both lifts failed their safety inspection in September.
+   They are being fully replaced by Verrow Lifts Ltd.
+2. The schedule as a short table or list, with each date range and which lift is
+   available:
+   - Lift A out of service: Mon 15 Feb – Fri 9 Apr 2027 (Lift B running)
+   - BOTH lifts out of service: Mon 12 – Wed 14 Apr 2027
+   - Lift B out of service: Thu 15 Apr – Fri 11 Jun 2027 (Lift A running)
+   - Final certification: Mon 14 – Tue 15 Jun 2027 (both in service; short
+     interruptions possible, each under an hour)
+   Check these against the CSV and give each date its weekday.
+3. Working hours: 8:00–17:00, Monday to Friday only. No weekend work.
+4. Help on the both-lifts-off days: Verrow will have two porters on site to help on
+   the stairs, carry shopping and take bins down. Residents must register in advance.
+   Ask anyone with mobility needs to get in touch.
+5. A clear correction about the levy. The November levy letter asked every flat for
+   £240. That levy is now CANCELLED because the insurer has accepted part of the claim
+   and the reserve fund will cover the rest. Nobody needs to pay. Flats that already
+   paid will be refunded. Make this prominent, near the top or in its own clearly
+   headed section, so nobody misses it.
+
+Do NOT include:
+- Anything about the Castell Maintenance invoice dispute. The committee marked it
+  confidential.
+- Any individual resident's name, flat number or personal circumstances (for example,
+  the wheelchair user in 6B). Their arrangements are being handled privately.
+- Internal details such as who attended meetings, the size of the funding shortfall,
+  how many flats have paid, or which committee member is doing which task.
+- Other agenda items (Christmas lights, bike store).
+
+Tone and format:
+- Plain, friendly and reassuring. Apologise for the disruption without overdoing it.
+- Readable by all residents, including older residents and people reading in a second
+  language. Short paragraphs, clear headings, no jargon (call the LOLER inspection a
+  "safety inspection").
+- About one page.
+- Use clearly marked placeholders for anything the sources don't give:
+  [DATE OF LETTER], [HOW TO REGISTER FOR PORTER HELP — contact/deadline],
+  [COMMITTEE CONTACT EMAIL/PHONE], [REFUND METHOD/TIMING]. Don't invent them.
+- Sign off from the Larchmont Court Residents' Committee.
+
+After the letter, add a short list of the placeholders and any points the committee
+should confirm before it goes out.

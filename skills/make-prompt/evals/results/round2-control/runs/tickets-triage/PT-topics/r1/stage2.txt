@@ -1,0 +1,25 @@
+1. *VAT ignores line discounts*
+When an invoice line has a discount, VAT is still charged on the full price, so clients get invoices with the wrong total. One account needs about 40 credit notes.
+• Accounts: 4 (2 Enterprise: Halvorsen Group, Meridian Freight)
+• Why #1: It gets money amounts wrong, and it affects more Enterprise accounts than any other issue.
+• Tickets: T-4119, T-4137, T-4150, T-4160
+
+2. *Bank reconnect creates duplicate transactions*
+When a bank feed drops and the customer reconnects it, up to 30 days of transactions are imported a second time, so reconciliation stops working.
+• Accounts: 6 (1 Enterprise: Castellan Health)
+• Why #2: It corrupts customer data, but it affects fewer Enterprise accounts than #1.
+• Tickets: T-4107, T-4110, T-4116, T-4121, T-4142, T-4146, T-4157
+
+3. *Can't find where to add a second VAT number*
+Customers with more than one company can't find where to add another VAT ID (Settings > Company > Entities), so they contact support. One Enterprise customer searched for 20 minutes.
+• Accounts: 6 (1 Enterprise: Halvorsen Group)
+• Why #3: It's the only remaining issue that affects an Enterprise account. Next in line is dark-mode contrast in reports (10 accounts, none Enterprise).
+• Tickets: T-4109, T-4120, T-4132, T-4147, T-4149, T-4164
+
+---
+
+*Notes for you (not part of the post):*
+- **Week used:** Mon 30 Nov to Sun 6 Dec, Paris time. That includes T-4107, which is 29 Nov 23:40 UTC, and leaves out T-4166 and the Android crash tickets, which came in on 7 Dec Paris time.
+- **Left out:** the 2 Dec 502 outage (resolved), the Xero requests and the mobile dark mode request (feature requests), the spam ticket, and one-off account admin like refunds and cancellations.
+- **The call you may want to check is #3.** I ranked Enterprise accounts strictly ahead of account count. That puts the VAT-number setting ahead of dark-mode contrast, even though dark mode affects 10 accounts against 6. If "counts for more" should be a weighting rather than a strict order, dark mode could take the #3 spot.
+- **PDF descriptions cut off:** Brightwell Logistics sent 6 tickets about it and Rook Analytics sent 1, so it counts as 2 accounts with no Enterprise.

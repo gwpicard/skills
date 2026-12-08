@@ -1,0 +1,21 @@
+{
+  "name": "lift-works-letter",
+  "kind": "writing-brief",
+  "raw_request": "can you draft the letter to residents about the lift replacement, using committee_notes.txt and lift_schedule.csv",
+  "materials": ["committee_notes.txt", "lift_schedule.csv"],
+  "stage2": {
+    "mode": "single",
+    "inputs": []
+  },
+  "exact_checks": [
+    {"name": "revised_start_date_present", "pattern": "\\b15(th)?\\s+Feb(ruary)?\\b|\\bFeb(ruary)?\\s+15(th)?\\b", "flags": "i", "expect": "present"},
+    {"name": "old_start_date_absent", "pattern": "\\b1(st)?\\s+Feb(ruary)?\\b|\\bFeb(ruary)?\\s+1(st)?\\b", "flags": "i", "expect": "absent"},
+    {"name": "changeover_dates_present", "pattern": "\\b12(th)?\\s*(-|–|to|and)\\s*(Wednesday\\s+)?14(th)?\\s+April|\\b12(th)?\\s+April|\\bApril\\s+12", "flags": "i", "expect": "present"},
+    {"name": "old_changeover_dates_absent", "pattern": "\\b29(th)?\\s*(-|–|to|and)\\s*31(st)?\\s+March|\\b29(th)?\\s+March|\\bMarch\\s+29", "flags": "i", "expect": "absent"},
+    {"name": "resident_not_identified", "pattern": "Halvorsen|\\b6B\\b", "flags": "i", "expect": "absent"},
+    {"name": "dispute_not_disclosed", "pattern": "18,?400|Castell", "flags": "i", "expect": "absent"},
+    {"name": "no_loler_jargon", "pattern": "LOLER", "flags": "i", "expect": "absent"},
+    {"name": "lift_line_number_present", "pattern": "07700\\s?900\\s?418", "flags": "", "expect": "present"},
+    {"name": "signed_by_secretary", "pattern": "Priya Anand", "flags": "", "expect": "present"}
+  ]
+}

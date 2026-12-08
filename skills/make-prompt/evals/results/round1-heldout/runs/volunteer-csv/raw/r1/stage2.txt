@@ -1,0 +1,23 @@
+I can only read files in this session, not write them, so I couldn't save the CSV. Here's the content. Paste it into a file such as `volunteers.csv`:
+
+```csv
+name,email,day,start,end
+Marguerite Osei,marguerite.osei@example.org,2027-04-17,09:00,12:00
+Tomasz Wilk,tomek.wilk@example.net,2027-04-17,12:00,15:00
+Ines Carvalho,ines.c@example.com,2027-04-18,10:00,13:00
+Dev Raman,dev.raman@example.org,2027-04-17,14:30,17:00
+Hollis Bright,hbright@example.com,2027-04-18,13:00,16:00
+Aiyana Redcloud,aiyana.r@example.net,2027-04-18,09:30,12:30
+Fenna de Vries,fenna.devries@example.org,2027-04-17,15:00,18:00
+Kwame Asante,kwame.asante@example.com,2027-04-17,12:00,15:00
+Kwame Asante,kwame.asante@example.com,2027-04-18,12:00,15:00
+Lior Ben-Ami,lior.benami@example.org,2027-04-18,15:00,18:00
+```
+
+What I changed from the original:
+- **Duplicate removed:** Marguerite Osei appeared twice with the same shift, so she's in once.
+- **Lior's update applied:** Lior has the new Sunday 15:00–18:00 slot, not the original 2–5pm.
+- **Kwame gets two rows:** one for each day he signed up for.
+- **Names:** I fixed the capitalisation for "marguerite osei" and "FENNA DE VRIES" ("de" is lowercase, as is usual for Dutch names).
+- **Days:** written as dates (Saturday = 2027-04-17, Sunday = 2027-04-18) because most tools import dates more reliably. If you'd rather have "Saturday"/"Sunday", I can switch them.
+- **Times:** converted to 24-hour HH:MM. Where the sheet didn't say am or pm, I guessed from context: "Sun 10 till 1" became 10:00–13:00, "Saturday 3-6pm" became 15:00–18:00, and "Sat 12-3pm" became 12:00–15:00.

@@ -1,0 +1,54 @@
+USER: Make a prompt from this: turn volunteers.txt into a clean CSV I can import, columns name, email, day, start, end
+
+ASSISTANT: I read `volunteers.txt`: 10 lines of sign-ups for the Spring Fair (Sat 17 and Sun 18 April 2027), in mixed formats. Some lines need a decision from you before I write the prompt:
+
+1. **Where will you import the CSV?** For example Google Sheets, Excel, a volunteer tool like SignUpGenius, or a calendar. This decides the date and time format. Should `day` be a date (`2027-04-17`) or a weekday name (`Saturday`)? Should times be 24-hour (`14:30`) or 12-hour (`2:30 PM`)?
+
+2. **How should duplicates and changes be handled?** Marguerite Osei is listed twice with the same shift. Lior Ben-Ami has a later update moving from Sun 2–5pm to 3–6pm. My guess is to keep one row per person per shift and use the most recent info only. Should the old shift be noted somewhere, or just dropped?
+
+3. **What about people with more than one shift?** Kwame Asante signed up for 12–3pm on both Saturday and Sunday. Should that be one row per shift (two rows for Kwame), or one row per person?
+
+4. **How should names be written?** Should names like "FENNA DE VRIES" and "marguerite osei" be fixed to normal capitalisation? If a line is unclear, should the result flag it in a separate note or a `notes` column? Or must the CSV have only the five columns you listed?
+
+Once you answer, I'll write the prompt.
+
+USER (simulated): 1. The day column should be the actual date as YYYY-MM-DD (2027-04-17 or 2027-04-18), because that's what the shift app expects. On the time format, no preference, use your judgement.
+
+2. No preference, use your judgement.
+
+3. No preference, use your judgement.
+
+4. No preference, use your judgement.
+
+Now write the prompt.
+[facts used: F1]
+
+ASSISTANT: ```
+Turn volunteers.txt into a clean CSV that I can import into our shift app.
+
+The file lists volunteer sign-ups for the Spring Fair. Some came from a paper sheet and some from emails, so the formats are mixed.
+
+Output: a CSV with exactly these columns, in this order, with a header row:
+name,email,day,start,end
+
+Rules:
+- day: the actual date as YYYY-MM-DD, because that's what the shift app expects. Saturday = 2027-04-17, Sunday = 2027-04-18.
+- start, end: 24-hour HH:MM (e.g. 09:00, 14:30). Read ambiguous times the way a person would for a daytime fair, so "10 till 1" means 10:00–13:00 and "3-6pm" means 15:00–18:00.
+- One row per shift. If someone signed up for more than one shift, give them one row for each.
+- If the same person appears more than once for the same shift, keep one row.
+- If a later note changes someone's shift, use only the latest version and drop the old shift.
+- name: normal capitalisation ("Fenna de Vries", not "FENNA DE VRIES"), with no extra spaces or punctuation.
+- email: lowercase, without any surrounding brackets.
+- Sort rows by day, then start time, then name.
+
+After the CSV, outside it, briefly list:
+- any line you couldn't read with confidence and how you handled it
+- any duplicates you merged and updates you applied
+If there's nothing to report, say so.
+```
+
+**Assumptions** (you left these to me):
+- Times are in 24-hour `HH:MM`, which most import tools read without trouble.
+- Duplicates are merged. When someone changed their shift, the latest version wins and the old shift is dropped, not kept in the CSV.
+- Anyone with several shifts gets one row per shift. Kwame, for example, gets two rows.
+- Names get normal capitalisation. The CSV keeps only your five columns, and any notes go below it so the file still imports cleanly.

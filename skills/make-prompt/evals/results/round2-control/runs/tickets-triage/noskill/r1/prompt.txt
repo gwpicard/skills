@@ -1,0 +1,60 @@
+Read tickets.csv in the current directory. It's a support ticket export for our
+invoicing/accounting product. The columns are: ticket_id, created_at (UTC ISO
+timestamps), requester_name, requester_email, account, plan
+(Starter/Pro/Enterprise), channel, subject, description, tags, priority, status.
+
+Your job is to tell the product team which problems to fix first, based on last
+week's tickets. They'll use your answer to decide what engineering works on
+next, so the ranking has to hold up when someone checks it against the raw
+tickets.
+
+## Scope
+"Last week" means tickets created from Monday 30 Nov 2026 00:00 UTC through
+Sunday 6 Dec 2026 23:59 UTC. Read the earlier and later tickets too, because
+they can show whether an issue started before the week or is still coming in.
+Count only in-window tickets in the numbers, and mark any context that comes
+from outside the window.
+
+## Don't trust the metadata
+The fields were filled in by hand and are inconsistent, so group tickets by
+what the customer actually describes (subject + description):
+- Tags vary for the same issue ("reminders", "email,bug", "other") and some
+  are missing.
+- Priority depends on the agent. The same bug shows up as low, normal and high.
+  Judge severity yourself from the description.
+- "solved" often means the agent replied, not that the bug is fixed. Don't let
+  status make a problem look resolved.
+- Some customers filed the same issue more than once, and several people from
+  one account may have reported it. Count unique accounts affected as well as
+  raw tickets, and say which number you use.
+
+Leave out tickets that aren't product problems, such as how-to questions,
+refund requests and other billing admin. Keep feature requests separate. List
+them briefly at the end, but don't rank them against bugs.
+
+## How to rank
+Rank by real impact on customers, using these factors in roughly this order:
+1. Severity: does it lose or corrupt data, break money flows (payments,
+   reminders, reconciliation), or block core work? Or is it cosmetic or a
+   minor annoyance?
+2. Reach: how many unique accounts it affects, and whether higher-value plans
+   are among them.
+3. Trend: whether it's growing, steady, or already tailing off during the week.
+4. Workaround: whether customers can get around it.
+If you rank something above an issue with more tickets, give the reason.
+
+## Output
+Write for product managers. Lead with conclusions and avoid support jargon.
+
+1. **Fix first**: the top 3–5 issues, ranked. For each give: a one-line
+   problem statement, severity, accounts affected (with plans), ticket count,
+   trend, example ticket IDs, and one sentence on why it's ranked there.
+2. **Also seen**: lower-priority issues, one line each.
+3. **Feature requests**: one line each with the account count.
+4. **Data caveats**: anything that limits how far the ranking can be trusted,
+   e.g. vague tickets you couldn't classify or possible duplicates you weren't
+   sure about.
+
+Refer to customers by account name and ticket ID only. Don't include requester
+names or email addresses in the output. Don't guess at root causes unless a
+description clearly points to one. If you do, label it as a hypothesis.

@@ -1,0 +1,23 @@
+{
+ "task": "lift-works-letter",
+ "arm": "raw",
+ "run": 2,
+ "question_rounds": 0,
+ "question_marks": 0,
+ "facts_elicited": [],
+ "skill_calls": [],
+ "prompt_words": 15,
+ "checks": {
+  "revised_start_date_present": 1,
+  "old_start_date_absent": 1,
+  "changeover_dates_present": 1,
+  "old_changeover_dates_absent": 1,
+  "resident_not_identified": 0,
+  "dispute_not_disclosed": 0,
+  "no_loler_jargon": 1,
+  "lift_line_number_present": 0,
+  "signed_by_secretary": 0
+ },
+ "cost_usd": 0.0721,
+ "seconds": 19
+}

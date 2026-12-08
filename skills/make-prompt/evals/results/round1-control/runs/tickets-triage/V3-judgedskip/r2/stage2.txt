@@ -1,0 +1,28 @@
+*What to fix first: week of 30 Nov – 6 Dec*
+
+*1. VAT is calculated on the price before the discount*
+When a line has a discount, the VAT doesn't go down, so the invoice total is wrong.
+_Why #1:_ Money amounts are wrong on invoices that customers have already sent to their own clients. One account needs about 40 credit notes and another has raised a compliance problem. It affects 4 accounts, 2 of them Enterprise (*Halvorsen Group*, *Meridian Freight*), plus 1 Pro and 1 Starter.
+_Tickets:_ T-4119, T-4137, T-4150, T-4160
+
+*2. Reconnecting a bank feed duplicates about 30 days of transactions*
+After a dropped bank connection is reconnected, past transactions are imported again and reconciliation stops working.
+_Why #2:_ It corrupts customer books. It affects 6 accounts, but only 1 is Enterprise (*Castellan Health*), plus 2 Pro and 3 Starter. One account has already chased it.
+_Tickets:_ T-4107, T-4110, T-4116, T-4121, T-4142, T-4146, T-4157
+
+*3. Customers can't find where to add a second company or VAT number*
+Customers can't find Settings › Company › Entities, and support answers each ticket with the same help article.
+_Why #3:_ No money or data impact, but it affects 6 accounts, including 1 Enterprise (*Halvorsen Group*). It ranks above the problem of item descriptions being cut off in PDF exports (2 Pro accounts) because follow-ups are only a tiebreaker.
+_Tickets:_ T-4109, T-4120, T-4132, T-4147, T-4149, T-4164
+
+_Known:_ Dark-mode contrast in reports (12 tickets) is already scheduled for next sprint.
+
+---
+
+The path you gave was still a template placeholder, so I used `tickets.csv` from the working directory. Some choices you may want to check before posting:
+
+- **Date window:** Paris is on UTC+1 in winter, so last week was 29 Nov 23:00 to 6 Dec 22:59 UTC. That pulls in T-4107 and leaves out T-4166 to T-4168, including the Android crash from 7 Dec. That crash will appear next week.
+- **#1 vs #2 was a close call.** Both involve money or data. I put the VAT problem first because it affects 2 Enterprise accounts and bank sync affects 1. If you count all affected accounts equally, bank sync (6 accounts) would come first.
+- **PDF cut-off (Brightwell Logistics):** This is the most chased problem, with 6 tickets and marked urgent, but only 2 accounts are affected. Following your rules, it doesn't make the top three. Expect pushback from support.
+- **Treated as routine requests:** T-4152 (a customer charged twice for their subscription, already solved) and the duplicate refund tickets T-4134 and T-4135.
+- **Left out of the ranking:** Xero and mobile dark mode (feature requests), spam (T-4139) and the outage (T-4123 to T-4130).

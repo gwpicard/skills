@@ -1,0 +1,39 @@
+USER: Make a prompt from this: turn volunteers.txt into a clean CSV I can import, columns name, email, day, start, end
+
+ASSISTANT: Here's a prompt written for what's actually in `volunteers.txt`:
+
+```
+Convert volunteers.txt into a clean CSV file called volunteers.csv that I can import into a spreadsheet or scheduling tool.
+
+Columns, in this order, with this header row:
+name,email,day,start,end
+
+One row per shift. If someone signed up for more than one shift, give them one row per shift.
+
+Formatting rules:
+- name: Use normal capitalisation ("Fenna de Vries", not "FENNA DE VRIES"). Keep hyphens and particles as written.
+- email: Lowercase, with any surrounding <>, () or punctuation removed.
+- day: Use the full ISO date (YYYY-MM-DD). The header says the event is Saturday 17 April 2027 and Sunday 18 April 2027, so Sat/Saturday = 2027-04-17 and Sun/Sunday = 2027-04-18.
+- start / end: 24-hour HH:MM (e.g. 09:00, 14:30, 18:00).
+- Times without am/pm: work them out from context. Volunteer shifts run during the day, so "12" means noon, "10 till 1" means 10:00–13:00, and "3-6pm" means 15:00–18:00. If a time could reasonably be read two ways, don't guess. Flag it instead.
+
+Cleanup rules:
+- Skip the title and intro lines. Only volunteer entries become rows.
+- Remove duplicates. The same person, day and time listed twice becomes one row.
+- Apply updates. If a later note changes someone's shift, use the new shift and drop the old one.
+- Sort by day, then start time, then name.
+- Standard CSV: comma-separated, UTF-8, no blank lines, no extra columns, and quote fields only when needed.
+
+After writing the file, give me a short summary with:
+1. The number of rows written
+2. Every judgement call you made (duplicates removed, updates applied, ambiguous times and how you read them, name fixes)
+3. Any entries you couldn't parse confidently
+```
+
+I tailored it to the file's specific problems:
+- **A duplicate entry:** Marguerite signed up twice.
+- **One person with two shifts:** Kwame is on both Saturday and Sunday.
+- **A changed shift:** a later note moves Lior from 2–5pm to 3–6pm.
+- **Inconsistent formatting:** names in all caps, an email in `<>`, and times like "10 till 1" with no am/pm.
+
+I chose ISO dates for `day` because most tools import them cleanly. If you'd rather have "Saturday" and "Sunday", change that one line. I can also just run it and produce the CSV for you.

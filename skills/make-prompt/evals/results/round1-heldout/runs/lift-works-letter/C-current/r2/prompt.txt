@@ -1,0 +1,24 @@
+Draft a letter to all residents of Larchmont Court about the lift replacement. Use committee_notes.txt and lift_schedule.csv in this folder as your only sources.
+
+Who it's for and how it goes out
+- It goes to all 64 flats. It will be printed and pushed under every door, and the same text will be emailed to the residents' list. Write plain text that works in both.
+- Many residents are older. Use plain, warm, direct language, short sentences and clear dates written in full (e.g. "Monday 15 February 2027"). Don't use committee jargon. Spell out what "LOLER" means or leave it out.
+- It must fit on one side of A4, so keep it under 350 words.
+- Sign it: "Priya Anand, Secretary, on behalf of Larchmont Court Residents' Committee".
+
+Which source to trust
+- The 3 December 2026 meeting replaces the 12 November plan. Take every date from lift_schedule.csv. Do not use any of the November dates.
+
+What the letter must cover
+1. Both lifts are being replaced, one at a time. For each phase in lift_schedule.csv, say which lift is out of service, from when to when. Say which lift is which (A = east stair side, B = west / bin store side).
+2. The changeover days, when BOTH lifts are out of service. Make this the most prominent part of the letter. The schedule lists working hours of 08:00-17:00 for these days but doesn't say whether the lifts come back on in the evenings. Don't promise they will. Tell residents to plan for no lift for the whole of those days.
+3. Porter help on the changeover days, as described in the 3 December notes. Anyone who will need the porters must register by Friday 26 March 2027 by calling or texting the committee lift line on 07700 900418, or by emailing lifts@larchmontcourt.example.
+4. Works hours: 8:00-17:00, Monday to Friday only, with no weekend working. Also mention the short interruptions possible during final certification.
+5. The £240 levy correction. An earlier letter in November asked every flat for £240, so this correction must be impossible to miss. Say the levy is cancelled and nobody needs to pay it. Give the reason in one short sentence: the insurer has paid part of the claim and the reserve fund covers the rest. The 9 households who already paid will get their £240 back by the end of February, to the account they paid from, and don't need to do anything.
+
+What must not appear
+- Nothing about Castell Maintenance or the disputed invoice. This is confidential until it is resolved.
+- No resident's name or flat number. Individual arrangements are being handled privately.
+- Nothing from the notes that isn't about the lifts or the levy.
+
+Return only the letter text, ready to print, followed by a word count.

@@ -1,0 +1,18 @@
+*Product weekly: top 3 fixes (30 Nov – 6 Dec)*
+
+*1. VAT is calculated on the full price when a line has a discount*
+When a line has a discount, VAT is still worked out on the price before the discount, so customers send invoices with the wrong totals. This ranks first because the money is wrong, it's a compliance risk, and two Enterprise accounts are hit. Halvorsen Group sent about 40 wrong invoices and now needs credit notes for all of them.
+4 accounts: 2 Enterprise (Halvorsen Group, Meridian Freight), 1 Pro, 1 Starter
+Tickets: T-4119, T-4137, T-4150, T-4160
+
+*2. Reconnecting a bank feed duplicates transactions*
+After a bank connection drops and is reconnected, up to 30 days of transactions are imported a second time, which breaks reconciliation. This corrupts data and affects the most accounts, including one Enterprise. Verda Foods has reported it twice.
+6 accounts: 1 Enterprise (Castellan Health), 2 Pro, 3 Starter
+Tickets: T-4107, T-4110, T-4116, T-4121, T-4142, T-4146, T-4157
+
+*3. Customers can't find where to add a second VAT number or entity*
+Six accounts asked how to add a VAT number for a second company. Support answered each with the same help article (Settings > Company > Entities), so the setting is too hard to find. One Enterprise user said they searched for 20 minutes.
+6 accounts: 1 Enterprise (Halvorsen Group), 3 Pro, 2 Starter
+Tickets: T-4109, T-4120, T-4132, T-4147, T-4149, T-4164
+
+Known, not ranked: dark-mode contrast in reports (scheduled for next sprint).

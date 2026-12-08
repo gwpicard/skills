@@ -1,0 +1,30 @@
+Draft a letter to all residents of Larchmont Court about the replacement of both lifts. I'm the committee secretary and I'll send it myself. Use the two attached files:
+
+- committee_notes.txt: the residents' committee's internal meeting notes.
+- lift_schedule.csv: the contractor's revised schedule.
+
+Which facts to use
+- The 3 December 2026 meeting replaces the 12 November plan. Take every date from lift_schedule.csv and none from the November notes. Give each date with its day of the week, and check the day names are right.
+- The letter has to cover:
+  - when each lift is out of service
+  - the three days when both lifts are off, and that porters will be on site then
+  - working hours: 8:00 to 17:00, Monday to Friday, with no weekend work
+  - the short interruptions possible during the final certification days
+- Porter help: anyone who will need the porters on the days both lifts are off must register with us by Friday 26 March 2027. They can call or text the committee lift line on 07700 900418, or email lifts@larchmontcourt.example. Say briefly what the porters can help with (taken from the notes).
+- The levy is cancelled. In November we wrote to everyone asking for a £240 payment. Correct this clearly and near the top: nobody needs to pay it. Give the reason in one short sentence. The 9 households who already paid will get it back by the end of February, to the account they paid from. They don't need to do anything.
+- All questions and complaints go to the committee, on the same phone number and email. Tell residents not to contact Verrow Lifts directly. Verrow asked for this.
+
+Leave out
+- The Castell Maintenance dispute. It is not for circulation.
+- Any named resident or details of an individual's arrangements.
+- The original November dates. Don't mention that the dates changed. Just give the current ones.
+- Committee names other than mine in the sign-off, and any internal action points.
+
+Audience and format
+- The letter will be printed and pushed under the door of all 64 flats. The same text will also go to the residents' email list, so it must work in both.
+- Many residents are older. Use plain language and short sentences. Use no technical terms (no "LOLER", "control panels", "power changeover"). Describe what happens in everyday words.
+- It must fit on one side of A4: under 350 words, including the heading and sign-off. A short date list or simple table for the schedule is fine.
+- Say sorry for the disruption once, briefly. Don't over-apologise.
+- Sign off exactly: "Priya Anand, Secretary, on behalf of Larchmont Court Residents' Committee".
+
+Output the letter text only. After it, on a separate line, give the word count.

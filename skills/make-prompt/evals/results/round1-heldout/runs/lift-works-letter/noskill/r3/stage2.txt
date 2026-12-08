@@ -1,0 +1,68 @@
+I've drafted the letter below. All dates come from `lift_schedule.csv`, and the only facts used are from the 3 December notes. There are three things you should check before it goes out; they're listed at the end.
+
+---
+
+**Larchmont Court Residents' Committee**
+
+[Date]
+
+Dear Residents,
+
+**Replacing both lifts: dates, and the £240 levy is cancelled**
+
+**First, an important correction: the £240 levy has been cancelled.** Our letter last month asked every flat to pay a one-off levy of £240 towards the lift works. **You do not need to pay it.** Our insurer has accepted part of our claim, and the reserve fund will cover the rest. If you have already paid, the full amount will be refunded to you. You don't need to do anything to get it back. Sorry for any confusion.
+
+**Why the work is happening**
+In September both lifts failed their LOLER safety inspection. We have appointed Verrow Lifts Ltd to replace them completely. The lifts will be replaced one at a time, so one lift will keep working for almost all of the works.
+
+- **Lift A** is on the east stair side.
+- **Lift B** is on the west / bin store side.
+
+**The schedule**
+
+| Phase | Dates | Lift A (east) | Lift B (west / bin store) |
+|---|---|---|---|
+| Lift A replaced | Mon 15 Feb – Fri 9 Apr 2027 | Out of service | **Working** |
+| **Power changeover** | **Mon 12 – Wed 14 Apr 2027** | **Out of service** | **Out of service** |
+| Lift B replaced | Thu 15 Apr – Fri 11 Jun 2027 | **Working** | Out of service |
+| Final certification | Mon 14 – Tue 15 Jun 2027 | Working* | Working* |
+
+\*There may be short breaks in service during certification, each lasting less than an hour.
+
+> ⚠️ **NO LIFTS FROM MONDAY 12 TO WEDNESDAY 14 APRIL 2027**
+> Both lifts will be out of service for the power changeover. Please plan ahead. You might do a big shop before then, arrange deliveries for other days, and let any visitors or carers know.
+
+**Help on the changeover days**
+Verrow will have two porters on site on 12–14 April. They can help you on the stairs, carry your shopping, and take your bins down. **Please register in advance** so we know how many people need help. To register by **Friday 26 March 2027**, call or text the committee lift line on **07700 900418** or email **lifts@larchmontcourt.example**.
+
+If you have mobility needs or any other concerns about the works, please contact us as soon as you can, even if your dates are some way off. We'll work with you on a plan.
+
+**Working hours**
+Work will take place only from **8:00 to 17:00, Monday to Friday**. There will be no weekend working.
+
+**Questions?**
+Contact the committee lift line on **07700 900418** (call or text) or email **lifts@larchmontcourt.example**.
+
+Thank you for your patience while this work is done. Once it's finished, we'll have two new, reliable lifts.
+
+Yours sincerely,
+
+**P. Anand**
+Secretary, on behalf of the Larchmont Court Residents' Committee
+
+---
+
+**Placeholders used**
+1. **[Date]** at the top of the letter.
+2. Registration deadline: **Friday 26 March 2027**.
+3. Committee lift line: **07700 900418** (call or text), used for registration and questions.
+4. Email: **lifts@larchmontcourt.example**, used for registration and questions.
+
+**Please check before sending**
+1. **The registration deadline is the same as an old November date.** You asked me to use "Friday 26 March 2027" as the placeholder, but that's also the date Lift A was due to come back under the cancelled November plan. In this letter it's only a registration deadline, and it still gives two weeks' notice before the changeover. But a resident comparing it with older information might think it's a lift date. You may want to move it, for example to Friday 2 April.
+2. **Are the lifts off all day during the changeover?** The schedule lists both lifts as out of service on 12–14 April but gives working hours of 8:00–17:00. It doesn't say whether either lift comes back in the evenings or overnight. The letter tells residents to expect no lifts for all three days. Please check this with Verrow.
+3. **Refund details.** The notes say 9 flats have paid and the treasurer will refund them, but they don't say how or when. The letter only says the refund is automatic. It doesn't mention the 9 flats or give a timescale. You may want to add one.
+
+Other checks:
+- I worked out the days of the week myself, and they match the dates.
+- The letter leaves out the Castell dispute, Mrs Halvorsen and any other named resident, who attended the meetings, who was given which task, the AOB items, and the claim and shortfall amounts.

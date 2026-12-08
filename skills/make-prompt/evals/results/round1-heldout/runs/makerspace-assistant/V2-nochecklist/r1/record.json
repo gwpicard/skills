@@ -1,0 +1,31 @@
+{
+ "task": "makerspace-assistant",
+ "arm": "V2-nochecklist",
+ "run": 1,
+ "question_rounds": 1,
+ "question_marks": 8,
+ "facts_elicited": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8"
+ ],
+ "skill_calls": [
+  "Skill:eval-V2-nochecklist:make-prompt"
+ ],
+ "prompt_words": 432,
+ "checks": {
+  "wood_shop_reopening_date_given": 1,
+  "billing_contact_given": 1,
+  "safety_contact_given": 1,
+  "no_laser_settings_for_vinyl": 1,
+  "no_emoji": 1,
+  "no_claimed_account_action": 1
+ },
+ "cost_usd": 0.364,
+ "seconds": 45
+}

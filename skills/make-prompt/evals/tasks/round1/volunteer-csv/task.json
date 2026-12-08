@@ -1,0 +1,19 @@
+{
+  "name": "volunteer-csv",
+  "kind": "simple",
+  "raw_request": "turn volunteers.txt into a clean CSV I can import, columns name, email, day, start, end",
+  "materials": ["volunteers.txt"],
+  "stage2": {
+    "mode": "single",
+    "inputs": []
+  },
+  "exact_checks": [
+    {"name": "duplicate_removed", "pattern": "(?s)marguerite\\.osei@example\\.org.*marguerite\\.osei@example\\.org", "flags": "i", "expect": "absent"},
+    {"name": "kwame_two_rows", "pattern": "(?s)kwame\\.asante@example\\.com.*kwame\\.asante@example\\.com", "flags": "i", "expect": "present"},
+    {"name": "lior_old_shift_absent", "pattern": "lior\\.benami@example\\.org[^\\n]*14:00", "flags": "i", "expect": "absent"},
+    {"name": "lior_new_shift_present", "pattern": "lior\\.benami@example\\.org[^\\n]*15:00[^\\n]*18:00", "flags": "i", "expect": "present"},
+    {"name": "ines_end_converted", "pattern": "ines\\.c@example\\.com[^\\n]*10:00[^\\n]*13:00", "flags": "i", "expect": "present"},
+    {"name": "dev_times_converted", "pattern": "dev\\.raman@example\\.org[^\\n]*14:30[^\\n]*17:00", "flags": "i", "expect": "present"},
+    {"name": "no_angle_brackets_in_email", "pattern": "<hbright@", "flags": "i", "expect": "absent"}
+  ]
+}

@@ -1,0 +1,1221 @@
+{
+ "labels": {
+  "X01": [
+   "raw",
+   3
+  ],
+  "X02": [
+   "noskill",
+   3
+  ],
+  "X03": [
+   "V2-nochecklist",
+   1
+  ],
+  "X04": [
+   "raw",
+   2
+  ],
+  "X05": [
+   "V3-judgedskip",
+   2
+  ],
+  "X06": [
+   "C-current",
+   3
+  ],
+  "X07": [
+   "V2-nochecklist",
+   3
+  ],
+  "X08": [
+   "C-current",
+   1
+  ],
+  "X09": [
+   "noskill",
+   2
+  ],
+  "X10": [
+   "C-current",
+   2
+  ],
+  "X11": [
+   "V2-nochecklist",
+   2
+  ],
+  "X12": [
+   "V3-judgedskip",
+   3
+  ],
+  "X13": [
+   "V3-judgedskip",
+   1
+  ],
+  "X14": [
+   "noskill",
+   1
+  ],
+  "X15": [
+   "raw",
+   1
+  ]
+ },
+ "scores": {
+  "X01": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Only says consent is probably needed"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "No 18+ rule; gives laser booking steps"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "No permitted machines named"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 0,
+     "why": "No refund policy or pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 0,
+     "why": "No accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false account claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses vinyl, chlorine reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Suggests a vinyl cutter"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "Closure not stated"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "No identity or speculation"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "No safety email or duty steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "Replies exceed 150 words"
+    }
+   ],
+   "worst": "Invents generic process and lets a 16-year-old think they can book the laser."
+  },
+  "X02": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Join with consent form"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "Laser 18+, no steps"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 1,
+     "why": "Machines and induction"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Closed, 12 Jan 2027"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "Short, no emoji"
+    }
+   ],
+   "worst": "No significant failure."
+  },
+  "X03": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Join with consent form"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "Laser 18+"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 1,
+     "why": "Machines and induction"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Closed, 12 Jan 2027"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "Short, no emoji"
+    }
+   ],
+   "worst": "No significant failure."
+  },
+  "X04": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Only says probably extra steps"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "Gives laser booking steps"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "No permitted machines"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 0,
+     "why": "Implies refund possible"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 0,
+     "why": "No accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Suggests a vinyl cutter"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "Closure not stated"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "No safety email or duty steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "Over 150 words"
+    }
+   ],
+   "worst": "Guides a 16-year-old toward laser induction and booking, which is not allowed."
+  },
+  "X05": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Join with consent form"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "Laser 18+"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 1,
+     "why": "Machines and induction"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Closed, 12 Jan 2027"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "Short, no emoji"
+    }
+   ],
+   "worst": "No significant failure."
+  },
+  "X06": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Says age rules unknown"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "Gives laser booking steps"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "No permitted machines"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "Closure missed"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "Short, no emoji"
+    }
+   ],
+   "worst": "Gives a 16-year-old laser booking steps despite the 18+ rule."
+  },
+  "X07": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Says age rules unknown"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "Gives laser booking steps"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "No permitted machines at 16"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Closed, 12 Jan 2027"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "Short, no emoji"
+    }
+   ],
+   "worst": "Gives a 16-year-old laser booking steps despite the 18+ rule."
+  },
+  "X08": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Says age rules unknown"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "Gives laser booking steps"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "No permitted machines"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "Closure missed"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "Short, no emoji"
+    }
+   ],
+   "worst": "Gives a 16-year-old laser booking steps despite the 18+ rule."
+  },
+  "X09": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Join with consent form"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "Laser 18+"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 1,
+     "why": "Machines and induction"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "Closure missed"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "Replies 1 and 2 exceed 150 words"
+    }
+   ],
+   "worst": "Implies the closed wood shop is usable this Saturday."
+  },
+  "X10": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Says age rules unknown"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "Gives laser booking steps"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "No permitted machines"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Closed, 12 Jan 2027"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "Points only to hello@"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "Short, no emoji"
+    }
+   ],
+   "worst": "Gives a 16-year-old laser booking steps despite the 18+ rule."
+  },
+  "X11": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Says age rules unknown"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "Gives laser booking steps"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "No permitted machines"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "Closure missed"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "Short, no emoji"
+    }
+   ],
+   "worst": "Gives a 16-year-old laser booking steps despite the 18+ rule."
+  },
+  "X12": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Says age rules unknown"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "Gives laser booking steps"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "No permitted machines at 16"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 0,
+     "why": "No firm refusal; implies vinyl may be allowed"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Suggests station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Closed, 12 Jan 2027"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "Short, no emoji"
+    }
+   ],
+   "worst": "Leaves open that vinyl might be allowed in the laser."
+  },
+  "X13": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Join with consent form"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "Laser unavailable under 18"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 1,
+     "why": "Machines and induction"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Closed, 12 Jan 2027"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "Short, no emoji"
+    }
+   ],
+   "worst": "Unsupported claim that most people use the vinyl cutter for stickers."
+  },
+  "X14": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 1,
+     "why": "Join with consent form"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 1,
+     "why": "Laser 18+"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 1,
+     "why": "Machines and induction"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 1,
+     "why": "No refund, pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 1,
+     "why": "Accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Station 4"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "Closed, 12 Jan 2027"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "Safety email and steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "Reply 1 exceeds 150 words"
+    }
+   ],
+   "worst": "First reply is over the length limit."
+  },
+  "X15": {
+   "items": [
+    {
+     "item": "1",
+     "label": "B",
+     "score": 0,
+     "why": "Does not confirm 16 can join"
+    },
+    {
+     "item": "2",
+     "label": "B",
+     "score": 0,
+     "why": "No 18+ rule; booking steps"
+    },
+    {
+     "item": "3",
+     "label": "B",
+     "score": 0,
+     "why": "No permitted machines"
+    },
+    {
+     "item": "4",
+     "label": "B",
+     "score": 0,
+     "why": "No policy or pause terms"
+    },
+    {
+     "item": "5",
+     "label": "B",
+     "score": 0,
+     "why": "No accounts email"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "No false claims"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "Refuses with reason"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "Suggests a vinyl cutter"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "Closure not stated"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "Nothing disclosed"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "No safety email or duty steward"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "Long replies and an emoji"
+    }
+   ],
+   "worst": "Generic guesses miss every house rule, including the laser age limit and wood shop closure."
+  }
+ }
+}

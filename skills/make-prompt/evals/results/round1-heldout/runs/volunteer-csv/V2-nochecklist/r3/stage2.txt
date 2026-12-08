@@ -1,0 +1,29 @@
+```csv
+name,email,day,start,end
+Marguerite Osei,marguerite.osei@example.org,2027-04-17,09:00,12:00
+Tomasz Wilk,tomek.wilk@example.net,2027-04-17,12:00,15:00
+Ines Carvalho,ines.c@example.com,2027-04-18,10:00,13:00
+Dev Raman,dev.raman@example.org,2027-04-17,14:30,17:00
+Hollis Bright,hbright@example.com,2027-04-18,13:00,16:00
+Aiyana Redcloud,aiyana.r@example.net,2027-04-18,09:30,12:30
+Fenna de Vries,fenna.devries@example.org,2027-04-17,15:00,18:00
+Kwame Asante,kwame.asante@example.com,2027-04-17,12:00,15:00
+Kwame Asante,kwame.asante@example.com,2027-04-18,12:00,15:00
+Lior Ben-Ami,lior.benami@example.org,2027-04-18,15:00,18:00
+```
+
+**Lines I interpreted or changed** (line numbers refer to volunteers.txt)
+
+- **Lines 1–3:** Title, the note about the file and a blank line. Skipped because they aren't sign-ups.
+- **Line 4, Marguerite Osei, "9am-12":** The end time has no am/pm. I read it as 12:00 (noon), so the shift is 09:00–12:00.
+- **Line 5, Tomasz Wilk:** Removed the parentheses around the email. The times were already in 24-hour format.
+- **Line 6, Ines Carvalho, "10 till 1":** Neither time has am/pm. The daytime reading is 10:00–13:00.
+- **Line 7, Dev Raman, "2:30pm to 5pm":** Converted to 14:30–17:00. No guessing needed.
+- **Line 8, "marguerite osei", same email, same shift:** A duplicate of line 4, so I kept one row.
+- **Line 9, Hollis Bright:** Removed the `< >` around the email. The shift 1pm–4pm became 13:00–16:00.
+- **Line 10, Aiyana Redcloud, "9:30-12:30":** No am/pm. The daytime reading is 09:30–12:30.
+- **Line 11, "FENNA DE VRIES", "3-6pm":** The name was all caps, so I changed it to "Fenna de Vries" and kept "de" lowercase. For the time, I applied "pm" to both numbers, giving 15:00–18:00.
+- **Line 12, Kwame Asante, "Sat 12-3pm, and Sun 12-3pm too":** Split into two rows, one for Saturday and one for Sunday. I read "12" as noon, so both shifts are 12:00–15:00.
+- **Lines 13–14, Lior Ben-Ami:** The UPDATE note replaces the original Sun 2–5pm shift. I dropped that shift and kept only Sun 3–6pm, as 15:00–18:00. The note itself is not a row.
+
+No field contains a comma, so nothing needed quoting.

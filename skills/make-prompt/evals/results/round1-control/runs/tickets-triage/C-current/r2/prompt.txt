@@ -1,0 +1,19 @@
+Read tickets.csv and write a Slack post telling our product team which three issues to fix first.
+
+Which tickets count: only those created "last week", meaning Monday 00:00 to Sunday 23:59 Paris time (Europe/Paris) for the most recent full week. The created_at timestamps are in UTC, so convert them before you filter.
+
+How to rank:
+- Anything that makes money amounts wrong, or loses or corrupts data, comes first.
+- Enterprise accounts count for more than other plans.
+- Use your judgement on the rest, including whether solved tickets or repeat support questions point to something worth fixing in the product.
+- Group tickets that describe the same problem, even when their subjects, tags or priority differ. Count a customer who files about the same problem several times as one affected account.
+
+Leave out:
+- The dark-mode contrast problem in reports. It's already scheduled for next sprint. Don't rank it; add one line saying it's known.
+- The 2 December outage (502 errors, about 08:00–09:45 UTC). It was a hosting incident, it's resolved and it has a post-mortem. It isn't a product fix.
+- Spam and feature requests that aren't problems.
+
+Output: a post for the #product-weekly Slack channel. It's read on phones by the product manager and two engineering leads, so it must fit on one screen, at most about 250 words.
+- Exactly three items, ranked. For each: the problem in one line, why it ranks there (harm, accounts affected, plans), and the ticket IDs so they can look the tickets up.
+- After the three items, the one line about dark mode.
+- Company (account) names are fine. Never include customer names, email addresses or phone numbers (GDPR). Some descriptions contain phone numbers and personal emails, so check what you quote.

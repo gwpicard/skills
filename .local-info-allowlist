@@ -1,0 +1,6 @@
+# Known false positives for scripts/check_no_local_info.py
+# Format: <path>::<text>. A hit in <path> is allowed when its line contains <text>.
+scripts/check_no_local_info.py::("macOS temp path", r"/private/(?:tmp|var)/|/var/folders/")
+skills/analyze-repo/SKILL.md::/Users/alice/my-app
+skills/learning-from-videos/examples/postgresql-in-100-seconds.md::'hello@fireship.io'
+skills/website-review/references/forms-states-dark-patterns.md::Enter an email like name@company.com

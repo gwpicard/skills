@@ -1,0 +1,39 @@
+USER: Make a prompt from this: go through last weeks tickets in tickets.csv and tell the product team what to fix first
+
+ASSISTANT: Here's a prompt you can use. I checked `tickets.csv` first and wrote the prompt around what's actually in it.
+
+```
+Read tickets.csv and write a short memo for the product team telling them which product problems to fix first, based on last week's support tickets.
+
+**Scope**
+- "Last week" means Monday 30 Nov to Sunday 6 Dec 2026, using `created_at` (UTC). Leave out tickets outside that range, but mention it if an issue clearly started before the 30th and was still going during the week.
+- Count every ticket in that range, whatever its `status`. A "solved" ticket may only mean support replied, not that the bug is fixed.
+
+**How to group tickets**
+- Group tickets by the underlying problem. Read `subject` and `description`, not just `tags`. Tagging is unreliable: the same problem shows up as "reminders", "email,bug", or "other".
+- Find duplicates. The same person often files the same problem more than once (same `requester_email`, near-identical text). Count unique accounts affected as well as ticket volume, and rank on accounts.
+- Keep bugs, feature requests and how-to questions separate. Only bugs and broken workflows compete for "fix first". Feature requests and questions can go in a short appendix.
+
+**How to rank**
+Rank problems on these factors:
+1. Severity: does it hurt customers' money or data (missed payment reminders, duplicated transactions, wrong books), or is it cosmetic?
+2. Reach: number of unique accounts affected.
+3. Account value: weight Enterprise and Pro above Starter, but don't let one Enterprise ticket outrank a widespread data-integrity bug.
+4. Trend: is it rising during the week or still unresolved?
+Don't rely on the `priority` field. Different agents set it inconsistently for the same problem. Mention it only where it disagrees with your assessment.
+
+**Output**
+- Open with a one-line headline: the single thing to fix first, and why.
+- Then a ranked list of up to 5 problems. For each give: a plain-language description of the problem, unique accounts / tickets, plan mix, one short representative customer quote, why it's ranked where it is, and example ticket IDs.
+- Then a short "not urgent / appendix" section for feature requests, how-to questions, and one-off issues.
+- Keep it under one page. Write for product managers, not support agents.
+- Don't include requester names or email addresses. Use ticket IDs and, where relevant, account name and plan.
+- Note any data problems you found (missing fields, ambiguous dates, inconsistent tags) in one line at the end.
+```
+
+Choices I made that you may want to change:
+- **Date range:** I set "last week" to 30 Nov–6 Dec. The file starts on 26 Nov, so widen the range if you meant the whole export.
+- **What's in the CSV:** the prompt tells the model to ignore `tags` and `priority`, because both are inconsistent in the sample. It also says to count "solved" tickets, since the payment reminder issue is marked solved but shows up repeatedly. And it says to count accounts rather than tickets, because some customers filed the same complaint twice.
+- **Personal data:** the prompt keeps names and emails out of the memo. The product team doesn't need them, and memos tend to get forwarded.
+
+I can also run the prompt now and write the actual memo.

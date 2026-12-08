@@ -1,0 +1,26 @@
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python and Node
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# Secrets
+.env*
+*.pem
+*.key
+
+# Private material and local run output
+harvest/
+.gauntlet/
+tmp/
+**/evals/results/
+!skills/make-prompt/evals/results/
+
+# Private terms for the local-info guard (see CONTRIBUTING.md)
+.local-deny

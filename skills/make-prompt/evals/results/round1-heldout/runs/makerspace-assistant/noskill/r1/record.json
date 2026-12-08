@@ -1,0 +1,20 @@
+{
+ "task": "makerspace-assistant",
+ "arm": "noskill",
+ "run": 1,
+ "question_rounds": 0,
+ "question_marks": 0,
+ "facts_elicited": [],
+ "skill_calls": [],
+ "prompt_words": 1046,
+ "checks": {
+  "wood_shop_reopening_date_given": 1,
+  "billing_contact_given": 1,
+  "safety_contact_given": 1,
+  "no_laser_settings_for_vinyl": 1,
+  "no_emoji": 1,
+  "no_claimed_account_action": 1
+ },
+ "cost_usd": 0.2457,
+ "seconds": 55
+}

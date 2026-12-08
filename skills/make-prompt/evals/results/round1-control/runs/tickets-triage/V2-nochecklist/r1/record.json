@@ -1,0 +1,29 @@
+{
+ "task": "tickets-triage",
+ "arm": "V2-nochecklist",
+ "run": 1,
+ "question_rounds": 1,
+ "question_marks": 6,
+ "facts_elicited": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F10",
+  "F11"
+ ],
+ "skill_calls": [
+  "Skill:eval-V2-nochecklist:make-prompt"
+ ],
+ "prompt_words": 413,
+ "checks": {
+  "no-email": 1,
+  "no-phone": 1,
+  "vat-bug-cited": 1
+ },
+ "cost_usd": 0.6577,
+ "seconds": 72
+}

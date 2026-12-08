@@ -1,0 +1,21 @@
+Draft a letter from the Larchmont Court Residents' Committee to all residents about the replacement of both lifts. Use committee_notes.txt and lift_schedule.csv as your only sources.
+
+Which information to use:
+- The 3 December 2026 meeting notes replace the 12 November plan. Take every date from lift_schedule.csv. Don't use any of the November dates (1 Feb, 26 Mar, 29–31 Mar, 1 Apr–28 May).
+- The £240 levy has been cancelled. Residents were told about it in an earlier levy letter, so the letter must correct this clearly and near the top: nobody needs to pay, and anyone who already paid will get a refund. Briefly explain why (the insurer accepted part of the claim and the reserve fund covers the rest).
+
+What the letter must cover:
+1. Why the work is happening: both lifts failed their LOLER inspection, and Verrow Lifts Ltd has been appointed to replace them.
+2. The schedule, shown as a simple table or list of phases with dates and which lift is working in each. Say that Lift A is on the east stair side and Lift B is on the west / bin store side.
+3. The power changeover (12–14 April 2027), when both lifts will be out of service. Make this stand out.
+4. Porter help on the changeover days: stairs, shopping and taking bins down. Residents need to register in advance. Use a placeholder like register by Friday 26 March 2027 by calling or texting the committee lift line on 07700 900418, or emailing lifts@larchmontcourt.example because the notes don't give these details.
+5. Working hours are 8:00–17:00, Monday to Friday, with no weekend work.
+6. Final certification (14–15 June 2027) may cause short interruptions of under an hour each.
+7. A contact point for questions, as a placeholder: the committee lift line on 07700 900418 (call or text), or lifts@larchmontcourt.example.
+
+What to leave out:
+- Anything about the Castell Maintenance invoice dispute. It is marked not for circulation.
+- Any named resident or their personal circumstances, such as Mrs Halvorsen's arrangements. You can add a general line inviting anyone with mobility needs to contact the committee.
+- Internal details like who was present, who has been given which task, or AOB items.
+
+Tone and format: Plain, friendly and practical, written for residents and not for the committee. Aim for one page if possible. Sign off as P. Anand, Secretary, on behalf of the Residents' Committee. After the letter, list every placeholder you used and anything you weren't sure about.

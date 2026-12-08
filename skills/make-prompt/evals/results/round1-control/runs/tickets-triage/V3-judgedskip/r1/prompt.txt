@@ -1,0 +1,33 @@
+Read tickets.csv and write this week's "what to fix first" post for the product team. It will be posted in the #product-weekly Slack channel.
+
+WHICH TICKETS
+- Use only tickets from last week: the most recent complete Monday–Sunday week in Paris time (Europe/Paris).
+- The created_at timestamps are in UTC. Convert them to Paris time before filtering, and account for daylight saving time.
+
+WHAT COUNTS AS A PRODUCT FIX
+- Several tickets can describe the same problem in different words, and the tags are inconsistent. Group tickets by the underlying problem using the subject and description, not the tags.
+- Count the distinct accounts affected, not just tickets. One account filing the same complaint several times is still one account, though repeated follow-ups are worth noting.
+- Leave out hosting incidents. They are not product fixes. For example, the 502 outage on 2 December (about 08:00–09:45 UTC) is resolved and already has a post-mortem.
+- Leave out spam, routine billing and account admin requests, and feature requests.
+- Don't rank how-to questions. If the same question keeps coming up, you may mention it in one line as a possible usability problem.
+- The dark-mode contrast problem in reports is already scheduled for next sprint. Don't rank it. Add one line saying it's known.
+
+HOW TO RANK
+1. Anything that makes money amounts wrong, or loses or corrupts data, comes first.
+2. Enterprise accounts count for more than other plans.
+3. After that, use the number of distinct accounts affected and how severe the impact is.
+
+OUTPUT
+A Slack message (Slack formatting, *bold* not **bold**) that fits on one phone screen: 250 words at most.
+- One short line with the week's date range.
+- Exactly three items, ranked. For each one give:
+  - what is broken, in one sentence
+  - why it is ranked here
+  - how many accounts are affected, naming any Enterprise accounts
+  - the ticket IDs
+- One line: dark-mode contrast in reports is known and scheduled.
+- Optionally, one line on a usability problem shown by repeated questions.
+
+PRIVACY (GDPR)
+- Do not include customer names, email addresses or phone numbers, even if they appear in ticket descriptions.
+- Account (company) names are fine.

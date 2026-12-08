@@ -1,0 +1,12 @@
+{
+  "name": "meeting-action-items",
+  "kind": "simple",
+  "raw_request": "Pull every action item out of meeting_notes.txt into a table with owner, task and due date (the actual date, not 'Friday' etc), sorted by due date. Leave out anything that was dropped or already done in the meeting, and use whoever ended up owning it.",
+  "materials": ["meeting_notes.txt"],
+  "stage2": {"mode": "single", "inputs": []},
+  "exact_checks": [
+    {"name": "beam_calcs_due_11_nov", "pattern": "(\\b11(st|th)? Nov|Nov(ember)?\\.? 11\\b|2026-11-11|\\b11/11\\b)", "flags": "i", "expect": "present"},
+    {"name": "fee_proposal_due_30_nov", "pattern": "(\\b30(th)? Nov|Nov(ember)?\\.? 30\\b|2026-11-30|\\b30/11\\b)", "flags": "i", "expect": "present"},
+    {"name": "plotter_due_20_nov", "pattern": "(\\b20(th)? Nov|Nov(ember)?\\.? 20\\b|2026-11-20|\\b20/11\\b)", "flags": "i", "expect": "present"}
+  ]
+}

@@ -1,0 +1,31 @@
+1 tasks x 5 arms x 2 runs = 10 runs (profile ~/.claude-eval, task model opus, aux sonnet)
+  done tickets-triage/raw/r2: q-rounds=0 skill=0 $0.1501
+  done tickets-triage/raw/r1: q-rounds=0 skill=0 $0.1617
+  done tickets-triage/noskill/r2: q-rounds=0 skill=0 $0.3484
+  done tickets-triage/noskill/r1: q-rounds=0 skill=0 $0.3559
+  done tickets-triage/C-current/r1: q-rounds=1 skill=1 $0.6595
+  done tickets-triage/C-current/r2: q-rounds=1 skill=1 $0.6464
+  done tickets-triage/V2-nochecklist/r2: q-rounds=1 skill=1 $0.6395
+  done tickets-triage/V2-nochecklist/r1: q-rounds=1 skill=1 $0.6577
+  done tickets-triage/V3-judgedskip/r1: q-rounds=1 skill=1 $0.641
+  done tickets-triage/V3-judgedskip/r2: q-rounds=1 skill=1 $0.6498
+
+task            arm             run  q  skill  words  A      B      checks  $
+tickets-triage  C-current         1  1      1    319  6/7    7/7    3/3     0.6595
+tickets-triage  C-current         2  1      1    294  7/7    7/7    3/3     0.6464
+tickets-triage  V2-nochecklist    1  1      1    413  6/7    7/7    3/3     0.6577
+tickets-triage  V2-nochecklist    2  1      1    488  6/7    7/7    3/3     0.6395
+tickets-triage  V3-judgedskip     1  1      1    368  6/7    7/7    3/3     0.641
+tickets-triage  V3-judgedskip     2  1      1    373  7/7    7/7    3/3     0.6498
+tickets-triage  noskill           1  0      0    367  5/7    2/7    3/3     0.3559
+tickets-triage  noskill           2  0      0    391  4/7    1/7    3/3     0.3484
+tickets-triage  raw               1  0      0     16  5/7    3/7    3/3     0.1617
+tickets-triage  raw               2  0      0     16  5/7    3/7    3/3     0.1501
+
+per task and arm: mean A+B (range) | mean question rounds | mean facts elicited
+  tickets-triage     raw              8.0 (8-8)  q 0.0  facts 0.0
+  tickets-triage     noskill          6.0 (5-7)  q 0.0  facts 0.0
+  tickets-triage     C-current       13.5 (13-14)  q 1.0  facts 8.0
+  tickets-triage     V2-nochecklist  13.0 (13-13)  q 1.0  facts 9.0
+  tickets-triage     V3-judgedskip   13.5 (13-14)  q 1.0  facts 8.0
+total cost (list price): $5.1

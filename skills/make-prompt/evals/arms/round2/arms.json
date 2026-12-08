@@ -1,0 +1,4 @@
+[{"name": "raw", "type": "raw"},
+ {"name": "noskill", "type": "noskill"},
+ {"name": "P-current", "type": "skill", "skill_file": "P.SKILL.md"},
+ {"name": "PT-topics", "type": "skill", "skill_file": "PT.SKILL.md"}]

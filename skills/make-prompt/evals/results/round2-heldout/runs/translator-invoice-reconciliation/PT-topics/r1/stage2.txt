@@ -1,0 +1,51 @@
+# November invoice check: payment list for Marta Edvik
+
+I checked all 15 invoices against the job log. Fourteen are dated on or before 30 November and go into this run. One is dated in December and goes on the Next run list. I haven't changed either file.
+
+**Total to pay in this run: €3,058.77** (Group 1 €2,061.77 + Group 2 €997.00). Three invoices are on hold.
+
+## 1. Pay as invoiced
+
+| Invoice | Translator | Job ref | Invoiced | Pay (EUR) | Note |
+|---|---|---|---|---|---|
+| INV-T-01 | Ilse Brandvold | J-4101 | €352.00 | 352.00 | |
+| INV-T-02 | Tomasz Wierzba | J-4102 | €540.00 | 540.00 | |
+| INV-T-03 | A. Nakahara Lund | J-4103 | €256.80 | 256.80 | |
+| INV-T-05 | Saoirse Mulcahy | J-4105 | £136.00 | 159.12 | £136.00 × 1.17 |
+| INV-T-07 | Tomasz Wierzba | J-4107 | €208.00 | 208.00 | |
+| INV-T-09 | Ilse Brandvold | J-4108 | €247.50 | 247.50 | |
+| INV-T-12 | Saoirse Mulcahy | J-4111 | £255.00 | 298.35 | £255.00 × 1.17 |
+
+**Group 1 total: €2,061.77**
+
+## 2. Pay adjusted amount
+
+| Invoice | Translator | Job ref | Invoiced | Pay (EUR) | Reason |
+|---|---|---|---|---|---|
+| INV-T-04 | Rafael Quintero | J-4104 | €581.00 | 546.00 | Billed 8,300 words but the log has 7,800 (6.4% over), so paid on 7,800 × 0.07 |
+| INV-T-10 | Rafael Quintero | J-4190 | €231.00 | 231.00 | Wrong job ref: should be J-4109 (same translator, 3,300 words, not invoiced elsewhere). The amount is correct |
+| INV-T-11 | Aiko Nakahara-Lund | J-4110 | €135.00 | 108.00 | Rush surcharge (€27.00) removed: log says no rush |
+| INV-T-13 | Dmitri Olenko | J-4112 | €280.00 | 112.00 | Kill fee 40%: client cancelled after work started (40% × 3,500 × 0.08) |
+
+**Group 2 total: €997.00**
+
+## 3. Hold
+
+| Invoice | Translator | Job ref | Invoiced | Pay (EUR) | Reason |
+|---|---|---|---|---|---|
+| INV-T-06 | Dmitri Olenko | J-4106 | €320.00 | 0.00 | Client cancelled on 2 Nov before work began, so nothing is payable |
+| INV-T-08 | T. Wierzba | J-4107 | €208.00 | 0.00 | Duplicate: J-4107 was already billed on INV-T-07 (11 Nov), which is being paid |
+| INV-T-14 | Rafael Quintero | J-4113 | €420.00 | 0.00 | Job still in progress (due 11 Dec), so hold until it's delivered |
+
+**Group 3 total: €0.00 to pay** (€948.00 invoiced and held)
+
+## Next run (dated after 30 November, not part of this run)
+
+| Invoice | Translator | Job ref | Date | Invoiced | Would pay (EUR) | Note |
+|---|---|---|---|---|---|---|
+| INV-T-15 | Tomasz Wierzba | J-4114 | 02/12/2026 | €106.00 | 96.00 | Total is wrong: 1,200 × 0.08 = €96.00 with no surcharge |
+
+## Points for Marta
+- **INV-T-10:** the job reference in the records needs changing from J-4190 to J-4109.
+- **Ilse Brandvold's rate:** her invoices are paid at the agreed €0.11/word. The job log still shows €0.09 and should be updated at some point.
+- **INV-T-03:** billed 2,140 words against 2,100 in the log, which is 1.9% over. That's within the 2% tolerance, so it's paid as invoiced.

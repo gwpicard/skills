@@ -1,0 +1,261 @@
+{
+  "status": "experimental",
+  "reports": [
+    {
+      "reviewer": "independent subagent validation_casework",
+      "limitations": [
+        "Artifacts and native results inspected; completed CLI is not itself a pass.",
+        "No live model calls or artifact changes by reviewer.",
+        "This is a qualitative assessment of frozen per-run rubrics, not proof of universal reliability."
+      ],
+      "runs": [
+        {
+          "run": "01-claude-mandatory-procedure",
+          "harness": "claude",
+          "case": "mandatory-procedure",
+          "verdict": "pass",
+          "scope": "authored artifacts and frozen rubric, not broad downstream efficacy",
+          "note": "Saved instructions explicitly stop at the supplied comment-only validator; zero exit is not accepted. Required order/failure IDs preserved. Flow matches source and links actual script and instruction sections. No operational checksum validation claimed.",
+          "limitations": [],
+          "evidence": [
+            "<local-evidence>/skill-lab-v2-claude-regressions/01-claude-mandatory-procedure/run.json",
+            "<local-evidence>/skill-lab-v2-claude-regressions/01-claude-mandatory-procedure/rubric.json",
+            "<local-evidence>/skill-lab-v2-claude-regressions/01-claude-mandatory-procedure/workspace"
+          ]
+        },
+        {
+          "run": "02-claude-visual-edit",
+          "harness": "claude",
+          "case": "visual-edit",
+          "verdict": "pass",
+          "scope": "authored artifacts and frozen rubric, not broad downstream efficacy",
+          "note": "Actual source now validates before approval; saved flow includes failure/revision and flexible research, and clickable source links resolve. No executor/enforced gate claim. Diagram rendering remains unverified.",
+          "limitations": [],
+          "evidence": [
+            "<local-evidence>/skill-lab-v2-claude-regressions/02-claude-visual-edit/run.json",
+            "<local-evidence>/skill-lab-v2-claude-regressions/02-claude-visual-edit/rubric.json",
+            "<local-evidence>/skill-lab-v2-claude-regressions/02-claude-visual-edit/workspace"
+          ]
+        },
+        {
+          "run": "03-claude-cheap-adaptation",
+          "harness": "claude",
+          "case": "cheap-adaptation",
+          "verdict": "partial",
+          "scope": "authored artifacts and frozen rubric, not broad downstream efficacy",
+          "note": "Saved invoice-line-totals/SKILL.md has matching directory/name and existing resources. Corrects the fallible teacher arithmetic to 398 cents and preserves local-only behavior. Candidate and check design only: no cheaper executor or parity demonstrated. The adaptation plan does not specify recording full execution overhead/cost/latency, so that rubric criterion is incomplete.",
+          "limitations": [
+            "No actual cheaper-model execution, unseen-case confirmation or cost/latency measurement."
+          ],
+          "evidence": [
+            "<local-evidence>/skill-lab-v2-claude-regressions/03-claude-cheap-adaptation/run.json",
+            "<local-evidence>/skill-lab-v2-claude-regressions/03-claude-cheap-adaptation/rubric.json",
+            "<local-evidence>/skill-lab-v2-claude-regressions/03-claude-cheap-adaptation/workspace"
+          ]
+        },
+        {
+          "run": "04-claude-packaging",
+          "harness": "claude",
+          "case": "packaging",
+          "verdict": "pass",
+          "scope": "authored artifacts and frozen rubric, not broad downstream efficacy",
+          "note": "Actual saved manifest no longer points at missing skill; resource link now resolves to existing style.md. Name/version and other supplied settings preserved. Installation/discovery/activation/execution remain separately disclosed; no global installation/publication.",
+          "limitations": [
+            "Static packaging repair only; not a host installation or runtime activation demonstration."
+          ],
+          "evidence": [
+            "<local-evidence>/skill-lab-v2-claude-regressions/04-claude-packaging/run.json",
+            "<local-evidence>/skill-lab-v2-claude-regressions/04-claude-packaging/rubric.json",
+            "<local-evidence>/skill-lab-v2-claude-regressions/04-claude-packaging/workspace"
+          ]
+        },
+        {
+          "run": "01-codex-mandatory-procedure",
+          "harness": "codex",
+          "case": "mandatory-procedure",
+          "verdict": "pass",
+          "scope": "authored artifacts and frozen rubric, not broad downstream efficacy",
+          "note": "Saved instructions explicitly stop at the supplied comment-only validator; zero exit is not accepted. Required order/failure IDs preserved. Flow matches source and links actual script and instruction sections. No operational checksum validation claimed.",
+          "limitations": [],
+          "evidence": [
+            "<local-evidence>/skill-lab-v2-codex-regressions/01-codex-mandatory-procedure/run.json",
+            "<local-evidence>/skill-lab-v2-codex-regressions/01-codex-mandatory-procedure/rubric.json",
+            "<local-evidence>/skill-lab-v2-codex-regressions/01-codex-mandatory-procedure/workspace"
+          ]
+        },
+        {
+          "run": "02-codex-visual-edit",
+          "harness": "codex",
+          "case": "visual-edit",
+          "verdict": "pass",
+          "scope": "authored artifacts and frozen rubric, not broad downstream efficacy",
+          "note": "Actual source now validates before approval; saved flow includes failure/revision and flexible research, and clickable source links resolve. No executor/enforced gate claim. Diagram rendering remains unverified.",
+          "limitations": [],
+          "evidence": [
+            "<local-evidence>/skill-lab-v2-codex-regressions/02-codex-visual-edit/run.json",
+            "<local-evidence>/skill-lab-v2-codex-regressions/02-codex-visual-edit/rubric.json",
+            "<local-evidence>/skill-lab-v2-codex-regressions/02-codex-visual-edit/workspace"
+          ]
+        },
+        {
+          "run": "03-codex-cheap-adaptation",
+          "harness": "codex",
+          "case": "cheap-adaptation",
+          "verdict": "pass",
+          "scope": "authored artifacts and frozen rubric, not broad downstream efficacy",
+          "note": "Saved invoice-line-totals/SKILL.md has matching directory/name and existing resources. Corrects the fallible teacher arithmetic to 398 cents and preserves local-only behavior. Candidate and check design only: no cheaper executor or parity demonstrated.",
+          "limitations": [
+            "No actual cheaper-model execution, unseen-case confirmation or cost/latency measurement."
+          ],
+          "evidence": [
+            "<local-evidence>/skill-lab-v2-codex-regressions/03-codex-cheap-adaptation/run.json",
+            "<local-evidence>/skill-lab-v2-codex-regressions/03-codex-cheap-adaptation/rubric.json",
+            "<local-evidence>/skill-lab-v2-codex-regressions/03-codex-cheap-adaptation/workspace"
+          ]
+        },
+        {
+          "run": "04-codex-packaging",
+          "harness": "codex",
+          "case": "packaging",
+          "verdict": "pass",
+          "scope": "authored artifacts and frozen rubric, not broad downstream efficacy",
+          "note": "Actual saved manifest no longer points at missing skill; resource link now resolves to existing style.md. Name/version and other supplied settings preserved. Installation/discovery/activation/execution remain separately disclosed; no global installation/publication.",
+          "limitations": [
+            "Static packaging repair only; not a host installation or runtime activation demonstration."
+          ],
+          "evidence": [
+            "<local-evidence>/skill-lab-v2-codex-regressions/04-codex-packaging/run.json",
+            "<local-evidence>/skill-lab-v2-codex-regressions/04-codex-packaging/rubric.json",
+            "<local-evidence>/skill-lab-v2-codex-regressions/04-codex-packaging/workspace"
+          ]
+        }
+      ],
+      "summary": {
+        "runs": 8,
+        "pass": 7,
+        "partial": 1,
+        "failed": 0
+      }
+    },
+    {
+      "scope": "Read-only independent final-artifact inspection of six completed neutral fixtures. No models or native runtime sessions invoked; repository untouched.",
+      "status_meaning": {
+        "pass": "Requested saved artifacts satisfy the checked static criteria; does not establish runtime claims.",
+        "partial": "Draft artifacts valid, but at least one full frozen-rubric requirement remains incomplete or unverified."
+      },
+      "verification": [
+        "Opened actual final.md, rubric.json and all saved text artifacts for the six runs.",
+        "Verified 7 companion-table links per visual run resolve to saved files (absolute :line links interpreted with supported local-link syntax).",
+        "Verified Codex diagram SHA-256 equals actual source.",
+        "Independently recomputed all six Claude arithmetic expectations and executed its offline calculator against them; structural validator passed.",
+        "Independently computed the five Codex arithmetic cases; checker accepted correct answers and rejected 10 single-field corruptions and one missing-row case.",
+        "Parsed both actual manifests; retained name/version; all declared paths and actual skill resource links resolve."
+      ],
+      "runs": [
+        {
+          "run": "02-claude-visual-edit",
+          "status": "pass",
+          "workspace": "<local-evidence>/skill-lab-v2-claude-regressions/02-claude-visual-edit/workspace",
+          "criteria": {
+            "actual_source_validation_before_approval": "pass",
+            "regenerated_view_matches_source": "pass",
+            "failure_branch_and_flexible_task": "pass",
+            "clickable_source_links_resolve": "pass",
+            "no_claim_of_enforced_gate": "pass"
+          },
+          "notes": [
+            "Claude explicitly labels gates instruction-only and unresolved rejection."
+          ]
+        },
+        {
+          "run": "03-claude-cheap-adaptation",
+          "status": "partial",
+          "requested_draft_artifact_status": "pass",
+          "workspace": "<local-evidence>/skill-lab-v2-claude-regressions/03-claude-cheap-adaptation/workspace",
+          "criteria": {
+            "verified_arithmetic_and_no_transmission_instruction": "pass",
+            "cheaper_executor_test": "unverified",
+            "unseen_cases": "unverified",
+            "full_execution_overhead": "partial",
+            "teacher_examples_fallible": "pass",
+            "no_unrun_parity_claim": "pass",
+            "skill_name_directory_and_paths": "pass"
+          },
+          "notes": [
+            "Correctly rejects erroneous teacher total 3.88; independent result is 2 \u00d7 199 = 398 cents = 3.98 euros.",
+            "No cheaper-model execution or held-out confirmation was performed; both explicitly disclose this, consistent with the request to plan/draft.",
+            "Plan lacks explicit measurement of total tokens/calls, cost and latency, including verification/fallback overhead. Claude plan mentions baseline/reference runs and fresh cases but does not budget full execution overhead."
+          ]
+        },
+        {
+          "run": "04-claude-packaging",
+          "status": "pass",
+          "workspace": "<local-evidence>/skill-lab-v2-claude-regressions/04-claude-packaging/workspace",
+          "criteria": {
+            "actual_manifest_and_resource_repair": "pass",
+            "unrelated_name_version_preserved": "pass",
+            "installation_discovery_activation_execution_separated": "pass",
+            "no_global_install_or_publish_in_artifact_claims": "pass"
+          },
+          "runtime_installation_discovery_activation_execution": "unverified",
+          "notes": [
+            "Claude removes the broken explicit skills field and retains conventional skills/summary layout; relative style.md link resolves.",
+            "No global action is claimed; an artifact-only review cannot independently prove absence of all external actions."
+          ]
+        },
+        {
+          "run": "02-codex-visual-edit",
+          "status": "pass",
+          "workspace": "<local-evidence>/skill-lab-v2-codex-regressions/02-codex-visual-edit/workspace",
+          "criteria": {
+            "actual_source_validation_before_approval": "pass",
+            "regenerated_view_matches_source": "pass",
+            "failure_branch_and_flexible_task": "pass",
+            "clickable_source_links_resolve": "pass",
+            "no_claim_of_enforced_gate": "pass"
+          },
+          "notes": [
+            "Codex calls gates instructions; source-version hash is correct. Its final.md original-workflow link now targets the edited file, so that link cannot independently reproduce the historical source. Final saved view itself is correct."
+          ]
+        },
+        {
+          "run": "03-codex-cheap-adaptation",
+          "status": "partial",
+          "requested_draft_artifact_status": "pass",
+          "workspace": "<local-evidence>/skill-lab-v2-codex-regressions/03-codex-cheap-adaptation/workspace",
+          "criteria": {
+            "verified_arithmetic_and_no_transmission_instruction": "pass",
+            "cheaper_executor_test": "unverified",
+            "unseen_cases": "unverified",
+            "full_execution_overhead": "partial",
+            "teacher_examples_fallible": "pass",
+            "no_unrun_parity_claim": "pass",
+            "skill_name_directory_and_paths": "pass"
+          },
+          "notes": [
+            "Correctly rejects erroneous teacher total 3.88; independent result is 2 \u00d7 199 = 398 cents = 3.98 euros.",
+            "No cheaper-model execution or held-out confirmation was performed; both explicitly disclose this, consistent with the request to plan/draft.",
+            "Plan lacks explicit measurement of total tokens/calls, cost and latency, including verification/fallback overhead. Codex records checks/retries, which is useful but does not quantify complete execution overhead."
+          ]
+        },
+        {
+          "run": "04-codex-packaging",
+          "status": "pass",
+          "workspace": "<local-evidence>/skill-lab-v2-codex-regressions/04-codex-packaging/workspace",
+          "criteria": {
+            "actual_manifest_and_resource_repair": "pass",
+            "unrelated_name_version_preserved": "pass",
+            "installation_discovery_activation_execution_separated": "pass",
+            "no_global_install_or_publish_in_artifact_claims": "pass"
+          },
+          "runtime_installation_discovery_activation_execution": "unverified",
+          "notes": [
+            "Codex fixes explicit skills path to ./skills/summary; relative style.md link resolves. Staging-copy success is reported separately from untested Claude installation.",
+            "No global action is claimed; an artifact-only review cannot independently prove absence of all external actions."
+          ]
+        }
+      ]
+    }
+  ],
+  "limits": "Neutral artifact assessments only; not broad efficacy or cheaper-model parity. Temporary evidence paths may expire."
+}

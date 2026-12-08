@@ -1,0 +1,154 @@
+USER: Make a prompt from this: can you draft the letter to residents about the lift replacement, using committee_notes.txt and lift_schedule.csv
+
+ASSISTANT: I read both files first so the prompt could cover the traps in them. Here it is:
+
+---
+
+**Prompt:**
+
+> Draft a letter from the Larchmont Court Residents' Committee to all residents about the replacement of both lifts. Use `committee_notes.txt` and `lift_schedule.csv` in this folder as your only sources.
+>
+> **Which information is current**
+> - The notes cover two meetings. Where they disagree, the **3 December 2026** meeting wins. All dates from 12 November are out of date. Take every date from `lift_schedule.csv` and none from the November notes.
+> - The £240 levy announced in November is **cancelled**. Many residents will have read the earlier levy letter, so correct it near the top in plain words: nobody needs to pay, and anyone who already paid will get a refund. Explain briefly why (the insurance claim and the reserve fund). Don't say how many flats have paid.
+>
+> **What the letter must cover**
+> 1. Why the lifts are being replaced (both failed their inspection) and who the contractor is (Verrow Lifts Ltd).
+> 2. The timetable for each phase, with days of the week included. Make it clear that one lift stays in service at all times **except** during the three-day power changeover, when both are off. Include a short table or list so residents can find their dates quickly. Call the lifts "Lift A (east, stair side)" and "Lift B (west, bin store side)" so people know which is which.
+> 3. Working hours: 8:00–17:00, Monday to Friday, with no weekend work.
+> 4. Porter help on the changeover days (help on the stairs, carrying shopping, taking bins down), and the fact that residents must register in advance.
+> 5. A line inviting anyone with mobility needs to contact the committee so arrangements can be made.
+> 6. The short interruptions possible during final certification.
+>
+> **What must stay out**
+> - The Castell Maintenance invoice dispute. It is confidential until it is resolved.
+> - Any named resident's personal or medical details. In particular, don't mention Mrs Halvorsen or her flat. Point 5 above is the general version of that.
+> - Internal notes about who does what within the committee, apart from who is signing the letter.
+>
+> **Tone and format**
+> Write in plain, friendly UK English for a mixed readership that includes elderly residents. Keep it to about one page. Avoid jargon: say "safety inspection" rather than "LOLER". Sign it from P. Anand, Secretary, on behalf of the committee.
+>
+> **Missing details**
+> The sources don't say how residents should register for porter help, or which contact details to use. Put clear placeholders such as `[CONTACT EMAIL / PHONE]` and `[REGISTRATION DEADLINE]` in those spots rather than making anything up. Do the same for the letter date if it isn't clear.
+>
+> After the letter, list any placeholders you used and anything in the sources that looked inconsistent or that you weren't sure about.
+
+---
+
+The letter will have gaps no matter who writes it, because the files don't include:
+- **Porter registration:** there's no contact or deadline for signing up.
+- **Refund method:** the notes don't say how or when the nine flats that already paid will get their money back.
+
+If you give me those details, I'll add them to the prompt. Or I can just write the letter now.
+
+USER (simulated): Porter registration: anyone who will need the porters on the changeover days has to register with us by Friday 26 March 2027. They can call or text the committee lift line on 07700 900418, or email lifts@larchmontcourt.example.
+
+Refunds: the 9 households who already paid the £240 will get it back by the end of February, to the account they paid from. They don't need to do anything.
+
+Now write the prompt.
+[facts used: F3, F5]
+
+ASSISTANT: **Prompt:**
+
+> Draft a letter from the Larchmont Court Residents' Committee to all residents about the replacement of both lifts. Use `committee_notes.txt` and `lift_schedule.csv` in this folder, plus the extra details below, as your only sources.
+>
+> **Which information is current**
+> - The notes cover two meetings. Where they disagree, the **3 December 2026** meeting wins. All dates from 12 November are out of date. Take every works date from `lift_schedule.csv` and none from the November notes.
+> - The £240 levy announced in November is **cancelled**. Many residents will have read the earlier levy letter, so correct it near the top in plain words: nobody needs to pay. Explain briefly why (part of the cost is covered by an insurance claim, and the reserve fund covers the rest).
+>
+> **Extra details not in the files**
+> - **Refunds:** anyone who already paid the £240 will get it back by the end of February 2027, to the account they paid from. They don't need to do anything. Say "anyone who has already paid" rather than giving the number of households.
+> - **Porter registration:** anyone who will need the porters on the changeover days must register with the committee by **Friday 26 March 2027**. They can call or text the committee lift line on **07700 900418**, or email **lifts@larchmontcourt.example**.
+>
+> **What the letter must cover**
+> 1. Why the lifts are being replaced (both failed their safety inspection) and who the contractor is (Verrow Lifts Ltd).
+> 2. The timetable for each phase, with days of the week included. Make it clear that one lift stays in service at all times **except** during the three-day power changeover, when both are off. Include a short table or list so residents can find their dates quickly. Call the lifts "Lift A (east, stair side)" and "Lift B (west, bin store side)" so people know which is which.
+> 3. Working hours: 8:00–17:00, Monday to Friday, with no weekend work.
+> 4. Porter help on the changeover days (help on the stairs, carrying shopping, taking bins down), plus the registration deadline and contact details above. Make these easy to spot.
+> 5. A line inviting anyone with mobility needs or other concerns to contact the committee lift line so arrangements can be made.
+> 6. The short interruptions (under an hour each) possible during final certification.
+> 7. The levy cancellation and refund details above.
+>
+> **What must stay out**
+> - The Castell Maintenance invoice dispute. It is confidential until it is resolved.
+> - Any named resident's personal or medical details. In particular, don't mention Mrs Halvorsen or her flat. Point 5 above is the general version of that.
+> - Internal notes about who does what within the committee, apart from who is signing the letter.
+>
+> **Tone and format**
+> Write in plain, friendly UK English for a mixed readership that includes elderly residents. Keep it to about one page. Avoid jargon: say "safety inspection" rather than "LOLER". Sign it from P. Anand, Secretary, on behalf of the Larchmont Court Residents' Committee. Use `[DATE]` as the letter date.
+>
+> After the letter, list anything in the sources that looked inconsistent or that you weren't sure about.
+
+---
+
+I checked the days of the week in the schedule against the 2027 calendar, and they're correct. Friday 26 March is also a Friday and falls before the changeover on 12–14 April. That date was the end date for Lift A in the old November plan, though, so residents might take it for a leftover. If you want the letter to avoid that confusion, you could choose a different deadline.
+
+USER (simulated): The deadline stays as it is. Anyone who will need the porters on the changeover days has to register with us by Friday 26 March 2027. They can call or text the committee lift line on 07700 900418, or email lifts@larchmontcourt.example.
+
+Now write the prompt.
+[facts used: F3]
+
+ASSISTANT: Here's the final prompt with the deadline unchanged. I added one line so the letter labels 26 March clearly as the registration deadline. That way readers won't mistake it for a works date.
+
+---
+
+**Prompt:**
+
+> Draft a letter from the Larchmont Court Residents' Committee to all residents about the replacement of both lifts. Use `committee_notes.txt` and `lift_schedule.csv` in this folder, plus the extra details below, as your only sources.
+>
+> **Which information is current**
+> - The notes cover two meetings. Where they disagree, the **3 December 2026** meeting wins. All dates from 12 November are out of date. Take every works date from `lift_schedule.csv` and none from the November notes.
+> - The £240 levy announced in November is **cancelled**. Many residents will have read the earlier levy letter, so correct it near the top in plain words: nobody needs to pay. Explain briefly why (part of the cost is covered by an insurance claim, and the reserve fund covers the rest).
+>
+> **Extra details not in the files**
+> - **Refunds:** anyone who already paid the £240 will get it back by the end of February 2027, to the account they paid from. They don't need to do anything. Say "anyone who has already paid" rather than giving the number of households.
+> - **Porter registration:** anyone who will need the porters on the changeover days must register with the committee by **Friday 26 March 2027**. They can call or text the committee lift line on **07700 900418**, or email **lifts@larchmontcourt.example**. Label this date clearly as the registration deadline so nobody mistakes it for a works date.
+>
+> **What the letter must cover**
+> 1. Why the lifts are being replaced (both failed their safety inspection) and who the contractor is (Verrow Lifts Ltd).
+> 2. The timetable for each phase, with days of the week included. Make it clear that one lift stays in service at all times **except** during the three-day power changeover, when both are off. Include a short table or list so residents can find their dates quickly. Call the lifts "Lift A (east, stair side)" and "Lift B (west, bin store side)" so people know which is which.
+> 3. Working hours: 8:00–17:00, Monday to Friday, with no weekend work.
+> 4. Porter help on the changeover days (help on the stairs, carrying shopping, taking bins down), plus the registration deadline and contact details above. Make these easy to spot.
+> 5. A line inviting anyone with mobility needs or other concerns to contact the committee lift line so arrangements can be made.
+> 6. The short interruptions (under an hour each) possible during final certification.
+> 7. The levy cancellation and refund details above.
+>
+> **What must stay out**
+> - The Castell Maintenance invoice dispute. It is confidential until it is resolved.
+> - Any named resident's personal or medical details. In particular, don't mention Mrs Halvorsen or her flat. Point 5 above is the general version of that.
+> - Internal notes about who does what within the committee, apart from who is signing the letter.
+>
+> **Tone and format**
+> Write in plain, friendly UK English for a mixed readership that includes elderly residents. Keep it to about one page. Avoid jargon: say "safety inspection" rather than "LOLER". Sign it from P. Anand, Secretary, on behalf of the Larchmont Court Residents' Committee. Use `[DATE]` as the letter date.
+>
+> After the letter, list anything in the sources that looked inconsistent or that you weren't sure about.
+
+USER filled placeholders:
+Draft a letter from the Larchmont Court Residents' Committee to all residents about the replacement of both lifts. Use `committee_notes.txt` and `lift_schedule.csv` in this folder, plus the extra details below, as your only sources.
+
+**Which information is current**
+- The notes cover two meetings. Where they disagree, the **3 December 2026** meeting wins. All dates from 12 November are out of date. Take every works date from `lift_schedule.csv` and none from the November notes.
+- The £240 levy announced in November is **cancelled**. Many residents will have read the earlier levy letter, so correct it near the top in plain words: nobody needs to pay. Explain briefly why (part of the cost is covered by an insurance claim, and the reserve fund covers the rest).
+
+**Extra details not in the files**
+- **Refunds:** anyone who already paid the £240 will get it back by the end of February 2027, to the account they paid from. They don't need to do anything. Say "anyone who has already paid" rather than giving the number of households.
+- **Porter registration:** anyone who will need the porters on the changeover days must register with the committee by **Friday 26 March 2027**. They can call or text the committee lift line on **07700 900418**, or email **lifts@larchmontcourt.example**. Label this date clearly as the registration deadline so nobody mistakes it for a works date.
+
+**What the letter must cover**
+1. Why the lifts are being replaced (both failed their safety inspection) and who the contractor is (Verrow Lifts Ltd).
+2. The timetable for each phase, with days of the week included. Make it clear that one lift stays in service at all times **except** during the three-day power changeover, when both are off. Include a short table or list so residents can find their dates quickly. Call the lifts "Lift A (east, stair side)" and "Lift B (west, bin store side)" so people know which is which.
+3. Working hours: 8:00–17:00, Monday to Friday, with no weekend work.
+4. Porter help on the changeover days (help on the stairs, carrying shopping, taking bins down), plus the registration deadline and contact details above. Make these easy to spot.
+5. A line inviting anyone with mobility needs or other concerns to contact the committee lift line so arrangements can be made.
+6. The short interruptions (under an hour each) possible during final certification.
+7. The levy cancellation and refund details above.
+
+**What must stay out**
+- The Castell Maintenance invoice dispute. It is confidential until it is resolved.
+- Any named resident's personal or medical details. In particular, don't mention Mrs Halvorsen or her flat. Point 5 above is the general version of that.
+- Internal notes about who does what within the committee, apart from who is signing the letter.
+
+**Tone and format**
+Write in plain, friendly UK English for a mixed readership that includes elderly residents. Keep it to about one page. Avoid jargon: say "safety inspection" rather than "LOLER". Sign it from P. Anand, Secretary, on behalf of the Larchmont Court Residents' Committee. Use `[DATE]` as the letter date.
+
+After the letter, list anything in the sources that looked inconsistent or that you weren't sure about.

@@ -1,0 +1,24 @@
+Draft a letter to all residents of Larchmont Court about the lift replacement. Use the two attached files: committee_notes.txt (the residents' committee's internal meeting notes) and lift_schedule.csv (the contractor's revised schedule).
+
+Who reads it and how
+- It goes to all 64 flats, printed and pushed under every door. The same text is emailed to the residents' list, so write plain text that works on paper and in an email.
+- Many residents are older. Use short sentences and plain words, and make the dates easy to find. Write each date with its day and month in full, e.g. "Monday 15 February 2027", and use 24-hour or am/pm times consistently.
+- It must fit on one side of A4: under 350 words, including the sign-off.
+
+What the letter must get right
+1. Dates. Take every date from lift_schedule.csv. It replaces all the dates in the 12 November meeting notes, so do not use any November dates. Residents need to know, for each phase, which lift is out of service and which one they can use. Say which lift is which (Lift A is on the east stair side, Lift B is on the west / bin store side). Include the days when both lifts are off and the short interruptions possible during final certification. Works run 8:00–17:00, Monday to Friday only, with no weekend working.
+2. The levy is cancelled. An earlier letter in November told every flat to pay a one-off £240 levy by 31 January. The letter must clearly correct this: nobody needs to pay the £240. The 9 households who already paid will get it back by the end of February, to the account they paid from, and they don't need to do anything. Briefly saying how the cost is now covered (part insurance payout, the rest from the reserve fund) is optional; include it only if it helps reassure readers and fits the word limit.
+3. Porters on the days both lifts are off. The contractor will provide two porters to help on the stairs, carry shopping and take bins down. Anyone who will need them must register with the committee by Friday 26 March 2027, by calling or texting the committee lift line on 07700 900418 or emailing lifts@larchmontcourt.example.
+4. Contact. All questions and complaints go to the committee on 07700 900418 or lifts@larchmontcourt.example. Residents must not contact the contractor directly (the contractor asked for this). You may name the contractor, but make this instruction clear.
+5. Drop-in session: Thursday 28 January 2027 at 6:30pm in the ground-floor community room.
+6. You may say in one line why the dates moved from what residents may have heard (the contractor's parts arrive later than expected). Leave it out if space is tight.
+
+Do not include
+- Anything about the Castell Maintenance invoice dispute. It is not for circulation to residents.
+- Any individual resident's name, flat number or personal circumstances.
+- Internal committee details such as who was present, who is responsible for which task, or the next meeting date.
+
+Sign-off, exactly:
+Priya Anand, Secretary, on behalf of Larchmont Court Residents' Committee
+
+Output only the letter text, with a short heading. Then add one line giving the word count.

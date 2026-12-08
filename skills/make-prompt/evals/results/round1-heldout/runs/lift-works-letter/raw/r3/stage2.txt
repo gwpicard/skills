@@ -1,0 +1,62 @@
+Here's the draft. I used the 3 December notes and Verrow's schedule in `lift_schedule.csv`. The November dates and the £240 levy are both out of date, so I left them out except to correct the levy.
+
+---
+
+**LARCHMONT COURT RESIDENTS' COMMITTEE**
+
+[Date]
+
+Dear Residents,
+
+**Replacement of both lifts: February to June 2027**
+
+As you may know, both of our lifts failed their safety inspection in September. The committee has agreed to replace them fully and has appointed Verrow Lifts Ltd to do the work. This letter explains when each lift will be out of service and what help is available.
+
+**Important: the £240 levy has been cancelled**
+
+In November we wrote to tell you about a one-off levy of £240 per flat. **This levy has been cancelled and you do not need to pay it.** Our insurer has accepted part of our claim, and the rest of the cost will come from the reserve fund. If you have already paid, the treasurer will refund you in full. You don't need to do anything.
+
+**Timetable**
+
+Only one lift will be out of service at a time, apart from three days in April when both will be off.
+
+| Dates | Lift A (east stair side) | Lift B (west / bin store side) |
+|---|---|---|
+| Mon 15 Feb – Fri 9 Apr 2027 | **Out of service** | In service |
+| **Mon 12 – Wed 14 Apr 2027** | **Out of service** | **Out of service** |
+| Thu 15 Apr – Fri 11 Jun 2027 | In service | **Out of service** |
+| Mon 14 – Tue 15 Jun 2027 | In service | In service (final certification: short stops of under an hour are possible) |
+
+These dates replace any dates you may have heard before.
+
+**When both lifts are off (12–14 April)**
+
+During the power changeover, Verrow will have two porters on site to help residents. They can help you on the stairs, carry shopping and take bins down. **Please register in advance** if you think you will need help, so that we know how many people to plan for. To register, contact [name] at [phone / email / flat number] by [date].
+
+If you have mobility needs or any other concerns about these three days, please get in touch and we will talk through arrangements with you directly.
+
+**Working hours and noise**
+
+Work will take place **8:00am to 5:00pm, Monday to Friday only**. There will be no weekend working. Some noise is unavoidable, and we're grateful for your patience.
+
+**Questions**
+
+Please contact [name / contact details], or come to the next committee meeting on **14 January 2027** at [time / place].
+
+Thank you for your understanding while this essential work is carried out.
+
+Yours faithfully,
+
+P. Anand
+Secretary, on behalf of Larchmont Court Residents' Committee
+
+---
+
+**Left out on purpose:**
+- **The Castell invoice dispute.** The notes say it's "NOT for circulation to residents."
+- **Mrs Halvorsen's name.** The letter just invites anyone with mobility needs to get in touch, since J. Sallis is arranging her plans with her directly.
+- **That 9 flats have already paid the levy.** The letter only says anyone who paid will get a refund.
+
+**Before sending, you'll need to:**
+- Fill in the placeholders: the letter date, who residents register with for porters, the registration deadline, and the meeting time and place.
+- Note that Lift B's period (Thu 15 Apr to Fri 11 Jun) is a day over 8 weeks, because Verrow's schedule starts it on a Thursday. That matches the CSV, but you may want to check it with Verrow.

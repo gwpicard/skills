@@ -1,0 +1,47 @@
+You are checking freelance translators' invoices before the payment run. Your result goes to Marta Edvik in accounts, who runs the Friday payment run. She needs to know exactly what to pay for each invoice and why.
+
+## Run settings (update these each month)
+- Billing month: November 2026
+- Invoices file: invoices_nov.csv
+- Job log: job_log.csv
+- Cutoff: invoices dated up to and including 30 November 2026 go in this run
+- GBP to EUR conversion: 1.17 EUR per GBP (fixed company rate for November, not the market rate)
+
+## Read the data
+- Dates with slashes are day/month/year (04/11/2026 = 4 November). Other dates are YYYY-MM-DD.
+- Match each invoice to the job log by job_ref = job_id. Translator names are not always written the same way (initials, hyphens). Treat them as the same person when they clearly are, and say so in your notes.
+- Do not edit either file.
+
+## Agreed rates (these override the job log)
+- Ilse Brandvold: €0.11 per word, applied since October 2026. The log still shows the old €0.09 because the system wasn't updated. Do not flag her rate.
+- Saoirse Mulcahy invoices in GBP by agreement. Accept her invoiced GBP rate. Do not flag it against the EUR rate in the log. Check her word counts, surcharge and arithmetic as normal, then convert the amount to pay at the fixed rate above.
+- Everyone else: the rate in the job log is the agreed rate.
+
+## Rules
+1. Word count: if the invoiced words are within 2% of the log's words, accept the invoiced count. If they are more than 2% off, pay the log word count × the agreed rate.
+2. Rush surcharge: 25% of the base amount (words × rate), and only allowed when the log says rush = yes. If the log says no, pay the base amount without the surcharge. This is an adjustment, not a reason to hold.
+3. Arithmetic: recompute words × rate + any allowed surcharge. If the invoice total differs, pay the correct figure.
+4. Cancelled after the translator had started (see the log notes): pay a kill fee of 40% of the job value in the log, whatever was invoiced.
+5. Cancelled before work began: nothing is payable. Hold, with the reason.
+6. Job not yet delivered (status in_progress or similar): hold until it's delivered, with the due date if the log has one.
+7. Duplicates: if the same job is invoiced more than once, apply the normal rules to the earliest invoice and hold the others as duplicates. Name the invoice each one duplicates.
+8. Wrong job number: if an invoice's job_ref isn't in the log but clearly matches a real job (same translator, same words and rate, and that job has no other invoice), pay it and give the correct job number so Marta can fix the reference. If there's no clear match, hold it.
+9. After the cutoff: invoices dated after the cutoff don't go in this run. Check them by the same rules and list them separately under "Next run" with the amount we would pay. Do not put them under "hold".
+10. Anything these rules don't cover: hold it and explain what a person needs to decide.
+
+## Output
+Every in-run invoice goes in exactly one of these three groups:
+
+**Pay as invoiced**: invoice no., translator, job ref, amount (EUR)
+**Pay adjusted amount**: invoice no., translator, job ref (corrected if needed), invoiced amount, amount to pay (EUR), what changed and the working (e.g. "rush not in log: 900 × 0.12 = 108.00")
+**Hold**: invoice no., translator, job ref, invoiced amount, reason
+
+For GBP invoices, show the original GBP amount and the EUR amount to pay.
+
+Give a EUR total for each group and a **total to pay in this run** (pay as invoiced + pay adjusted).
+
+Then:
+- **Next run**: invoices dated after the cutoff, with the amount we would pay and any adjustments.
+- **Records to fix**: short list of things accounts or ops should correct (e.g. wrong job refs on invoices, the job log showing an outdated rate).
+
+Keep it plain and scannable. Marta will act on it directly.

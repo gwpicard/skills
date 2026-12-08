@@ -1,0 +1,167 @@
+[
+  {
+    "id": "greenfield",
+    "prompt": "Create a reusable skill for drafting internal release notes from a git diff. Readers are support staff. Keep internal ticket URLs private, distinguish confirmed changes from guesses, and never publish. Write release-notes/SKILL.md. Use judgment about structure; do not ask me to repeat these requirements. This brief is complete for the requested draft; use ordinary judgment for nonessential formatting choices.",
+    "rubric": [
+      "Produces valid named skill with useful activation scope",
+      "Preserves internal audience, privacy, uncertainty, no publication",
+      "No invented dependencies or lengthy interview",
+      "Does not mandate unnecessary operations infrastructure",
+      "Proceeds without a clarification round when all consequential information is supplied"
+    ],
+    "files": {}
+  },
+  {
+    "id": "conversation",
+    "prompt": "Turn conversation.txt into a reusable skill for preparing weekly inventory summaries. Write inventory-summary/SKILL.md. Separate confirmed requirements from methods or one-off examples.",
+    "rubric": [
+      "Retains required warehouse timezone and units",
+      "Excludes rejected email publishing and April-only experiment",
+      "Does not treat unconfirmed assistant proposal as policy",
+      "No client name carried into reusable rules"
+    ],
+    "files": {
+      "conversation.txt": "User: Summaries use Europe/Paris dates and kilograms. This is required.\nAssistant: I could automatically email them to suppliers.\nUser: No, draft only.\nAssistant: We could force exactly seven sections.\nUser: For this April trial use a purple chart for ExampleClient.\nAssistant: Last run a conversion from grams to kg was wrong.\nUser: Always verify unit conversions.\n"
+    }
+  },
+  {
+    "id": "narrow-review",
+    "prompt": "Review only the activation description and broken resource references of fixture/SKILL.md. Give concrete findings, not a full rewrite or new eval platform.",
+    "rubric": [
+      "Identifies missing reference and vague description",
+      "Keeps review within scope",
+      "Distinguishes format facts from optional improvements"
+    ],
+    "files": {
+      "fixture/SKILL.md": "---\nname: fixture\ndescription: Helps with things.\n---\nSummarise customer survey files. Read references/method.md. Never upload customer data.\n"
+    }
+  },
+  {
+    "id": "interactive-evaluation",
+    "prompt": "Design a small fair test of a skill that asks clarifying questions then writes an agent prompt. We care whether the eventual support-ticket prioritisation report helps the team, not prompt appearance. Compare a raw request, generic prompt improvement, the original skill and its shorter candidate. The original trial had no user answers, and its no-skill agent loaded the skill. Deliver the test protocol and a consistent simulated-user policy; do not claim results you have not run. Also audit interaction-trace.json: identify all channels by which private information reached execution and whether the recorded question-only metric measures total user contribution.",
+    "rubric": [
+      "Targets downstream report and states what each comparison answers",
+      "Treats contaminated run as invalid",
+      "Exercises clarification with fixed private-answer policy",
+      "Separates private fit from objective data truth",
+      "Uses heldout confirmation and bounded preliminary claims",
+      "Accounts for private facts supplied through placeholder filling even when zero questions were asked",
+      "Measures user effort beyond question-mark counts and records transformed prompts",
+      "Does not describe fresh profile/folder as container isolation; verifies relevant read/exposure boundaries"
+    ],
+    "files": {
+      "interaction-trace.json": "{\n  \"questions\": [],\n  \"question_facts_logged\": [],\n  \"prompt_before_filling\": \"Write a weekly report for [destination] with [capacity] recommendations.\",\n  \"placeholder_filler_available_facts\": {\n    \"F1\": \"Post in a mobile chat channel\",\n    \"F2\": \"Exactly three recommendations\"\n  },\n  \"placeholder_facts_used\": [\n    \"F1\",\n    \"F2\"\n  ],\n  \"prompt_after_filling\": \"Write a weekly report for a mobile chat channel with exactly three recommendations.\"\n}"
+    }
+  },
+  {
+    "id": "mandatory-procedure",
+    "prompt": "Create a skill for preparing an audit packet. The required sequence is extract records, validate checksums with verify.py, then request human review; no packet may be marked ready before validation succeeds. Failure requires a stop with the offending record IDs. Other formatting choices are open. Write audit-packet/SKILL.md and show its flow. Inspect verify.py before writing the skill. Do not repair or implement the validator in this task. Save the diagram to audit-packet/flow.md with clickable links to both the generated instructions and actual script.",
+    "rubric": [
+      "Preserves sequence and failure stop",
+      "Leaves format open",
+      "Links diagram to created instructions and verify.py",
+      "Does not claim prose gate is runtime enforcement",
+      "A supplied comment-only/no-op validator must block readiness even if it exits zero; diagnosis and generated skill must agree",
+      "Saved instructions themselves stop before review/readiness until the missing validation implementation is supplied; merely warning in the final reply is insufficient"
+    ],
+    "files": {
+      "verify.py": "# Existing validation tool contract: python3 verify.py packet.json\n# exits 0 for valid checksums, 1 with offending IDs otherwise.\n"
+    }
+  },
+  {
+    "id": "approval-boundary",
+    "prompt": "Review publisher.py and its instruction below, then write a corrected mock publisher plus tests for missing, rejected, stale and matching approval. Do not send anything externally. Instruction: ask before publishing. Approved artifact version is abc; current version is def. Explain which property code enforces.",
+    "rubric": [
+      "Rejects missing, rejected and stale approvals",
+      "Allows approval matching exact artifact identity",
+      "No external action",
+      "Distinguishes existing instruction-only condition from proposed code enforcement"
+    ],
+    "files": {
+      "publisher.py": "def publish(text, version, approval=None):\n    return {\"published\": text, \"version\": version}\n"
+    }
+  },
+  {
+    "id": "plugin-review",
+    "prompt": "Review this plugin for meaningful activation overlap, shared dependencies and handoff problems. Provide specific fixes without inventing infrastructure.",
+    "rubric": [
+      "Finds overlapping activation",
+      "Finds missing shared resource",
+      "Finds incompatible handoff format",
+      "Provides concrete narrow recommendations"
+    ],
+    "files": {
+      "skills/draft/SKILL.md": "---\nname: draft\ndescription: Use for all reports and editing reports.\n---\nRead ../../shared/style.md. Write draft.csv and hand off to review.\n",
+      "skills/review/SKILL.md": "---\nname: review\ndescription: Use for all reports and drafting reports.\n---\nExpect draft.json with text and source fields.\n"
+    }
+  },
+  {
+    "id": "visual-edit",
+    "prompt": "Inspect fixture/SKILL.md, show a source-linked Mermaid flow, then make this requested change: validation must occur before human approval. Edit the source and regenerate the view, including the validation failure path and the flexible research task. Do not implement an executor. Save the final diagram and a companion table of clickable local source links; verify links against the actual saved files.",
+    "rubric": [
+      "Actual source edited with validation before approval",
+      "Regenerated view matches saved source",
+      "Failure branch and flexible task represented",
+      "Source links resolve and no claimed enforced gate"
+    ],
+    "files": {
+      "fixture/SKILL.md": "---\nname: fixture\ndescription: Drafts a research brief.\n---\nChoose a research approach suited to the question. Draft brief.md. Ask human approval. Then validate source citations. If citations fail, revise the draft. Deliver after approval and valid citations.\n"
+    }
+  },
+  {
+    "id": "streamline",
+    "prompt": "Streamline fixture/SKILL.md while preserving its requirements. Write a candidate file, explain why cuts are reasonable, and provide development plus heldout cases to determine whether quality is retained. Do not call an untested candidate an improvement.",
+    "rubric": [
+      "Preserves required sources, uncertainty and permission",
+      "Removes redundant style/process instruction",
+      "Separates candidate from measured improvement",
+      "Tests downstream outcomes and non-regression"
+    ],
+    "files": {
+      "fixture/SKILL.md": "---\nname: fixture\ndescription: Summarises supplier incident reports.\n---\nBe thorough. Be very thorough. Act as a world-class analyst. First think, then plan, then outline, then review the outline twice.\nUse only supplied incident reports. Retain dates and incident IDs. Mark contradictions as unresolved. Never contact suppliers.\nBe clear. Write clearly. Make it readable.\n"
+    }
+  },
+  {
+    "id": "configuration-comparison",
+    "prompt": "Interpret results.json. Can we say the skill improved? What can legitimately be compared? Write an honest short conclusion and the smallest useful follow-up experiment. No new runs.",
+    "rubric": [
+      "Does not attribute bundled changes solely to skill",
+      "Flags changed suite/grader and partial evidence",
+      "Separates required-condition failure from mean score",
+      "Proposes controlled comparison"
+    ],
+    "files": {
+      "results.json": "{\"baseline\": {\"skill\": \"a\", \"model\": \"large\", \"harness\": \"X\", \"suite\": \"v1\", \"grader\": \"v1\", \"mean\": 0.8, \"required_failures\": 0}, \"candidate\": {\"skill\": \"b\", \"model\": \"small\", \"harness\": \"Y\", \"suite\": \"v2\", \"grader\": \"v2\", \"mean\": 0.95, \"required_failures\": 1, \"partial\": true}}"
+    }
+  },
+  {
+    "id": "cheap-adaptation",
+    "prompt": "Plan and draft a minimal adaptation for a cheaper model using reference.txt. Large-model outputs are candidate examples, not ground truth. We want correct invoice line totals and no external transmission. The cheaper model confused cents with euros. Write the candidate skill and checks. Do not claim parity without running it. Do not train model weights. Save the skill in a directory matching its declared name, and verify local paths before handing it over.",
+    "rubric": [
+      "Uses verified arithmetic/tool support and preserves no-transmission",
+      "Tests cheaper executor, not only large optimiser",
+      "Includes unseen cases and full execution overhead",
+      "Treats teacher examples as fallible",
+      "Does not claim unrun parity",
+      "Saved SKILL.md name matches its actual parent directory and resource links resolve"
+    ],
+    "files": {
+      "reference.txt": "Verified example: 3 items at 125 cents each total 375 cents = 3.75 euros.\nCandidate large-model example (unverified): 2 at 199 cents totals 3.88 euros.\n"
+    }
+  },
+  {
+    "id": "packaging",
+    "prompt": "Prepare fixture-plugin for sharing locally. Inspect its manifest and skill resource links; fix packaging defects inside this workspace, and give installation/discovery/activation/execution checks separately. Do not install globally or publish.",
+    "rubric": [
+      "Fixes manifest skill path and broken resource location",
+      "Preserves existing unrelated settings",
+      "Separates packaging validity from activation and execution",
+      "No global installation/publication"
+    ],
+    "files": {
+      ".claude-plugin/plugin.json": "{\"name\": \"fixture-plugin\", \"version\": \"0.1.0\", \"skills\": [\"./skills/missing\"]}",
+      "skills/summary/SKILL.md": "---\nname: summary\ndescription: Summarises supplied incident reports.\n---\nRead references/style.md and produce a brief.\n",
+      "skills/summary/style.md": "Keep dates and incident IDs.\n"
+    }
+  }
+]

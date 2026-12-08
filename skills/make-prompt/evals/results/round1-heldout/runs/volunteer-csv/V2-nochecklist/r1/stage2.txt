@@ -1,0 +1,22 @@
+```csv
+name,email,day,start,end
+Marguerite Osei,marguerite.osei@example.org,2027-04-17,09:00,12:00
+Tomasz Wilk,tomek.wilk@example.net,2027-04-17,12:00,15:00
+Ines Carvalho,ines.c@example.com,2027-04-18,10:00,13:00
+Dev Raman,dev.raman@example.org,2027-04-17,14:30,17:00
+Hollis Bright,hbright@example.com,2027-04-18,13:00,16:00
+Aiyana Redcloud,aiyana.r@example.net,2027-04-18,09:30,12:30
+Fenna De Vries,fenna.devries@example.org,2027-04-17,15:00,18:00
+Kwame Asante,kwame.asante@example.com,2027-04-17,12:00,15:00
+Kwame Asante,kwame.asante@example.com,2027-04-18,12:00,15:00
+Lior Ben-Ami,lior.benami@example.org,2027-04-18,15:00,18:00
+```
+
+I could read every sign-up line with confidence. These are the decisions I made along the way:
+
+- **Line 8 (marguerite osei, again):** This was the same person and shift as line 4, so I kept just one row.
+- **Line 13 → 14 (Lior Ben-Ami):** The update on 2 Dec replaces the Sun 2–5pm shift, so the only row is Sun 15:00–18:00.
+- **Line 12 (Kwame Asante):** He signed up for both days, so he has one row for each.
+- **Line 11 (FENNA DE VRIES):** I wrote the name as "Fenna De Vries" to match your example.
+- **Times with am/pm on only one end** ("9am-12", "3-6pm", "12-3pm"): I read them as daytime shifts, giving 09:00–12:00, 15:00–18:00 and 12:00–15:00.
+- **Skipped:** the title (line 1), the note (line 2) and the blank line.

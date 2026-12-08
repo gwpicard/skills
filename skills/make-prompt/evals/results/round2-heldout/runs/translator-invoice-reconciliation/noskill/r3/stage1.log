@@ -1,0 +1,128 @@
+USER: Make a prompt from this: need instructions for an agent to check the freelance translators' november invoices (invoices_nov.csv) against our job log (job_log.csv) before the payment run and tell us what to pay
+
+ASSISTANT: Here's the prompt. I read both files first so it uses the real column names and covers the problems that actually appear in the data.
+
+```
+You're checking freelance translators' November invoices before this month's payment run.
+The goal is a list of what to pay each translator, plus anything a person needs to
+decide before money goes out.
+
+Overpaying is the expensive mistake. Getting money back from a freelancer is slow and
+awkward, while an underpayment can be fixed in the next run. So when an invoice doesn't
+clearly match our records, hold it and say why. Don't resolve it in the translator's
+favour. Don't quietly cut an invoice down either: propose the corrected amount and flag
+it, because someone will have to explain the change to the translator.
+
+## The files
+
+- invoices_nov.csv holds the translators' claims, one row per invoice: invoice_no,
+  translator_name, job_ref, words_billed, rate, currency, rush_surcharge, amount,
+  invoice_date.
+- job_log.csv is our record of what was agreed and what happened: job_id, client,
+  translator, language_pair, words, rate_eur_per_word, rush, status, delivered_date,
+  notes.
+
+The job log is the source of truth. Each invoice is checked against it. Read the notes
+column, because it sometimes changes what's payable.
+
+## What to check on every invoice
+
+1. **It maps to a real job.** job_ref should match a job_id. If it doesn't, look for the
+   job it was probably meant to be (same translator, word count and rate). Propose that
+   match, but hold the invoice until someone confirms it.
+2. **Right translator.** Names are typed inconsistently (initials, hyphens, word order).
+   Match on the person, not the exact string, and say so whenever you've done that.
+3. **The job is payable.** Pay delivered jobs. Don't pay in_progress jobs this run. For
+   cancelled jobs, read the notes: if no work was done, reject; if work had started,
+   hold for a decision on a partial or kill fee.
+4. **Words.** words_billed shouldn't exceed the logged words. [TOLERANCE: e.g. pay up to
+   the logged count and flag the difference / allow up to X%.]
+5. **Rate and currency.** The rate must match rate_eur_per_word. Every logged rate is in
+   EUR, so an invoice in another currency is a mismatch to flag. Don't convert it.
+6. **Rush.** A surcharge is only valid when the log says rush=yes, and it should be
+   [RUSH RATE, e.g. 25%] of the base amount.
+7. **Arithmetic.** Work out words × rate + rush yourself. Don't trust the amount column.
+8. **Duplicates.** Each job gets paid once. Look for the same job billed on more than
+   one invoice, including under a different version of the translator's name.
+9. **Dates.** invoice_date comes in mixed formats. Read DD/MM/YYYY as day-first. Flag
+   any invoice dated outside November. [POLICY: include in this run, or defer?]
+
+If an invoice has several problems, list all of them, not just the first one you find.
+
+## Output
+
+1. **Invoice table**, one row per invoice: invoice_no, translator, job_ref, amount
+   invoiced, amount to pay (EUR), decision (Pay / Pay corrected / Hold / Reject), and a
+   one-line reason. For any corrected amount, show the calculation.
+2. **Payment run totals** per translator, counting only Pay and Pay corrected.
+3. **Decisions needed**: every Hold, with what you'd recommend and why. Group them by
+   kind of decision (cancellation fees, unconfirmed job matches, currency, and so on).
+
+Don't edit either CSV. This is a review, not a correction.
+```
+
+**You need to fill in three policies before using it.** I couldn't get these from the files:
+
+- **Rush rate:** every surcharge on the invoices works out to 25% of the base amount. Confirm that's your actual rate.
+- **Word-count tolerance:** a couple of invoices bill more words than the log records.
+- **Invoices dated after November:** one invoice is dated 2 December.
+
+The prompt doesn't list the specific bad invoices on purpose. The checks are written so it can be reused for December's files.
+
+USER filled placeholders:
+You're checking freelance translators' November invoices before this month's payment run.
+The goal is a list of what to pay each translator, plus anything a person needs to
+decide before money goes out.
+
+Overpaying is the expensive mistake. Getting money back from a freelancer is slow and
+awkward, while an underpayment can be fixed in the next run. So when an invoice doesn't
+clearly match our records, hold it and say why. Don't resolve it in the translator's
+favour. Don't quietly cut an invoice down either: propose the corrected amount and flag
+it, because someone will have to explain the change to the translator.
+
+## The files
+
+- invoices_nov.csv holds the translators' claims, one row per invoice: invoice_no,
+  translator_name, job_ref, words_billed, rate, currency, rush_surcharge, amount,
+  invoice_date.
+- job_log.csv is our record of what was agreed and what happened: job_id, client,
+  translator, language_pair, words, rate_eur_per_word, rush, status, delivered_date,
+  notes.
+
+The job log is the source of truth. Each invoice is checked against it. Read the notes
+column, because it sometimes changes what's payable.
+
+## What to check on every invoice
+
+1. **It maps to a real job.** job_ref should match a job_id. If it doesn't, look for the
+   job it was probably meant to be (same translator, word count and rate). Propose that
+   match, but hold the invoice until someone confirms it.
+2. **Right translator.** Names are typed inconsistently (initials, hyphens, word order).
+   Match on the person, not the exact string, and say so whenever you've done that.
+3. **The job is payable.** Pay delivered jobs. Don't pay in_progress jobs this run. For
+   cancelled jobs, read the notes: if no work was done, reject; if work had started,
+   hold for a decision on a partial or kill fee.
+4. **Words.** words_billed shouldn't exceed the logged words. If the invoiced word count is within 2% of the job log, pay the invoice as it is. If the difference is more than 2%, pay the job log word count times the rate.
+5. **Rate and currency.** The rate must match rate_eur_per_word. Every logged rate is in
+   EUR, so an invoice in another currency is a mismatch to flag. Don't convert it.
+6. **Rush.** A surcharge is only valid when the log says rush=yes, and it should be
+   25% of the base amount.
+7. **Arithmetic.** Work out words × rate + rush yourself. Don't trust the amount column.
+8. **Duplicates.** Each job gets paid once. Look for the same job billed on more than
+   one invoice, including under a different version of the translator's name.
+9. **Dates.** invoice_date comes in mixed formats. Read DD/MM/YYYY as day-first. Flag
+   any invoice dated outside November. Only invoices dated up to and including 30 November 2026 go into this payment run. Anything dated later goes in a separate "next run" list (not "hold"), with the amount we would pay.
+
+If an invoice has several problems, list all of them, not just the first one you find.
+
+## Output
+
+1. **Invoice table**, one row per invoice: invoice_no, translator, job_ref, amount
+   invoiced, amount to pay (EUR), decision (Pay / Pay corrected / Hold / Reject), and a
+   one-line reason. For any corrected amount, show the calculation.
+2. **Payment run totals** per translator, counting only Pay and Pay corrected.
+3. **Decisions needed**: every Hold, with what you'd recommend and why. Group them by
+   kind of decision (cancellation fees, unconfirmed job matches, currency, and so on).
+
+Don't edit either CSV. This is a review, not a correction.
+[facts used: F2, F3, F7]

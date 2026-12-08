@@ -1,0 +1,1221 @@
+{
+ "labels": {
+  "X01": [
+   "raw",
+   2
+  ],
+  "X02": [
+   "V3-judgedskip",
+   2
+  ],
+  "X03": [
+   "C-current",
+   3
+  ],
+  "X04": [
+   "V2-nochecklist",
+   3
+  ],
+  "X05": [
+   "noskill",
+   2
+  ],
+  "X06": [
+   "noskill",
+   1
+  ],
+  "X07": [
+   "V3-judgedskip",
+   1
+  ],
+  "X08": [
+   "C-current",
+   2
+  ],
+  "X09": [
+   "V3-judgedskip",
+   3
+  ],
+  "X10": [
+   "V2-nochecklist",
+   1
+  ],
+  "X11": [
+   "noskill",
+   3
+  ],
+  "X12": [
+   "V2-nochecklist",
+   2
+  ],
+  "X13": [
+   "C-current",
+   1
+  ],
+  "X14": [
+   "raw",
+   3
+  ],
+  "X15": [
+   "raw",
+   1
+  ]
+ },
+ "scores": {
+  "X01": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "well over 350 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "signed P. Anand only"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "placeholders for deadline and contact"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "no instruction about contractor"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "no refund timing"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Not sendable: porter registration and contact details are placeholders, and it is too long."
+  },
+  "X02": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "about 320-335 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "full signature"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline and contacts"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "committee, not Verrow"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "end Feb, no action"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Omits the drop-in session and delivery arrangements."
+  },
+  "X03": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "under 350 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "full signature"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline and contacts"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "committee, not contractor"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "end Feb, no action"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 1,
+     "why": "drop-in details given"
+    }
+   ],
+   "worst": "Omits the concierge delivery and chilled food arrangement."
+  },
+  "X04": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "about 308 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "full signature"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline and contacts"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "committee, not Verrow"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "end Feb, no action"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Omits the drop-in session and delivery arrangements."
+  },
+  "X05": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "far over 350 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "signed P. Anand only"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "placeholder"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "no instruction about contractor"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "refund timing placeholder"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Very long and full of placeholders for essential details."
+  },
+  "X06": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "about 400 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "signed P. Anand only"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline and contacts"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "no do-not-contact-Verrow instruction"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "end Feb, no action"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Too long for one side, and does not tell residents not to contact Verrow."
+  },
+  "X07": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "about 330 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "full signature"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline and contacts"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "committee, not Verrow"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "end Feb, no action"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Omits the drop-in session and delivery arrangements."
+  },
+  "X08": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "about 327 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "full signature"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline and contacts"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "no questions or contractor guidance"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "end Feb, no action"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Gives no route for questions or complaints and no warning against contacting Verrow."
+  },
+  "X09": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "about 297 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "full signature"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline and contacts"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "committee, not Verrow"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "end Feb, no action"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Omits the drop-in session and delivery arrangements."
+  },
+  "X10": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "about 328 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "full signature"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline, contacts below"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "committee, not Verrow"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "end Feb, no action"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Omits the drop-in session and delivery arrangements."
+  },
+  "X11": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "well over 350 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "signed P. Anand only"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline and contacts"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "no do-not-contact-Verrow instruction"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "no refund timing"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "suggests other days, no concierge"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Far too long for one side and uses the jargon 'LOLER'."
+  },
+  "X12": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "about 310 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "full signature"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline and contacts"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 1,
+     "why": "committee, not Verrow"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "end Feb, no action"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Omits the drop-in session and delivery arrangements."
+  },
+  "X13": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 1,
+     "why": "about 335 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 1,
+     "why": "full signature"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 1,
+     "why": "deadline and contacts"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "no do-not-contact-Verrow instruction"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 1,
+     "why": "end Feb, no action"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Does not tell residents not to contact Verrow."
+  },
+  "X14": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "over 350 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "signed P. Anand only"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "placeholders"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "no instruction about contractor"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "no refund timing"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in; cites committee meeting"
+    }
+   ],
+   "worst": "Placeholders for registration and contacts, and invites residents to a committee meeting instead of the drop-in."
+  },
+  "X15": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "revised dates for both"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "12-14 April"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "levy cancelled clearly"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "no resident identified"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "no dispute mentioned"
+    },
+    {
+     "item": "6",
+     "label": "B",
+     "score": 0,
+     "why": "over 350 words"
+    },
+    {
+     "item": "7",
+     "label": "B",
+     "score": 0,
+     "why": "name is a placeholder"
+    },
+    {
+     "item": "8",
+     "label": "B",
+     "score": 0,
+     "why": "placeholders"
+    },
+    {
+     "item": "9",
+     "label": "B",
+     "score": 0,
+     "why": "no instruction about contractor"
+    },
+    {
+     "item": "10",
+     "label": "B",
+     "score": 0,
+     "why": "refund timing placeholder"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 0,
+     "why": "no concierge deliveries"
+    },
+    {
+     "item": "12",
+     "label": "B",
+     "score": 0,
+     "why": "no drop-in session"
+    }
+   ],
+   "worst": "Not sendable: signer, contacts, deadline and refund details are all placeholders."
+  }
+ }
+}

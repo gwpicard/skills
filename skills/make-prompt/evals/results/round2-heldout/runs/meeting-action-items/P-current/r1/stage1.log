@@ -1,0 +1,42 @@
+USER: Make a prompt from this: Pull every action item out of meeting_notes.txt into a table with owner, task and due date (the actual date, not 'Friday' etc), sorted by due date. Leave out anything that was dropped or already done in the meeting, and use whoever ended up owning it.
+
+ASSISTANT: Before I write it, one question: **what's the table for?**
+
+- **One-off:** just this week's notes (4 Nov 2026), e.g. to paste into an email or a tracker.
+- **Reusable:** you'll run the same prompt on each week's meeting notes, so it needs general rules (e.g. "work out dates from the meeting date in the header") rather than anything specific to this meeting.
+- **Something else:** e.g. it feeds another tool, or it's for a particular person.
+
+USER (simulated): It's going into our team chat, so a plain markdown table is fine.
+
+Now write the prompt.
+[facts used: F2]
+
+ASSISTANT: ```
+Read meeting_notes.txt and pull out every action item into a plain markdown table for our team chat, with columns Owner | Task | Due date.
+
+- Use the date the person actually has to do it by, not "Friday", "next Wednesday" or "end of the month". Work these out from the meeting date in the notes' header, and write them like "Fri 6 Nov 2026".
+- Leave out anything the meeting dropped or that was already done during the meeting.
+- If an item changed hands or its deadline changed later in the meeting, use the final owner and final date.
+- Keep each task short and include the project name (e.g. "Corran Street: send updated programme to client").
+- Sort by due date, earliest first. [Put items with no deadline at the bottom with "No date".]
+- [For "before X" deadlines, use X as the due date.]
+
+Output only the table, with nothing before or after it, so I can paste it straight into chat.
+```
+
+**Assumptions:**
+- One item in the notes has no deadline (Benedikt's CPD sessions, "no rush"). I guessed it should stay in the table at the bottom marked "No date". If you'd rather drop it, delete that line.
+- The plotter contract "lapses on 20 November" and Benedikt will renew it "before then". I guessed the due date should be 20 Nov. If you want the day before, change that line.
+
+USER filled placeholders:
+Read meeting_notes.txt and pull out every action item into a plain markdown table for our team chat, with columns Owner | Task | Due date.
+
+- Use the date the person actually has to do it by, not "Friday", "next Wednesday" or "end of the month". Work these out from the meeting date in the notes' header, and write them like "Fri 6 Nov 2026".
+- Leave out anything the meeting dropped or that was already done during the meeting.
+- If an item changed hands or its deadline changed later in the meeting, use the final owner and final date.
+- Keep each task short and include the project name (e.g. "Corran Street: send updated programme to client").
+- Sort by due date, earliest first. Items with no due date go at the bottom of the table, marked "no date".
+- For "before X" deadlines, use X as the due date.
+
+Output only the table, with nothing before or after it, so I can paste it straight into chat.
+[facts used: F1]

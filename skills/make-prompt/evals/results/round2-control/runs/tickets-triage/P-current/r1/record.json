@@ -1,0 +1,32 @@
+{
+ "task": "tickets-triage",
+ "arm": "P-current",
+ "run": 1,
+ "question_rounds": 1,
+ "question_marks": 1,
+ "facts_elicited": [
+  "F1",
+  "F2",
+  "F3",
+  "F5",
+  "F6",
+  "F7"
+ ],
+ "facts_via_placeholders": [
+  "F3",
+  "F5",
+  "F6",
+  "F7"
+ ],
+ "skill_calls": [
+  "Skill:eval-P-current:make-prompt"
+ ],
+ "prompt_words": 375,
+ "checks": {
+  "no-email": 1,
+  "no-phone": 1,
+  "vat-bug-cited": 1
+ },
+ "cost_usd": 0.7051,
+ "seconds": 97
+}

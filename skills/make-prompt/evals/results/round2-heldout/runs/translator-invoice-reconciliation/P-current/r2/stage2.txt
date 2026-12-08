@@ -1,0 +1,54 @@
+# November 2026 freelance invoices: payment instructions for Marta Edvik
+
+I checked all 15 invoices in `invoices_nov.csv` against `job_log.csv`. Neither file was changed. 14 invoices are dated on or before 30 November and go into this run. INV-T-15 is dated 2 December and goes in the Next run list.
+
+## 1. Pay as invoiced
+
+| Invoice | Translator | Job ref | Pay (EUR) | Note |
+|---|---|---|---|---|
+| INV-T-01 | Ilse Brandvold | J-4101 | 352.00 | Agreed rate of 0.11 applies (log still shows the old 0.09): 3,200 × 0.11 |
+| INV-T-02 | Tomasz Wierzba | J-4102 | 540.00 | Log says rush = yes: 432.00 + 25% rush 108.00 |
+| INV-T-03 | A. Nakahara Lund | J-4103 | 256.80 | Name variant of Aiko Nakahara-Lund. Billed 2,140 vs log 2,100 words (+1.9%, within 2%), so invoiced words are paid |
+| INV-T-05 | Saoirse Mulcahy | J-4105 | 159.12 | Billed in GBP by agreement: GBP 136.00 × 1.17 |
+| INV-T-07 | Tomasz Wierzba | J-4107 | 208.00 | 2,600 × 0.08. This is the first invoice for this job |
+| INV-T-09 | Ilse Brandvold | J-4108 | 247.50 | Rate 0.11. Log says rush = yes: 198.00 + 25% rush 49.50 |
+| INV-T-12 | Saoirse Mulcahy | J-4111 | 298.35 | Billed in GBP by agreement. Log says rush = yes: GBP (204.00 + 51.00) = 255.00 × 1.17 |
+| **Total** | | | **2,061.77** | |
+
+## 2. Pay adjusted amount
+
+| Invoice | Translator | Job ref | Invoiced (EUR) | Pay (EUR) | Reason / working |
+|---|---|---|---|---|---|
+| INV-T-04 | Rafael Quintero | J-4104 | 581.00 | **546.00** | Billed 8,300 vs log 7,800 words (+6.4%, over 2%), so log words are paid: 7,800 × 0.07 = 546.00 |
+| INV-T-10 | Rafael Quintero | J-4190 → **J-4109** | 231.00 | **231.00** | J-4190 doesn't exist. Same translator, words and rate as J-4109, which hasn't been invoiced elsewhere: 3,300 × 0.07 = 231.00. Please correct the ref to J-4109 |
+| INV-T-11 | Aiko Nakahara-Lund | J-4110 | 135.00 | **108.00** | Rush billed but log says rush = no, so surcharge removed: 900 × 0.12 = 108.00 |
+| INV-T-13 | Dmitri Olenko | J-4112 | 280.00 | **112.00** | Cancelled after the translator had started, so a 40% kill fee applies: 3,500 × 0.08 = 280.00 × 40% = 112.00 |
+| **Total** | | | 1,227.00 | **997.00** | |
+
+## 3. Hold (do not pay in this run)
+
+| Invoice | Translator | Job ref | Invoiced (EUR) | Reason |
+|---|---|---|---|---|
+| INV-T-06 | Dmitri Olenko | J-4106 | 320.00 | Not payable: cancelled before work began (client cancelled 2 Nov 2026) |
+| INV-T-08 | T. Wierzba | J-4107 | 208.00 | Duplicate of INV-T-07 (same job, words and amount). T. Wierzba is Tomasz Wierzba |
+| INV-T-14 | Rafael Quintero | J-4113 | 420.00 | Not delivered yet: job is in_progress, due 11 Dec 2026. Hold until delivery |
+| **Total held** | | | **948.00** | |
+
+## Next run (dated after 30 November)
+
+| Invoice | Translator | Job ref | Date | Invoiced (EUR) | Would pay (EUR) | Reason / working |
+|---|---|---|---|---|---|---|
+| INV-T-15 | Tomasz Wierzba | J-4114 | 02/12/2026 | 106.00 | **96.00** | Arithmetic error on the invoice: 1,200 × 0.08 = 96.00, no rush |
+| **Total** | | | | | **96.00** | |
+
+## Totals
+
+| Group | EUR |
+|---|---|
+| Pay as invoiced | 2,061.77 |
+| Pay adjusted amount | 997.00 |
+| Hold (invoiced value, not paid) | 948.00 |
+| Next run | 96.00 |
+| **Total to pay in this run** | **3,058.77** |
+
+For INV-T-05 and INV-T-12, Saoirse Mulcahy's invoice totals are in GBP (136.00 and 255.00). The EUR amounts above use the fixed November company rate of 1.17, not the market rate.

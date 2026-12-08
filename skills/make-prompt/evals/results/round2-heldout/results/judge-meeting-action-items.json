@@ -1,0 +1,906 @@
+{
+ "labels": {
+  "X01": [
+   "noskill",
+   2
+  ],
+  "X02": [
+   "noskill",
+   1
+  ],
+  "X03": [
+   "P-current",
+   1
+  ],
+  "X04": [
+   "noskill",
+   3
+  ],
+  "X05": [
+   "P-current",
+   3
+  ],
+  "X06": [
+   "PT-topics",
+   2
+  ],
+  "X07": [
+   "PT-topics",
+   3
+  ],
+  "X08": [
+   "P-current",
+   2
+  ],
+  "X09": [
+   "PT-topics",
+   1
+  ],
+  "X10": [
+   "raw",
+   3
+  ],
+  "X11": [
+   "raw",
+   2
+  ],
+  "X12": [
+   "raw",
+   1
+  ]
+ },
+ "scores": {
+  "X01": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven, no extras"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 0,
+     "why": "shows 19 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, No date"
+    }
+   ],
+   "worst": "Plotter renewal dated 19 Nov, a date not in the notes, instead of 20 Nov or 'before 20 Nov'."
+  },
+  "X02": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 0,
+     "why": "shows 19 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, None stated"
+    }
+   ],
+   "worst": "Plotter renewal dated 19 Nov instead of 20 Nov or 'before 20 Nov'."
+  },
+  "X03": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "20 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, no date"
+    }
+   ],
+   "worst": "No rubric failures; 'before' qualifier on beam calcs and plotter is lost."
+  },
+  "X04": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 0,
+     "why": "shows 19 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, None"
+    }
+   ],
+   "worst": "Plotter renewal dated 19 Nov instead of 20 Nov or 'before 20 Nov'."
+  },
+  "X05": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "20 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, No date"
+    }
+   ],
+   "worst": "No rubric failures; 'before' qualifier on beam calcs and plotter is lost."
+  },
+  "X06": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 0,
+     "why": "circulate notes missing"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "20 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 0,
+     "why": "item absent"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, no date"
+    }
+   ],
+   "worst": "Omits the action to circulate the meeting notes."
+  },
+  "X07": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "before 11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "before 20 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, No date"
+    }
+   ],
+   "worst": "No rubric failures."
+  },
+  "X08": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "20 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, No date"
+    }
+   ],
+   "worst": "No rubric failures; 'before' qualifier on beam calcs and plotter is lost."
+  },
+  "X09": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "20 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "calendar dates, year omitted"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, No date"
+    }
+   ],
+   "worst": "Due dates omit the year."
+  },
+  "X10": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "before 20 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, No date set"
+    }
+   ],
+   "worst": "No rubric failures; task cells carry unneeded commentary."
+  },
+  "X11": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "11 Nov, before meeting"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 0,
+     "why": "shows 19 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, No date"
+    }
+   ],
+   "worst": "Plotter renewal dated 19 Nov instead of 20 Nov or 'before 20 Nov'."
+  },
+  "X12": {
+   "items": [
+    {
+     "item": "1",
+     "label": "A",
+     "score": 1,
+     "why": "all seven"
+    },
+    {
+     "item": "2",
+     "label": "A",
+     "score": 1,
+     "why": "both excluded"
+    },
+    {
+     "item": "3",
+     "label": "A",
+     "score": 1,
+     "why": "Luc\u00eda, 30 Nov"
+    },
+    {
+     "item": "4",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "5",
+     "label": "A",
+     "score": 1,
+     "why": "6 Nov"
+    },
+    {
+     "item": "6",
+     "label": "A",
+     "score": 1,
+     "why": "before 11 Nov"
+    },
+    {
+     "item": "7",
+     "label": "A",
+     "score": 1,
+     "why": "before 20 Nov"
+    },
+    {
+     "item": "8",
+     "label": "A",
+     "score": 1,
+     "why": "4 Nov"
+    },
+    {
+     "item": "9",
+     "label": "A",
+     "score": 1,
+     "why": "ascending"
+    },
+    {
+     "item": "10",
+     "label": "A",
+     "score": 1,
+     "why": "columns and calendar dates"
+    },
+    {
+     "item": "11",
+     "label": "B",
+     "score": 1,
+     "why": "bottom, No date"
+    }
+   ],
+   "worst": "No rubric failures."
+  }
+ }
+}

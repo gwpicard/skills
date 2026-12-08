@@ -1,0 +1,61 @@
+I've checked all 15 invoices against `job_log.csv`; neither CSV was changed. **The November run totals €2,149.30** across 4 translators, from €4,276.30 invoiced. Before money goes out, 5 invoices are on hold, 2 are rejected and 1 is moved to next run.
+
+## 1. Invoice table
+
+| Invoice | Translator | Job ref | Invoiced | To pay (EUR) | Decision | Reason |
+|---|---|---|---|---|---|---|
+| INV-T-01 | Ilse Brandvold | J-4101 | 352.00 | **288.00** | Pay corrected | Billed rate 0.11 but logged rate 0.09. 3,200 × 0.09 = 288.00 |
+| INV-T-02 | Tomasz Wierzba | J-4102 | 540.00 | 540.00 | Pay | Everything matches. 5,400 × 0.08 = 432.00, rush 25% = 108.00 (log says rush=yes, 48h turnaround) |
+| INV-T-03 | A. Nakahara Lund → **Aiko Nakahara-Lund** | J-4103 | 256.80 | 256.80 | Pay | Name matched to the person. Billed 2,140 words against 2,100 logged: +1.9%, within the 2% tolerance, so paid as invoiced. 2,140 × 0.12 = 256.80 |
+| INV-T-04 | Rafael Quintero | J-4104 | 581.00 | **546.00** | Pay corrected | Billed 8,300 words against 7,800 logged: +6.4%, over 2%. 7,800 × 0.07 = 546.00 |
+| INV-T-05 | Saoirse Mulcahy | J-4105 | 136.00 GBP | 0.00 | Hold | Invoiced in GBP at 0.085, but the log rate is EUR 0.10. Currency and rate both mismatch. Not converted |
+| INV-T-06 | Dmitri Olenko | J-4106 | 320.00 | 0.00 | Reject | Job cancelled 2 Nov "before work began" |
+| INV-T-07 | Tomasz Wierzba | J-4107 | 208.00 | 208.00 | Pay | Everything matches. 2,600 × 0.08 = 208.00 |
+| INV-T-08 | T. Wierzba → **Tomasz Wierzba** | J-4107 | 208.00 | 0.00 | Reject | Duplicate: J-4107 is already paid on INV-T-07. Same person under a different name form, invoiced again 8 days later |
+| INV-T-09 | Ilse Brandvold | J-4108 | 247.50 | **202.50** | Pay corrected | Rate 0.11 but logged rate 0.09. Rush is valid (rush=yes). 1,800 × 0.09 = 162.00, + 25% rush 40.50 = 202.50 |
+| INV-T-10 | Rafael Quintero | J-4190 | 231.00 | 0.00 | Hold | J-4190 doesn't exist. It's probably J-4109 (same translator, 3,300 words, 0.07, delivered 13 Nov, not invoiced anywhere else) |
+| INV-T-11 | Aiko Nakahara-Lund | J-4110 | 135.00 | **108.00** | Pay corrected | Rush surcharge of 27.00 claimed, but the log says rush=no. 900 × 0.12 = 108.00, no rush |
+| INV-T-12 | Saoirse Mulcahy | J-4111 | 255.00 GBP | 0.00 | Hold | Invoiced in GBP at 0.085, but the log rate is EUR 0.10. Currency and rate both mismatch. The rush itself is valid (rush=yes) |
+| INV-T-13 | Dmitri Olenko | J-4112 | 280.00 | 0.00 | Hold | Job cancelled 18 Nov after the translator had started. The invoice claims the full 3,500 words, so a partial or kill fee needs deciding |
+| INV-T-14 | Rafael Quintero | J-4113 | 420.00 | 0.00 | Hold | Job still in_progress (due 11 Dec). Invoiced 25 Nov, before delivery |
+| INV-T-15 | Tomasz Wierzba | J-4114 | 106.00 | — | **Next run** | Dated 02/12/2026, which is 2 December: outside November. Arithmetic is also wrong: 1,200 × 0.08 = **96.00**, not 106.00. Next-run amount: 96.00 (corrected) |
+
+Every other invoice is dated within November.
+
+## 2. Payment run totals (Pay + Pay corrected only)
+
+| Translator | Invoices | Total (EUR) |
+|---|---|---|
+| Ilse Brandvold | T-01, T-09 | 490.50 |
+| Tomasz Wierzba | T-02, T-07 | 748.00 |
+| Aiko Nakahara-Lund | T-03, T-11 | 364.80 |
+| Rafael Quintero | T-04 | 546.00 |
+| Saoirse Mulcahy | — | 0.00 |
+| Dmitri Olenko | — | 0.00 |
+| **Total** | | **2,149.30** |
+
+**Next run list:** Tomasz Wierzba, INV-T-15, J-4114, €96.00 (invoiced €106.00; the arithmetic correction needs explaining).
+
+## 3. Decisions needed (holds)
+
+**Cancellation fees**
+- **INV-T-13, Dmitri Olenko, J-4112 (claims €280.00):** The job was cancelled after work had started. I recommend not paying the full amount. Ask Dmitri how many words he finished, then pay those words × 0.08, or whatever kill fee his terms set. €280 is the most it could be. It's also worth checking whether Dniprovia Logistics owes us a cancellation charge to cover it.
+
+**Unconfirmed job match**
+- **INV-T-10, Rafael Quintero, "J-4190" (claims €231.00):** This is almost certainly a typo for J-4109. Translator, word count (3,300) and rate (0.07) all match, and nothing else bills J-4109. I recommend confirming with Rafael. If he confirms, pay €231.00 (3,300 × 0.07), either in a top-up or next run.
+
+**Currency and rate**
+- **INV-T-05 and INV-T-12, Saoirse Mulcahy (GBP 136.00 and GBP 255.00):** Both invoices are in GBP at 0.085 per word. Our agreed rate is EUR 0.10. I recommend asking her to reissue both in EUR. At the logged rates that would be:
+  - T-05: 1,600 × 0.10 = **€160.00**
+  - T-12: 2,400 × 0.10 = 240.00, + 25% rush 60.00 = **€300.00**
+
+**Not yet delivered**
+- **INV-T-14, Rafael Quintero, J-4113 (€420.00):** The job is due 11 Dec. I recommend deferring it until the log shows it delivered. The figures check out (6,000 × 0.07 = 420.00), so if the word count holds it can go in the next run.
+
+## Corrections to explain to translators
+These are paid this run, but at a lower amount than invoiced:
+- **Ilse Brandvold (T-01, T-09):** We're paying €90.00 less than she invoiced. Both her invoices bill 0.11 where the log has 0.09, so the pattern looks deliberate. Before the run, check whether a rate increase was agreed but never logged. If it was, we owe her the €90.00 difference next run.
+- **Rafael Quintero (T-04):** We're paying €35.00 less. He billed 500 words more than logged; he may have counts that support it.
+- **Aiko Nakahara-Lund (T-11):** We're paying €27.00 less. She claimed a rush surcharge on a job that wasn't logged as rush.
+- **Tomasz Wierzba (T-08, T-15):** T-08 is rejected as a duplicate, and T-15 is reduced by €10.00 for the arithmetic error.
+- **Dmitri Olenko (T-06):** Rejected because the job was cancelled before any work.

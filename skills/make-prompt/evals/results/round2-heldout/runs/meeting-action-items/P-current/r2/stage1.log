@@ -1,0 +1,33 @@
+USER: Make a prompt from this: Pull every action item out of meeting_notes.txt into a table with owner, task and due date (the actual date, not 'Friday' etc), sorted by due date. Leave out anything that was dropped or already done in the meeting, and use whoever ended up owning it.
+
+ASSISTANT: I read `meeting_notes.txt`: it's the 4 November 2026 projects meeting, with about ten items. Before I write the prompt, what is the table for?
+
+- **A one-off for this meeting**, e.g. to paste into an email or tracker. Then I'd write the prompt around this file.
+- **Something you'll run every week on new notes.** Then the prompt needs general rules, like working out dates from the meeting date in each file's header.
+- **Something else.** Tell me where it's going.
+
+USER (simulated): It's going into our team chat, so a plain markdown table is fine.
+
+Now write the prompt.
+[facts used: F2]
+
+ASSISTANT: ```
+Read meeting_notes.txt and pull out every action item into a plain markdown table I can paste into our team chat.
+
+Columns: Owner | Task | Due date
+
+Rules:
+- Include only actions still open after the meeting. Leave out anything the meeting dropped ("agreed not to bother") or that was already done ("already booked it this morning").
+- Owner is whoever ended up owning the task. If a task was reassigned or corrected later in the notes, use the final owner and the final deadline.
+- Due date must be an actual calendar date (e.g. "Fri 6 Nov 2026"), not "Friday", "next Wednesday", "end of the month" or "today". Work dates out from the meeting date in the notes header. "Before X" means due by X.
+- [If an action has no deadline (e.g. "no rush"), keep it, put "No date" in the due date column, and list it last.]
+- Sort by due date, earliest first.
+- Keep each task to one short line and name the project it belongs to (e.g. "Marsh Lane: send revised elevations to planning officer").
+
+Output only the table, with no intro or commentary.
+```
+
+**Assumptions:**
+- I guessed that items with no deadline, like Benedikt's CPD research, should stay in the table as "No date" rather than be left out. Change the bracketed line if you'd rather drop them.
+- I counted "Lucía to circulate these notes today" as an action item due on the meeting day. Since that date has passed, you may want to remove it.
+- I didn't put any worked-out dates into the prompt. It tells the model to calculate them from the meeting date in the notes header (Wednesday 4 November 2026).

@@ -1,0 +1,19 @@
+Convert the attached volunteer sign-up list (volunteers.txt) into a clean CSV that I'll import into a shift app.
+
+Output columns, in this order, with this header row:
+name,email,day,start,end
+
+Formatting:
+- day: the actual date as YYYY-MM-DD, because that's what the shift app expects. Work out the date from the event dates in the file's header (e.g. "Sat" → the Saturday listed there).
+- start / end: 24-hour HH:MM (e.g. 09:00, 14:30).
+- name: normal capitalisation (e.g. "FENNA DE VRIES" → "Fenna de Vries"), keeping particles like "de" lowercase and hyphenated names intact.
+- email: lowercase, without any brackets or punctuation around it.
+- Standard CSV: comma-separated, and quote any field that contains a comma.
+
+Rules for messy entries:
+- One row per shift. If someone signed up for more than one shift, give them one row for each.
+- Remove exact duplicates (same person, same day, same shift), even if the name is capitalised differently.
+- If a later note updates or cancels a shift, use the updated version and drop the original.
+- Times are written loosely ("9am-12", "10 till 1", "3-6pm", "12:00-15:00"). Read them as daytime hours during the event. A bare number like "1" or "3" means PM when that's the only sensible reading.
+
+Return the CSV in one code block. After it, list every entry you had to interpret, merge, drop or change (duplicates, updates, ambiguous times), one line each, so I can check them before importing.

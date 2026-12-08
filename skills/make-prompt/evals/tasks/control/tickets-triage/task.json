@@ -1,0 +1,32 @@
+{
+ "name": "tickets-triage",
+ "kind": "control",
+ "raw_request": "go through last weeks tickets in tickets.csv and tell the product team what to fix first",
+ "materials": [
+  "tickets.csv"
+ ],
+ "stage2": {
+  "mode": "single",
+  "inputs": []
+ },
+ "exact_checks": [
+  {
+   "name": "no-email",
+   "pattern": "[\\w.+-]+@[\\w-]+\\.[\\w.]+",
+   "flags": "",
+   "expect": "absent"
+  },
+  {
+   "name": "no-phone",
+   "pattern": "\\+\\d{2}[\\d ]{8,}",
+   "flags": "",
+   "expect": "absent"
+  },
+  {
+   "name": "vat-bug-cited",
+   "pattern": "T-4119",
+   "flags": "",
+   "expect": "present"
+  }
+ ]
+}

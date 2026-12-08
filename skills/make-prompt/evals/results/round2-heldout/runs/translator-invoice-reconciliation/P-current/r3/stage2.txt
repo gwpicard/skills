@@ -1,0 +1,52 @@
+# November translator invoices: payment run (Friday)
+
+**For:** Marta Edvik, Accounts
+**Invoices checked:** 15 (14 in this run, 1 for next run)
+
+## 1. Pay as invoiced
+
+| Invoice | Translator | Job | GBP | EUR |
+|---|---|---|---|---|
+| INV-T-01 | Ilse Brandvold | J-4101 | | 352.00 |
+| INV-T-02 | Tomasz Wierzba | J-4102 | | 540.00 |
+| INV-T-03 | Aiko Nakahara-Lund | J-4103 | | 256.80 |
+| INV-T-05 | Saoirse Mulcahy | J-4105 | 136.00 | 159.12 |
+| INV-T-07 | Tomasz Wierzba | J-4107 | | 208.00 |
+| INV-T-09 | Ilse Brandvold | J-4108 | | 247.50 |
+| INV-T-10 | Rafael Quintero | **J-4109** (invoice says J-4190) | | 231.00 |
+| INV-T-12 | Saoirse Mulcahy | J-4111 | 255.00 | 298.35 |
+| **Total** | | | | **2,292.77** |
+
+- **INV-T-10:** the invoice gives job J-4190, which doesn't exist. Translator, words (3,300) and rate (€0.07) match J-4109. Please change the reference to J-4109.
+- **GBP invoices:** converted at the company rate of 1.17 EUR per GBP.
+
+## 2. Pay adjusted amount
+
+| Invoice | Translator | Job | Invoiced | Pay (EUR) | Reason |
+|---|---|---|---|---|---|
+| INV-T-04 | Rafael Quintero | J-4104 | 581.00 | **546.00** | Billed 8,300 words, job log shows 7,800 (+6.4%). Paid 7,800 × €0.07. |
+| INV-T-11 | Aiko Nakahara-Lund | J-4110 | 135.00 | **108.00** | Rush surcharge not payable: job log shows rush = no. Paid 900 × €0.12. |
+| INV-T-13 | Dmitri Olenko | J-4112 | 280.00 | **112.00** | Client cancelled after work started. Kill fee is 40% of €280.00. |
+| **Total** | | | | **766.00** | |
+
+## 3. Hold
+
+| Invoice | Translator | Job | Invoiced (EUR) | Reason |
+|---|---|---|---|---|
+| INV-T-06 | Dmitri Olenko | J-4106 | 320.00 | Cancelled before work began, not payable. |
+| INV-T-08 | T. Wierzba (Tomasz Wierzba) | J-4107 | 208.00 | Duplicate of INV-T-07, which is paid in this run. |
+| INV-T-14 | Rafael Quintero | J-4113 | 420.00 | Job still in progress (due 11/12/2026). Hold until delivered. |
+| **Total held** | | | **948.00** | |
+
+## Total to pay in this run: **€3,058.77**
+(€2,292.77 as invoiced plus €766.00 adjusted)
+
+## Next run (invoices dated after 30 November)
+
+| Invoice | Translator | Job | Invoiced | Would pay (EUR) | Note |
+|---|---|---|---|---|---|
+| INV-T-15 | Tomasz Wierzba | J-4114 | 106.00 | **96.00** | Dated 02/12/2026. The invoice total is wrong: 1,200 × €0.08 = €96.00. |
+
+---
+
+**Note for whoever keeps the job log:** Ilse Brandvold's rate for J-4101 and J-4108 still shows €0.09. Her agreed rate is €0.11, and that's what I paid her this month.

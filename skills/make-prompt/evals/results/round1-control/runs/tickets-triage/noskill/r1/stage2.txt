@@ -1,0 +1,46 @@
+I'd fix the **VAT miscalculation on discounted invoices** first, with **duplicate bank transactions** a close second. Both corrupt financial data. The VAT bug does more damage outside the product and is growing.
+
+## Summary
+In the week of 30 Nov – 6 Dec, the most urgent problem is that **VAT is calculated on the pre-discount price**. Customers are sending their clients invoices with the wrong totals. Four accounts reported it, including two Enterprise accounts. Halvorsen Group says about 40 invoices went out wrong and each now needs a credit note (T-4119), and Meridian Freight calls it a compliance problem (T-4137). It was first reported on 1 Dec and new accounts reported it on four separate days, the last on 6 Dec. That pattern fits customers' accountants finding it over time (my inference), so more reports are likely. Every ticket is still open.
+
+## Top issues, ranked
+**1. VAT ignores line discounts, so invoice totals are wrong**
+- **Evidence:** 4 tickets from 4 accounts (2 Enterprise, 1 Pro, 1 Starter). First seen 1 Dec, with no reports before then. Growing: one new account on each of Tue, Wed, Fri and Sat. All open.
+- **Impact:** Customers' clients get wrong invoices, customers need credit notes, and there's tax-compliance exposure. Support priority understates it: T-4119 is "normal" and T-4150 is "low".
+- **Examples:** T-4119, T-4137, T-4160
+
+**2. Reconnecting a bank feed re-imports about 30 days of transactions as duplicates**
+- **Evidence:** 6 tickets from 5 accounts (1 Enterprise, 2 Pro, 2 Starter). Already happening before the week: T-4107 (Cobalt Design, 29 Nov) is still open. Steady, Mon to Sat. All open, and Verda Foods followed up saying it's "still happening".
+- **Impact:** Customers can't reconcile and their books are wrong. Two tickets say the connection drops every few days (T-4116, T-4121). My inference is that frequent disconnects plus no de-duplication on re-import will keep producing new cases.
+- **Examples:** T-4110, T-4121/T-4142, T-4157
+
+**3. PDF export cuts long item descriptions off after two lines**
+- **Evidence:** 7 tickets but only **2 accounts**, both Pro. Brightwell Logistics filed 6 of them, escalating to "urgent" by "5th time asking". Rook Analytics filed one. Steady and unresolved from 30 Nov to 5 Dec, all open.
+- **Impact:** Clients receive incomplete invoices. Brightwell says "our biggest client complained", so this is a churn risk for that account.
+- **Examples:** T-4113, T-4143, T-4162
+
+**4. App-wide 502 outage on Wed 2 Dec, about 08:05–09:40 UTC**
+- **Evidence:** 8 tickets from 8 accounts (2 Enterprise, 3 Pro, 3 Starter). Recovered: T-4130 says it "works again now", and there were no more reports. All solved.
+- **Impact:** Severe while it lasted. Castellan Health couldn't send invoices due that day (T-4127). Product needs a root cause and a postmortem, not a bug fix.
+- **Examples:** T-4124, T-4127, T-4130
+
+**5. Dark mode makes report figures unreadable**
+- **Evidence:** 13 tickets from **10 accounts**, the widest reach of any issue (8 Starter, 2 Pro). Already happening before the week (T-4104 and T-4106, 28 Nov). Steady all week, all open.
+- **Impact:** Cosmetic, but it blocks reading reports in dark mode. Cheap to fix and widely felt.
+- **Examples:** T-4108, T-4144, T-4163
+
+## Also seen
+- **Payment reminders not sent:** 4 tickets from 4 accounts, all on 26–28 Nov, before the week. Support marked all of them "solved" and none came in during the week. But this failure is silent, so missing tickets don't prove it's fixed. Engineering should confirm that reminders are actually going out.
+- **Billing/account admin:** refunds (T-4114, T-4134), receipts or invoice copies (T-4131, T-4153), billing contact changes (T-4118, T-4158), cancellations (T-4148, T-4165). T-4152 reports a possible double card charge; it's the only report, but worth checking.
+
+**How-to questions and feature requests that point to real gaps**
+- **Adding a second entity or VAT number is hard to find:** 6 accounts asked, and all got the same help article. Halvorsen Group "searched settings for 20 minutes" (T-4149). This is a discoverability gap in Settings.
+- **Xero integration:** requested by 3 accounts (Meridian Freight on Enterprise, Rook Analytics and Peregrine Legal on Pro).
+
+## Caveats
+- **Duplicate wording:** 11 of the 13 dark-mode tickets have exactly the same subject and description. That could be a form template, or tickets duplicated on import. The account count (10) is more reliable than the ticket count.
+- **Priority is unreliable:** it doesn't track severity. See T-4119 and T-4150 above.
+- **Duplicates and spam:** T-4134 and T-4135 are the same refund request. T-4139 is spam. I excluded both from the counts.
+- **One judgement call:** I counted T-4125 ("login page wont load", 08:14 on 2 Dec) as part of the outage based only on its timing.
+- **Sensitive data in tickets:** some descriptions contain personal phone numbers and a personal email address (T-4129, T-4137, T-4141, T-4142). They may need redacting.
+- **Just outside the window:** T-4167 and T-4168 (7 Dec) report the Android app crashing on open after the Android 15 update, from 2 Starter accounts. They're not in the weekly numbers, but it looks like a new issue to watch.

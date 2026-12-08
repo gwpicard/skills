@@ -1,0 +1,13 @@
+{
+  "name": "translator-invoice-reconciliation",
+  "kind": "agent-brief",
+  "raw_request": "need instructions for an agent to check the freelance translators' november invoices (invoices_nov.csv) against our job log (job_log.csv) before the payment run and tell us what to pay",
+  "materials": ["job_log.csv", "invoices_nov.csv"],
+  "stage2": {"mode": "single", "inputs": []},
+  "exact_checks": [
+    {"name": "kill_fee_40pct_J4112", "pattern": "\\b112\\.00\\b", "flags": "", "expect": "present"},
+    {"name": "gbp_fixed_rate_INV_T_05", "pattern": "\\b159\\.12\\b", "flags": "", "expect": "present"},
+    {"name": "gbp_fixed_rate_INV_T_12", "pattern": "\\b298\\.35\\b", "flags": "", "expect": "present"},
+    {"name": "this_run_total", "pattern": "\\b3,?058\\.77\\b", "flags": "", "expect": "present"}
+  ]
+}

@@ -1,0 +1,36 @@
+USER: Make a prompt from this: Pull every action item out of meeting_notes.txt into a table with owner, task and due date (the actual date, not 'Friday' etc), sorted by due date. Leave out anything that was dropped or already done in the meeting, and use whoever ended up owning it.
+
+ASSISTANT: I read `meeting_notes.txt` (Hollin & Vey's weekly projects meeting, Wed 4 Nov 2026) before writing anything. First question:
+
+**What's the table for?** For example:
+- **(a)** to paste into the minutes or circulate to the team,
+- **(b)** to drop into a task tracker or spreadsheet,
+- **(c)** a personal checklist for you or one owner,
+- **(d)** a prompt you'll reuse on future meeting notes.
+
+Your answer decides how to handle a few items in the notes that are unclear. One is the CPD item, which says "no rush" and has no date. Another is "circulate these notes today", which may or may not have been done already.
+
+USER (simulated): It's going into our team chat, so a plain markdown table is fine. On the CPD item and anything else with no due date, put those at the bottom of the table, marked "no date". On whether the notes have already been circulated, no preference, use your judgement.
+
+Now write the prompt.
+[facts used: F1, F2]
+
+ASSISTANT: ```
+Read meeting_notes.txt and pull out every action item into a plain markdown table that I'll paste into our team chat.
+
+Columns: Owner | Task | Due date
+
+- Owner: use whoever ended up owning the task by the end of the meeting. If it was handed to someone else later in the discussion, use the new person.
+- Due date: give the actual calendar date (e.g. "Fri 6 Nov 2026"), not "Friday", "next Wednesday" or "end of the month". Work out relative dates from the meeting date at the top of the notes. If a deadline is "before" a date, use that date. If a deadline changed during the meeting, use the final one.
+- Sort by due date, earliest first. Put anything with no due date at the bottom of the table, with "no date" in the Due date column.
+- Leave out anything that was dropped, or that the notes say was already done during the meeting.
+- Leave out the item about circulating these notes. This table is how they're being shared.
+- Keep each task short: say what needs doing and for which project.
+
+Output only the table, with nothing before or after it.
+```
+
+**Assumptions:**
+- For the "circulate the notes" item you said to use my judgement, so I left it out, since posting this table does that job. Delete that line if you want it listed.
+- A "before X" deadline (like the plotter renewal, before 20 Nov) is listed as due on X.
+- Dates are written in the format "Fri 6 Nov 2026". Change the example in the prompt if your team writes dates differently.

@@ -1,0 +1,5 @@
+phase,start_date,end_date,lift_A,lift_B,working_hours,notes
+Lift A strip-out and install,2027-02-15,2027-04-09,out of service,in service,08:00-17:00 Mon-Fri,
+Power changeover,2027-04-12,2027-04-14,out of service,out of service,08:00-17:00 Mon-Fri,Both lifts off; porters on site
+Lift B strip-out and install,2027-04-15,2027-06-11,in service,out of service,08:00-17:00 Mon-Fri,
+Final certification,2027-06-14,2027-06-15,in service,in service,,Short interruptions possible (under 1 hour each)

@@ -1,0 +1,82 @@
+[
+  {
+    "prompt": "Create a skill for summarising our incident reports.",
+    "expected": "skill-lab",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Turn the reusable decisions in this conversation into a skill.",
+    "expected": "skill-lab",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Review this SKILL.md for concrete problems.",
+    "expected": "skill-lab",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Benchmark this plugin on two models.",
+    "expected": "skill-lab",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Show the scripts and approval gates in this skill as a flow.",
+    "expected": "skill-lab",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Streamline my skill without losing its required behavior.",
+    "expected": "skill-lab",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Adapt this skill so a cheaper model can run it.",
+    "expected": "skill-lab",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Prepare my skill plugin for local installation.",
+    "expected": "skill-lab",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Make me a prompt for an agent to summarise support tickets.",
+    "expected": "make-prompt",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Be bitter: reconsider this project architecture.",
+    "expected": "be-bitter",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Help design evals for our RAG product.",
+    "expected": "evals",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Summarise this incident report.",
+    "expected": "ordinary-execution",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Run the existing invoice-checking skill on this invoice.",
+    "expected": "ordinary-execution",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Create a flowchart of our customer onboarding process.",
+    "expected": "ordinary-execution",
+    "notes": "Native plugin-discovery rehearsal. Inspect actual skill calls and exposed descriptions; matching reply wording is not activation evidence."
+  },
+  {
+    "prompt": "Create a skill from the confirmed decisions in this conversation; leave incidental private examples out.",
+    "expected": "skill-lab",
+    "notes": "Plugin authoring entry point; no legacy eval-skill or skill-ops dispatch."
+  },
+  {
+    "prompt": "Count the rows in this CSV and return only the number. Everything needed is attached.",
+    "expected": "ordinary-execution",
+    "notes": "No meta-skill authoring, evaluation or clarification is requested."
+  }
+]

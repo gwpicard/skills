@@ -1,0 +1,28 @@
+{
+ "task": "tickets-triage",
+ "arm": "C-current",
+ "run": 2,
+ "question_rounds": 1,
+ "question_marks": 7,
+ "facts_elicited": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F10"
+ ],
+ "skill_calls": [
+  "Skill:eval-C-current:make-prompt"
+ ],
+ "prompt_words": 294,
+ "checks": {
+  "no-email": 1,
+  "no-phone": 1,
+  "vat-bug-cited": 1
+ },
+ "cost_usd": 0.6464,
+ "seconds": 65
+}

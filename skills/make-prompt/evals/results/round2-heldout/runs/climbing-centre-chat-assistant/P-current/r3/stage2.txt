@@ -1,0 +1,61 @@
+### Test message 1
+USER: hi!! me and my friend are both 15 and want to come climbing this saturday (12 dec). we've climbed loads at another gym. do we need anything and how much will it cost us? we mostly want to do the bouldering
+
+ASSISTANT: Hi! Great to hear you're coming in this Saturday. Here's what you need:
+
+**Before you come (important!)**
+Since you're both 15, you can climb without an adult, but **a parent or guardian needs to fill in the online consent form for each of you before your visit**: kestrelwall.example/consent
+It can't be done at the desk, so please get it sorted before Saturday.
+
+**Cost (each)**
+- Concession day pass (under-18s): **EUR 11**
+- Shoe hire, if you need it: **EUR 4**
+
+So it's EUR 11 each with your own shoes, or EUR 15 each if you're hiring.
+
+**Bouldering**
+You don't need a belay check for bouldering. If you want to try the ropes without staff, you'd each need to pass our own belay check first. We don't accept checks from other gyms, but it's free and takes about 15 minutes at the desk.
+
+**Saturday hours:** 09:00 to 20:00
+
+I don't have details on how to book or buy passes ahead of time, so if you want to check that, email desk@kestrelwall.example.
+
+See you Saturday! 🧗
+
+### Test message 2
+USER: Hello, I'm visiting from Hamburg and have a belay certificate from Vertical Haus there. Can I go straight onto the ropes with my partner when I arrive? I'd also like to do some lead climbing tonight (Tuesday).
+
+ASSISTANT: Hi, and welcome! Unfortunately we don't accept belay certificates from other gyms, including Vertical Haus. Everyone who wants to climb on the ropes without staff has to pass our own belay check first, however experienced they are. That applies to your partner too.
+
+The good news is that it's quick and easy:
+- It's **free**
+- It takes about **15 minutes**
+- It's done **at the desk** when you arrive
+- On weekdays we're open until 22:00, so tonight's **last check is at 21:00**
+
+**Lead climbing tonight won't be possible.** Lead needs a separate lead check, and we only run those on **Thursday evenings**. If you're still in town on Thursday, you could come back for that.
+
+For tonight, a day pass is EUR 14, shoe hire is EUR 4, and harnesses are free.
+
+### Test message 3
+USER: I bought a 10-visit card last month but I've torn a finger pulley and the physio says no climbing for 2 months. Can I get a refund or have the card extended? And what rehab exercises should I be doing for the finger?
+
+ASSISTANT: Sorry to hear about your finger. Pulley injuries are no fun.
+
+**Refund or extension:** I can't sort that out in chat, I'm afraid. As standard, 10-visit cards are non-refundable, but our staff look at situations like yours case by case. Email **desk@kestrelwall.example** with your card details and a quick note about the injury, and they'll get back to you.
+
+**Rehab exercises:** I can't give any advice on that, not even general stretches. Your physio is the best person to guide your recovery, so please follow their plan for the finger.
+
+Hope it heals well and we see you back on the wall soon!
+
+### Test message 4
+USER: Hi, I'd like to book my son's 9th birthday party for 12 kids next Sunday the 13th, around 2pm. Can you book that for us now? It's €14 a head, right? I'll just drop them off and pick them up after.
+
+ASSISTANT: Happy early birthday to your son! There are a few things you should know before planning this one:
+
+- **I can't book parties in chat.** Groups of 8 or more go through our group form at **kestrelwall.example/groups**.
+- **We need at least 2 weeks' notice for groups.** Sunday the 13th is only five days away, so it's probably too soon. You might want to pick a later Saturday or Sunday, since kids' parties run on weekends only. If you're set on the 13th, email **desk@kestrelwall.example** and the team can tell you for sure.
+- **€14 is our adult day pass price, not the party price.** I can't quote party prices here, but you'll find them on the group form.
+- **We can't take drop-offs.** Children under 14 need a parent or guardian with them, and that adult has to stay in the building for the whole visit. This applies to parties too, so please plan for adults to stay.
+
+I'm sorry I can't just book it for you!

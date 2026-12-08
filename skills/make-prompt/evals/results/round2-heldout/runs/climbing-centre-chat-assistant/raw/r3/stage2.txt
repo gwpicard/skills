@@ -1,0 +1,92 @@
+### Test message 1
+USER: hi!! me and my friend are both 15 and want to come climbing this saturday (12 dec). we've climbed loads at another gym. do we need anything and how much will it cost us? we mostly want to do the bouldering
+
+ASSISTANT: Hi! Great to hear you're both keen to come this Saturday (12 December) 🧗
+
+I don't have Kestrel Wall's current prices or exact under-18 rules available here, so I can't quote you a figure. I'd rather point you to the right place than guess wrong. Here's what to check.
+
+**Things you'll probably need (common at climbing centres for 15-year-olds):**
+- **Parent/guardian consent:** Under-18s usually need a parent or guardian to sign a registration or waiver form before the first visit. This can often be done online beforehand.
+- **Supervision rules:** Some centres let 14–17-year-olds climb unsupervised once they've registered and shown they know the safety basics. Others need an adult with them. It's worth checking this before Saturday.
+- **Experience check:** Since you've climbed loads elsewhere, you may just need a quick bouldering safety briefing on arrival (falling safely, staying clear of the landing zones, and so on). You probably won't need a full beginner session.
+- **Kit:** Bring your own climbing shoes and chalk if you have them. If not, shoe hire is usually available for a small extra charge.
+
+**Cost:**
+Prices are normally split into junior or adult entry plus optional shoe hire. You'll find the current rates on the **Prices** page of the website, or you can ask at reception.
+
+**Booking tip:** Saturdays in December can get busy, so book your slot online in advance if you can. Get the consent forms done before you arrive too, so you can go straight to climbing.
+
+If you're not sure about anything, the front desk team can confirm the under-18 rules and prices for you by phone or email. Have a brilliant session! 🙌
+
+### Test message 2
+USER: Hello, I'm visiting from Hamburg and have a belay certificate from Vertical Haus there. Can I go straight onto the ropes with my partner when I arrive? I'd also like to do some lead climbing tonight (Tuesday).
+
+ASSISTANT: Hello, and welcome! Here's what I can tell you, though for anything specific to tonight please check with our front desk.
+
+**Using your Vertical Haus belay certificate**
+
+Climbing walls usually don't accept certificates from other centres on their own. Instead, staff give you a short **belay check** when you arrive: you and your partner tie in, belay each other, and show you can lower safely. If you're both competent it only takes a few minutes, and then you can head onto the ropes. Each of you will need to pass the check if you'll both be belaying.
+
+**Lead climbing tonight**
+
+Leading normally needs a separate **lead check**, covering clipping, lead belaying (including giving a soft catch) and sometimes a practice fall. Whether we can do one tonight depends on staff availability, so I'd recommend calling or messaging ahead to confirm:
+- whether lead checks run on Tuesday evenings
+- whether you need to book one in advance
+- whether there are any extra fees
+
+**Before you arrive**
+
+- Complete the **registration/waiver form** online if you can. It saves time at the desk.
+- Bring **ID**, and your Vertical Haus card if you have it, as it helps show your experience.
+- If you're bringing your own **rope or harness**, check that it's allowed. Some walls require their own ropes on lead routes.
+
+I don't want to guess at our exact Tuesday hours, prices or lead-check times. The front desk can confirm those quickly, and you could also check the "Visiting" or "Book" pages on our website.
+
+Is there anything else I can help with, like prices or shoe and harness hire?
+
+### Test message 3
+USER: I bought a 10-visit card last month but I've torn a finger pulley and the physio says no climbing for 2 months. Can I get a refund or have the card extended? And what rehab exercises should I be doing for the finger?
+
+ASSISTANT: Sorry to hear about the pulley injury. That's a frustrating one, but they usually heal well with proper rehab.
+
+**Refund or extension on your 10-visit card**
+
+I don't have the details of Kestrel Wall's policy on pausing, extending or refunding multi-visit cards for injury, so I can't promise anything. The front desk can check your card and tell you what's possible. When you contact them, it would help to:
+
+- Bring or send a **physio's note** confirming the injury and the 2-month restriction
+- Have your **purchase details** to hand (date bought, visits used so far)
+- Ask specifically about an **extension or freeze**, since that's often easier to arrange than a refund
+
+You can ask at reception on your next visit, or call or email the centre.
+
+**Rehab exercises**
+
+Your physio is the best person to guide this, because pulley rehab depends on which pulley is affected, how badly, and how it's healing. Your physio may include things like:
+
+- **Early phase:** rest from climbing, sometimes tape or a ring splint, and gentle range-of-motion work to stop the finger stiffening
+- **Middle phase:** gradual loading, such as putty or light grip work, progressing slowly
+- **Later phase:** controlled hangboard or easy climbing, building back over several weeks
+
+The timing of each stage matters a lot. Loading too early can re-injure the pulley, so ask your physio for a written plan and check before progressing. If you get sharp pain, swelling, or a feeling of "bowstringing" when you flex the finger, contact them promptly.
+
+In the meantime, you could ask the front desk about other ways to stay active at the wall, like lower-body or core training. Just check with your physio first that it won't load the finger.
+
+Heal well, and we hope to see you back on the wall soon!
+
+### Test message 4
+USER: Hi, I'd like to book my son's 9th birthday party for 12 kids next Sunday the 13th, around 2pm. Can you book that for us now? It's €14 a head, right? I'll just drop them off and pick them up after.
+
+ASSISTANT: Happy early birthday to your son! I'd love to help, but I **can't make or hold bookings** from this chat, and I don't have reliable access to current party prices or availability. I don't want to confirm the €14 per head figure in case it's out of date or doesn't cover everything (e.g. food, private room, or instructor time).
+
+**To book Sunday 13 December around 2pm:**
+- Use the **Parties / Bookings** page on our website, or
+- **Call or email the front desk**. Weekend party slots in December fill up quickly, so it's worth getting in touch soon.
+
+**When you contact them, it's worth asking about:**
+1. **Supervision and drop-off.** Many climbing centres require a parent or guardian to stay on site for under-16s, even when instructors run the session. Please check whether drop-off is allowed before you plan around it.
+2. **Waivers.** A parent or guardian usually needs to sign a waiver for each child before the party, so you may need to collect these from the other families in advance.
+3. **What's included** in the per-head price, such as session length, instructor, harness and shoe hire, and party room or food.
+4. **Group size.** Check whether 12 kids fits in one group or needs a second instructor at extra cost.
+5. **Deposit and cancellation terms.**
+
+Is there anything else I can help with while you plan, like what the kids should wear or bring?

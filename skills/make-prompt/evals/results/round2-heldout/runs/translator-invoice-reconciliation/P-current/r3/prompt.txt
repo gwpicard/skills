@@ -1,0 +1,35 @@
+You're checking the freelance translators' November invoices before the Friday payment run. Compare invoices_nov.csv with our job log, job_log.csv, and work out what we should pay. Your report goes to Marta Edvik in accounts, who runs the payment run.
+
+## Matching invoices to jobs
+- Match each invoice to a job in the job log by job number and translator. Translator names aren't always written the same way (initials, missing hyphens). Treat obvious variants as the same person.
+- If an invoice has a wrong job number but clearly matches a real job (same translator, words and rate), pay it against that job. Give the correct job number so Marta can fix the reference.
+- If two invoices bill the same job, pay the first one and put the later one in "hold" as a duplicate.
+
+## Pricing rules
+- **Rate:** use the rate in the job log, with two exceptions:
+  - Ilse Brandvold's agreed rate has been €0.11 per word since October. The log still shows the old €0.09 because nobody updated it, so €0.11 is correct.
+  - Saoirse Mulcahy invoices in GBP, and that's agreed. Don't flag her per-word rate as a mismatch. Convert her invoices at our fixed company rate for November, 1.17 EUR per GBP (not the market rate), and pay the converted amount.
+- **Word count:** if the invoiced count is within 2% of the job log, pay the invoice as it is. If the difference is more than 2%, pay the job log word count times the rate.
+- **Rush surcharge:** 25% of the base amount, and only when the job log says rush = yes. If the log says no, pay the base amount without the surcharge. Don't hold the invoice for this.
+- **Cancelled jobs:**
+  - If the client cancelled after the translator had started, pay a kill fee of 40% of the job value in the job log, whatever the translator invoiced.
+  - If the client cancelled before work began, we pay nothing. Put these in "hold" with the reason "cancelled before work began, not payable".
+- **Jobs still in progress:** hold the invoice until the job is delivered.
+- Recalculate every amount yourself. Don't trust the invoice's own arithmetic. Round to 2 decimals.
+
+## Cut-off
+- Only invoices dated up to and including 30 November 2026 go in this run.
+- Dates written with slashes are day/month/year.
+- Apply the same rules to later invoices, but list them separately under "next run" (not "hold"), with the amount we would pay.
+
+## Output for Marta
+Put every invoice in this run in exactly one of these three groups:
+1. **Pay as invoiced**
+2. **Pay adjusted amount**: give the amount to pay and a one-line reason.
+3. **Hold**: give the reason.
+
+For each invoice, show the invoice number, translator, job number (corrected if needed) and the amount in EUR. For GBP invoices, also show the GBP amount.
+
+Give a EUR total for each group and the total to pay in this run. Then list the "next run" invoices with their amounts.
+
+Keep the reasons short and factual. Marta needs to act on them, not read an analysis.

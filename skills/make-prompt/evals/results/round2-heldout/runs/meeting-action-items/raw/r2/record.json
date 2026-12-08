@@ -1,0 +1,18 @@
+{
+ "task": "meeting-action-items",
+ "arm": "raw",
+ "run": 2,
+ "question_rounds": 0,
+ "question_marks": 0,
+ "facts_elicited": [],
+ "facts_via_placeholders": [],
+ "skill_calls": [],
+ "prompt_words": 45,
+ "checks": {
+  "beam_calcs_due_11_nov": 1,
+  "fee_proposal_due_30_nov": 1,
+  "plotter_due_20_nov": 1
+ },
+ "cost_usd": 0.0493,
+ "seconds": 11
+}

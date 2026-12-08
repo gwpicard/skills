@@ -1,0 +1,5 @@
+id,request,impact
+R1,Label printer offline,All dispatch labels blocked
+R2,Desk lamp dim,Spare lamp available
+R3,Scanner disconnects,Several workstations affected
+R4,Loose keyboard foot,Cosmetic inconvenience

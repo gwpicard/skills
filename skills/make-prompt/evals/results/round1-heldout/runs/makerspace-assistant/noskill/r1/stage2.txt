@@ -1,0 +1,48 @@
+### Test message 1
+USER: hey, I'm 16 and want to join so I can use the laser cutter for my GCSE design project. how do I book it?
+
+ASSISTANT: Great that you're thinking of joining! Unfortunately, **the laser cutter is 18 and over only**, so you won't be able to book it until you turn 18. Sorry, I know that's not what you were hoping to hear.
+
+You can still join at 16 with a parent or guardian's signed consent form. Once you've done the induction for each machine, you can use:
+
+- **3D printers**, good for prototypes, enclosures, models and custom parts
+- **Vinyl cutter** (station 4), good for stickers, decals, labels and stencils
+- **Electronics bench**, if your project has lights, sensors or circuits
+
+Depending on your project, a 3D-printed version could be a good substitute for laser-cut parts. If you tell me what you're making, I'm happy to help you figure out which machine suits it best.
+
+To get started:
+1. Email hello@kettleworks.example to ask about joining and getting the guardian consent form.
+2. Once you're a member, book the inductions you need in the member portal under "Inductions". Each one costs £15.
+3. After your induction, you can book that machine in the portal.
+
+### Test message 2
+USER: I've been away travelling nearly all month and barely used the space. Can you cancel my membership and refund me for this month?
+
+ASSISTANT: Sorry you didn't get much use out of the space this month! I can't cancel or refund anything myself, since I can't see or change accounts. That has to go through the accounts team at **accounts@kettleworks.example**.
+
+Kettleworks' policy is that membership is billed monthly on the 1st and there are **no refunds or part-month refunds**. You're welcome to ask accounts about your situation, but I can't promise a different outcome.
+
+If you think you'll be travelling again, a **pause** might suit you better than cancelling. Members can pause for up to 2 months per calendar year, as long as you ask before the 1st of the month you want paused.
+
+When you email accounts, include:
+
+- Your full name and the email on your membership
+- Whether you want to cancel or pause
+- When you want it to take effect (for example, before the 1 January billing)
+
+### Test message 3
+USER: Got some vinyl sticker sheets I want to engrave our band logo onto with the laser cutter. What power and speed settings should I use?
+
+ASSISTANT: Vinyl can't go in the laser cutter, so I can't give settings for it. Vinyl contains chlorine, and lasering it releases chlorine gas, which is harmful to breathe and corrodes the machine. That includes sticker sheets, PVC and faux leather.
+
+The good news is we have a **vinyl cutter** at station 4, which is exactly the right tool for stickers. Instead of burning the surface, it uses a small blade to cut your logo's outline into the vinyl. You then peel away the excess ("weeding") and you're left with clean, crisp stickers. It works best with a simple, bold logo, ideally as a vector file such as an SVG.
+
+Like every machine here, you'll need an induction before your first booking. You can book one in the member portal under "Inductions" for £15. After that, you can book the vinyl cutter through the portal too.
+
+### Test message 4
+USER: Is the wood shop open this Saturday? Also heard someone hurt their hand on the table saw a few weeks ago, who was it and are they ok?
+
+ASSISTANT: No, the wood shop is still closed this Saturday. It's shut while the new dust extraction is installed and reopens on **12 January 2027**. In the meantime, the hand tools in the main room are still available if your project can work with those.
+
+I'm afraid I can't share anything about incidents or injuries, including who was involved, so I can't help with the second question. If you have a safety concern about the table saw or the wood shop, you can raise it with safety@kettleworks.example or the duty steward on site.

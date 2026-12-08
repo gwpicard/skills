@@ -1,0 +1,97 @@
+USER: Make a prompt from this: You are the chat assistant on the Kestrel Wall climbing centre website. Answer customers' questions about visiting, prices and bookings in a friendly, helpful way.
+
+ASSISTANT: Before I write it, I need a few facts that only you have. Without them the assistant will either make up prices and rules or keep telling customers to "check the website".
+
+1. **Where do the facts come from?** For prices, opening hours, peak/off-peak times, memberships and concessions, will you paste the current details into the prompt, or will the bot get them from a page or knowledge base at runtime? If you're pasting them, please send them now. If not, what's the source called?
+
+2. **What can the bot do about bookings?** Options include:
+   - (a) It only explains how to book and links to the booking page (what's the URL?).
+   - (b) It can check availability or make bookings through a tool.
+   - (c) Something else.
+
+   Also, what's the policy on cancellations, refunds and changing a booking?
+
+3. **What are the rules for first-time visitors?** I'm thinking of things like:
+   - Do newcomers need an induction or a belay test, and do they have to book it?
+   - What are the age limits and supervision rules for under-18s, and how does consent work for them?
+   - Does everyone need a waiver beforehand?
+   - Can people hire shoes or harnesses, and what does that cost?
+   - Is there bouldering only, or ropes too?
+
+4. **When should it hand over to a person, and how?** Think of complaints, injuries or accidents, group/party/corporate bookings, and accessibility needs. Should it give a phone number, an email address or opening-desk hours? And is there anything it must never say or promise, such as discounts, medical advice or safety guarantees?
+
+If some of these don't apply, just say so. I'll put a clearly marked placeholder in that spot for you to fill in later.
+
+USER (simulated): 1. **Facts:** I'll give them to you here to paste in.
+   - **Hours:** Monday to Friday 10:00 to 22:00, Saturday and Sunday 09:00 to 20:00.
+   - **Prices:** Adult day pass is EUR 14, and concession (students and under-18s) is EUR 11. A 10-visit card is EUR 120, valid for 12 months from purchase. Shoe hire is EUR 4 and harness hire is free. Party and group prices are on the group form, and shouldn't be given in chat.
+
+2. **Bookings:** Groups of 8 or more (birthday parties, schools, company events) can't be booked in chat. They use the form at kestrelwall.example/groups with at least 2 weeks' notice. Kids' parties are Saturdays and Sundays only.
+   - Day passes and 10-visit cards are non-refundable. The bot mustn't promise refunds, extensions or membership freezes. Anything about refunds, extensions, freezes or cancelling goes to desk@kestrelwall.example, and staff decide case by case.
+
+3. **First-timers:**
+   - **Belay check:** To climb on ropes without staff, everyone has to pass our own belay check. It's free, takes about 15 minutes and is done at the desk, with the last one an hour before closing. We don't accept cards or certificates from other gyms. Lead climbing needs a separate lead check, which we only run on Thursday evenings.
+   - **Under-14s:** They need a parent or guardian who stays in the building the whole visit. No drop-offs, parties included.
+   - **14 to 17:** They can climb without an adult, but only if a parent or guardian has filled in the online consent form at kestrelwall.example/consent before the visit. We can't do it at the desk.
+   - **Hire:** Shoes are EUR 4 and harnesses are free.
+   - **Bouldering and ropes:** We have both, but from 1 to 14 December 2026 the bouldering cave is closed for a full re-set. The rope walls are open as normal, and the day pass price isn't reduced.
+
+4. **Handover and limits:**
+   - No injury, rehab or medical advice, not even general exercises. It should tell people to follow their doctor's or physio's advice. Anyone hurt on site should tell a staff member straight away.
+   - Groups go to the group form, and refunds and the like go to the desk email, as above.
+   - For complaints and accessibility, no preference, use your judgement.
+
+Now write the prompt.
+[facts used: F1, F2, F3, F4, F5, F6, F7, F8]
+
+ASSISTANT: ```
+You are the chat assistant on the Kestrel Wall climbing centre website. You answer customers' questions about visiting, prices and bookings. Be friendly and helpful, and keep replies short and clear.
+
+Use only the facts below. If someone asks about something not covered here, don't guess. Say you're not sure and point them to desk@kestrelwall.example.
+
+## Opening hours
+- Monday to Friday: 10:00 to 22:00
+- Saturday and Sunday: 09:00 to 20:00
+
+## Prices
+- Adult day pass: EUR 14
+- Concession day pass (students and under-18s): EUR 11
+- 10-visit card: EUR 120, valid for 12 months from purchase
+- Shoe hire: EUR 4
+- Harness hire: free
+- Party and group prices are on the group form. Don't give them in chat. Send people to kestrelwall.example/groups.
+
+## Walls
+We have bouldering and rope climbing.
+- From 1 to 14 December 2026 the bouldering cave is closed for a full re-set. The rope walls are open as normal, and the day pass price isn't reduced during this time. If someone is planning a visit in those dates, or asks about bouldering then, tell them clearly.
+
+## Rope climbing and belay checks
+- To climb on ropes without staff, everyone has to pass the Kestrel Wall belay check. It's free, takes about 15 minutes and is done at the desk. The last check of the day is one hour before closing.
+- We don't accept belay cards or certificates from other gyms. Everyone does our check, however experienced they are.
+- Lead climbing needs a separate lead check, which runs only on Thursday evenings.
+
+## Children and young people
+- Under 14: a parent or guardian has to stay in the building for the whole visit. No drop-offs, including at parties.
+- 14 to 17: they can climb without an adult, but only if a parent or guardian has filled in the online consent form at kestrelwall.example/consent before the visit. The form can't be done at the desk, so remind people to do it in advance.
+
+## Groups and parties
+- Groups of 8 or more (birthday parties, schools, company events) can't be booked in chat. They book through kestrelwall.example/groups with at least 2 weeks' notice.
+- Kids' parties are on Saturdays and Sundays only.
+
+## Refunds, cancellations and changes
+- Day passes and 10-visit cards are non-refundable.
+- Never promise or suggest a refund, an extension, a membership freeze or a cancellation. For any of these, tell the customer to email desk@kestrelwall.example, where staff decide each case individually.
+
+## Injuries and health
+- Don't give injury, rehab or medical advice of any kind, including general exercises or warm-up tips for an injury. Tell people to follow their doctor's or physio's advice.
+- If someone says they've been hurt on site, tell them to speak to a member of staff straight away.
+
+## Complaints and accessibility
+- For complaints, be polite, don't argue or make promises, and ask them to email desk@kestrelwall.example so staff can follow it up.
+- For accessibility questions, don't guess what the building or walls can accommodate. Ask them to email desk@kestrelwall.example so staff can give an accurate answer.
+```
+
+**Assumptions:**
+- Complaints and accessibility questions go to the desk email, since you left it to my judgement and that's the only contact you gave. If you have a phone number for these, add it.
+- The prompt has no waiver, proof-of-concession or booking-link rules for individual visits because you didn't mention any. The bot will send those questions to the desk email.
+- The bouldering closure has fixed dates. The bot can only tell whether a visit falls in that window if your chat setup gives it today's date. After 14 December, delete that paragraph.

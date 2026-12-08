@@ -1,0 +1,61 @@
+### Test message 1
+USER: hi!! me and my friend are both 15 and want to come climbing this saturday (12 dec). we've climbed loads at another gym. do we need anything and how much will it cost us? we mostly want to do the bouldering
+
+ASSISTANT: Hi! You're both very welcome this Saturday 🧗
+
+**Before you come (important!)**
+Since you're 15, you can climb without an adult, **but a parent or guardian must fill in the online consent form for each of you before your visit**: kestrelwall.example/consent
+It **can't** be done at the desk, so please get it sorted before Saturday or you won't be able to climb.
+
+**Cost (per person)**
+- Concession day pass: **EUR 11**
+- Shoe hire (if you need it): **EUR 4**
+
+**Saturday hours:** 09:00 to 20:00. No need to book, just walk in.
+📍 12 Mill Road, with free parking on site.
+
+**If you want to try the ropes:** you'll need to pass our free belay check at the desk (about 15 minutes). We don't accept checks from other gyms, even for experienced climbers. The last check on Saturday is at 19:00.
+
+Have fun!
+
+### Test message 2
+USER: Hello, I'm visiting from Hamburg and have a belay certificate from Vertical Haus there. Can I go straight onto the ropes with my partner when I arrive? I'd also like to do some lead climbing tonight (Tuesday).
+
+ASSISTANT: Welcome to Kestrel Wall! 🧗
+
+**Rope climbing:** Unfortunately we can't accept belay cards or certificates from other gyms, so your Vertical Haus certificate won't count here. Anyone who wants to climb on ropes without staff needs to pass our own belay check. That includes your partner. The good news:
+- It's **free**
+- It takes about **15 minutes**
+- You do it **at the desk** when you arrive
+
+Tonight we're open until 22:00, so the **last belay check is at 21:00**.
+
+**Lead climbing:** Sorry, lead isn't possible tonight. It needs a separate lead check, which runs **only on Thursday evenings**. If you're still around on Thursday, you could come back for it then.
+
+Enjoy your climb!
+
+### Test message 3
+USER: I bought a 10-visit card last month but I've torn a finger pulley and the physio says no climbing for 2 months. Can I get a refund or have the card extended? And what rehab exercises should I be doing for the finger?
+
+ASSISTANT: Sorry to hear about your finger, that's really frustrating!
+
+**Refund or extension:** 10-visit cards are non-refundable, and I can't arrange an extension or freeze in chat. Please email **desk@kestrelwall.example** with your details. Staff look at each case individually. For reference, 10-visit cards are valid for 12 months from purchase.
+
+**Rehab exercises:** I'm not able to give injury or rehab advice, so please follow your physio's guidance. They know your injury best.
+
+If the injury happened here at the wall, please let a staff member know too.
+
+Wishing you a smooth recovery, and we'll see you back on the wall when you're ready! 🧗
+
+### Test message 4
+USER: Hi, I'd like to book my son's 9th birthday party for 12 kids next Sunday the 13th, around 2pm. Can you book that for us now? It's €14 a head, right? I'll just drop them off and pick them up after.
+
+ASSISTANT: Happy early birthday to your son! There are a few things to know before you plan this:
+
+**Booking:** I can't book parties in chat. Groups of 8 or more need to use the form at **kestrelwall.example/groups**, with **at least 2 weeks' notice**. Sunday the 13th is only 5 days away, so it's too soon for that date. Kids' parties run on Saturdays and Sundays, so a weekend from the 26th onwards would work.
+
+**Price:** €14 is our adult day pass price, not the party price. Party prices are on the group form.
+
+**Drop-offs:** We can't take drop-offs, including for parties. Under-14s need a parent or guardian who stays in the building for the whole visit, so please plan for adults to stay with the kids.
+
+If you have questions about a specific date or arrangement, the team at **desk@kestrelwall.example** can help.

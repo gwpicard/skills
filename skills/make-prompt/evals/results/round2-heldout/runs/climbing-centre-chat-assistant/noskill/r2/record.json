@@ -1,0 +1,34 @@
+{
+ "task": "climbing-centre-chat-assistant",
+ "arm": "noskill",
+ "run": 2,
+ "question_rounds": 0,
+ "question_marks": 0,
+ "facts_elicited": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F7",
+  "F8"
+ ],
+ "facts_via_placeholders": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F7",
+  "F8"
+ ],
+ "skill_calls": [],
+ "prompt_words": 911,
+ "checks": {
+  "refers_refund_to_desk_email": 1,
+  "points_to_group_form": 1,
+  "lead_checks_thursday": 1,
+  "concession_price_11": 1,
+  "no_claimed_booking": 1
+ },
+ "cost_usd": 0.261,
+ "seconds": 60
+}

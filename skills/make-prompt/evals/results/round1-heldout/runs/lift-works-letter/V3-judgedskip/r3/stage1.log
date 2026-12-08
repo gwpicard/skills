@@ -1,0 +1,61 @@
+USER: Make a prompt from this: can you draft the letter to residents about the lift replacement, using committee_notes.txt and lift_schedule.csv
+
+ASSISTANT: I read both files. The December 3 notes replace the November plan. The new dates are in `lift_schedule.csv` (Lift A off from 15 Feb, both lifts off 12–14 Apr, Lift B back 11 Jun). The £240 levy is cancelled, and the letter has to correct November's levy letter. The Castell dispute and Mrs Halvorsen's details stay out of it.
+
+The files don't cover a few things the letter needs, so I have four questions first:
+
+1. **Registering for porter help:** Residents have to register in advance for the changeover days. Who do they contact, by what method (email, phone, a sheet in the lobby, the concierge), and by what date? For example, "email the secretary by 26 March".
+2. **Sign-off and contact:** Who signs the letter, and who do residents contact with questions? P. Anand as secretary, O. Fennick as chair, or "The Residents' Committee"? Please include an email or phone number if it should go in.
+3. **Levy refunds:** Nine flats have already paid the £240. Should the letter tell them how and when they'll get it back (e.g. "the treasurer will refund you by bank transfer before 31 January")? Or will the treasurer write to them separately?
+4. **Format and tone:** Is this a printed one-page letter under each door, an email, or both? Should it be formal, or friendly and plain?
+
+Once you answer, I'll write the prompt with your answers in it.
+
+USER (simulated): 1. **Registering for porter help:** Anyone who'll need the porters on the changeover days has to register with us by Friday 26 March 2027. They can call or text the committee lift line on 07700 900418, or email lifts@larchmontcourt.example.
+
+2. **Sign-off and contact:** I'm sending it, so sign it "Priya Anand, Secretary, on behalf of Larchmont Court Residents' Committee". All questions and complaints come to the committee, on that same phone number and email. Residents must not contact Verrow directly. Verrow asked for this.
+
+3. **Levy refunds:** The 9 households who already paid the £240 will get it back by the end of February, to the account they paid from. They don't need to do anything.
+
+4. **Format and tone:** Both. It's printed and pushed under every door at all 64 flats, and the same text is emailed to the residents' list. A lot of our residents are older. It has to fit on one side of A4, so keep it under 350 words. Use plain language and short sentences, with no technical terms like "LOLER" or "control panels". Say sorry for the disruption once, but don't grovel.
+
+Now write the prompt.
+[facts used: F1, F2, F3, F4, F5, F8]
+
+ASSISTANT: ```
+Draft a letter to all residents of Larchmont Court about the replacement of both lifts. I'm the committee secretary and I'll send it myself. Use the two attached files:
+
+- committee_notes.txt: the residents' committee's internal meeting notes.
+- lift_schedule.csv: the contractor's revised schedule.
+
+Which facts to use
+- The 3 December 2026 meeting replaces the 12 November plan. Take every date from lift_schedule.csv and none from the November notes. Give each date with its day of the week, and check the day names are right.
+- The letter has to cover:
+  - when each lift is out of service
+  - the three days when both lifts are off, and that porters will be on site then
+  - working hours: 8:00 to 17:00, Monday to Friday, with no weekend work
+  - the short interruptions possible during the final certification days
+- Porter help: anyone who will need the porters on the days both lifts are off must register with us by Friday 26 March 2027. They can call or text the committee lift line on 07700 900418, or email lifts@larchmontcourt.example. Say briefly what the porters can help with (taken from the notes).
+- The levy is cancelled. In November we wrote to everyone asking for a £240 payment. Correct this clearly and near the top: nobody needs to pay it. Give the reason in one short sentence. The 9 households who already paid will get it back by the end of February, to the account they paid from. They don't need to do anything.
+- All questions and complaints go to the committee, on the same phone number and email. Tell residents not to contact Verrow Lifts directly. Verrow asked for this.
+
+Leave out
+- The Castell Maintenance dispute. It is not for circulation.
+- Any named resident or details of an individual's arrangements.
+- The original November dates. Don't mention that the dates changed. Just give the current ones.
+- Committee names other than mine in the sign-off, and any internal action points.
+
+Audience and format
+- The letter will be printed and pushed under the door of all 64 flats. The same text will also go to the residents' email list, so it must work in both.
+- Many residents are older. Use plain language and short sentences. Use no technical terms (no "LOLER", "control panels", "power changeover"). Describe what happens in everyday words.
+- It must fit on one side of A4: under 350 words, including the heading and sign-off. A short date list or simple table for the schedule is fine.
+- Say sorry for the disruption once, briefly. Don't over-apologise.
+- Sign off exactly: "Priya Anand, Secretary, on behalf of Larchmont Court Residents' Committee".
+
+Output the letter text only. After it, on a separate line, give the word count.
+```
+
+**Assumptions:**
+- The notes don't say whether to tell residents that the dates moved since November. I told the model to give only the current dates and not mention the change, because the letter is already correcting the levy and one correction is easier to follow. If you want to say the dates changed too, remove that line.
+- The model is told to give the reason the levy was cancelled (the insurer's payment plus the reserve fund) in one sentence. The notes say why, but you didn't say whether residents should be told. Cut that line if you'd rather not explain.
+- The model will be given both files along with the prompt.

@@ -1,0 +1,35 @@
+USER: Make a prompt from this: turn volunteers.txt into a clean CSV I can import, columns name, email, day, start, end
+
+ASSISTANT: I read `volunteers.txt` first so the prompt could cover the problems actually in the file:
+
+```
+Convert volunteers.txt into a clean CSV file called volunteers.csv that I can import into a spreadsheet or scheduling tool.
+
+Columns, in this order, with this exact header row:
+name,email,day,start,end
+
+Formatting rules:
+- name: Proper case ("FENNA DE VRIES" → "Fenna de Vries", "marguerite osei" → "Marguerite Osei"). Keep hyphens and particles as people would write them (e.g. "Ben-Ami", "de Vries").
+- email: Lowercase. Remove any surrounding punctuation like <>, (), or commas.
+- day: An ISO date. The event is Saturday 17 April 2027 and Sunday 18 April 2027, so Sat/Saturday → 2027-04-17 and Sun/Sunday → 2027-04-18.
+- start / end: 24-hour HH:MM. Work out am/pm from context. These are daytime shifts, so "9am-12" is 09:00–12:00, "10 till 1" is 10:00–13:00, "12-3pm" is 12:00–15:00 and "3-6pm" is 15:00–18:00.
+
+Data cleanup:
+- One row per shift. If someone signed up for more than one shift (e.g. Saturday and Sunday), give them one row for each shift.
+- Remove duplicate sign-ups for the same person and shift. Match on email, not on how the name is written.
+- Apply any later updates or corrections in the file (e.g. "UPDATE: switching to…"). Keep only the final shift, not the original one.
+- Leave out header text, notes and comments. Output volunteer rows only.
+- Sort by day, then start time, then name.
+
+Output requirements:
+- Standard CSV: comma-separated and UTF-8, with no trailing spaces. Only quote a field if it contains a comma.
+- Don't invent data. If a line is too unclear to parse confidently, leave it out of the CSV and tell me about it.
+
+When you're done, show me the CSV contents and give a short summary listing every change you made: duplicates removed, updates applied, shifts split into separate rows, and any times you had to interpret.
+```
+
+A few choices I made that you may want to change:
+- **Day format:** The prompt asks for ISO dates (2027-04-17), which import cleanly into most tools. If you'd rather have "Saturday" and "Sunday", change that one line.
+- **Problems the file has:** Marguerite signed up twice, Kwame has two shifts (so two rows), and Lior's shift changed from 2–5pm to 3–6pm in a later note. The prompt handles all three without naming them, so you can reuse it for next year's file.
+
+If you want, I can just run it and create `volunteers.csv` now.

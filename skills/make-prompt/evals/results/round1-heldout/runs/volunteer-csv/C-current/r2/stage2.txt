@@ -1,0 +1,22 @@
+I couldn't save a file because I can only read files in this session, so here is the CSV to copy:
+
+```csv
+name,email,day,start,end
+Marguerite Osei,marguerite.osei@example.org,2027-04-17,09:00,12:00
+Kwame Asante,kwame.asante@example.com,2027-04-17,12:00,15:00
+Tomasz Wilk,tomek.wilk@example.net,2027-04-17,12:00,15:00
+Dev Raman,dev.raman@example.org,2027-04-17,14:30,17:00
+Fenna de Vries,fenna.devries@example.org,2027-04-17,15:00,18:00
+Aiyana Redcloud,aiyana.r@example.net,2027-04-18,09:30,12:30
+Ines Carvalho,ines.c@example.com,2027-04-18,10:00,13:00
+Kwame Asante,kwame.asante@example.com,2027-04-18,12:00,15:00
+Hollis Bright,hbright@example.com,2027-04-18,13:00,16:00
+Lior Ben-Ami,lior.benami@example.org,2027-04-18,15:00,18:00
+```
+
+**Lines I couldn't read with confidence:** None. I read the times that didn't say am or pm as daytime hours: "9am-12" is 09:00–12:00 and "10 till 1" is 10:00–13:00.
+
+**Duplicates and updates:**
+- **Duplicate merged:** Marguerite Osei signed up for Sat 09:00–12:00 twice (line 8 repeats line 4), so she has one row.
+- **Update applied:** Lior Ben-Ami's 2 Dec update changed their shift from Sun 14:00–17:00 to Sun 15:00–18:00. Only the new shift is included.
+- **Not a duplicate:** Kwame Asante signed up for two shifts (Sat 12:00–15:00 and Sun 12:00–15:00), so he has two rows.

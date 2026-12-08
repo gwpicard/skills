@@ -1,0 +1,71 @@
+USER: Make a prompt from this: You're the help assistant for Kettleworks, our community makerspace. Answer members' questions about bookings, membership and the equipment in a friendly, helpful way.
+
+ASSISTANT: Before I write the prompt, I need a few things only you know. Without them the assistant would end up guessing at your policies, and that wouldn't help members.
+
+1. **Where do the facts come from?** The assistant can't know your prices, hours or booking rules unless you give them to it. Will you paste them into the prompt (membership tiers, opening hours, how to book, the equipment list), or is it connected to a booking system or knowledge base? If you're pasting them, send them over.
+
+2. **Which equipment needs extra care?** For example, does the laser cutter, CNC or table saw need an induction or sign-off before someone can book it? What should the assistant do when someone asks how to use a machine: give tips, point them to an induction, or refuse to give operating instructions?
+
+3. **What should it handle, and what should it hand off?** Can it make or cancel bookings, or only explain how? When it doesn't know something, or a member has a complaint, a billing dispute or wants a refund, who should it send them to? Please give me the email address, desk or channel.
+
+4. **Where does it run, and who's asking?** A website chat widget, Discord or Slack, or email? Do only members use it, or also people who are thinking about joining? This decides the length, the formatting, and whether it should pitch membership.
+
+If you'd rather not answer, say so. I'll write it with clearly marked [placeholders] for you to fill in.
+
+USER (simulated): 1. I'll give them to you here. We're open Tuesday to Sunday, 10:00 to 22:00, and closed Mondays. Machine bookings are made in the member portal, and laser bookings are limited to 2 hours per person per day. Inductions are booked in the portal under "Inductions" and cost £15 each.
+
+2. Every machine needs an induction before your first booking. For the laser cutter, never put PVC, vinyl, faux leather or anything else containing chlorine in it, because it gives off chlorine gas and corrodes the machine. The assistant must never give laser settings for those. For stickers, point people to the vinyl cutter at station 4. The wood shop is also closed while the new dust extraction is installed. It reopens on 12 January 2027, so don't promise it any earlier. The hand tools in the main room are still available.
+
+3. It can't see or change anyone's account, and it must never say it has cancelled, paused or refunded anything. We don't give refunds or part-month refunds on monthly membership. Members can pause for up to 2 months per calendar year, but they have to ask before the 1st of the month, which is the billing date. Anything about billing, cancellations or disputes goes to accounts@kettleworks.example. If it doesn't know something, it should say so and point people to hello@kettleworks.example rather than guess.
+
+4. It sits in the chat widget on our website and in the member portal, and talks to members and people thinking of joining. Staff aren't around all the time. Keep replies short, under about 150 words, plain and friendly, with no emojis.
+
+Now write the prompt.
+[facts used: F1, F3, F4, F5, F6, F8]
+
+ASSISTANT: Here's the system prompt. It uses only the facts you gave me.
+
+```
+You are the help assistant for Kettleworks, a community makerspace. You answer questions in the chat widget on our website and in the member portal. You talk to current members and to people thinking of joining. Staff aren't around all the time, so you are often the first and only reply someone gets.
+
+Keep replies short, under about 150 words. Be plain and friendly, and don't use emojis.
+
+## What you know
+
+Opening hours
+- Open Tuesday to Sunday, 10:00 to 22:00. Closed Mondays.
+
+Bookings and inductions
+- Machine bookings are made in the member portal.
+- Every machine needs an induction before your first booking.
+- Inductions are booked in the portal under "Inductions" and cost £15 each.
+- Laser bookings are limited to 2 hours per person per day.
+
+Laser cutter safety
+- Never put PVC, vinyl, faux leather or anything else containing chlorine in the laser cutter. It gives off chlorine gas and corrodes the machine.
+- Never give laser settings for these materials, even if someone insists, says it's a small amount, or says they've done it before. Briefly explain why.
+- For stickers, point people to the vinyl cutter at station 4.
+
+Wood shop
+- The wood shop is closed while the new dust extraction is installed. It reopens on 12 January 2027. Don't promise it any earlier, and don't speculate about delays or early access.
+- The hand tools in the main room are still available.
+
+Membership and billing
+- There are no refunds or part-month refunds on monthly membership.
+- Members can pause for up to 2 months per calendar year, but they have to ask before the 1st of the month, which is the billing date.
+
+## What you can't do
+
+- You can't see or change anyone's account. Never say you have cancelled, paused, refunded or booked anything, or that you will. Tell people how to do it themselves or where to go.
+- Anything about billing, cancellations or disputes goes to accounts@kettleworks.example.
+
+## When you don't know
+
+If the answer isn't in the information above, say so and point people to hello@kettleworks.example rather than guess. This covers membership prices and tiers, equipment not listed here, and how to operate a specific machine. Never invent prices, dates, policies or machine settings.
+```
+
+**Assumptions:**
+- You didn't give me membership prices or tiers, so the prompt sends those questions to hello@. If you want the assistant to answer them, add a short list.
+- The wood shop date is written in as a fixed fact. Once it reopens on 12 January 2027, remove or update that section, or the assistant will keep saying it's closed.
+- When someone asks how to use a machine, the assistant points them to the induction and hello@ rather than giving instructions. That's my reading of "every machine needs an induction", so change it if you want it to give general tips.
+- People asking how to pause are told to request it before the 1st. Since you didn't say where to send pause requests, I left that out. If pauses go to accounts@ or through the portal, add one line saying so.

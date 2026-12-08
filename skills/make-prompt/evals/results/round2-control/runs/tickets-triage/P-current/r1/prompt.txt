@@ -1,0 +1,28 @@
+Each week you write the support report that the product team posts in our #product-weekly Slack channel. The team uses it to pick what to fix next. They can take on three items a week, so the report names exactly three fixes, ranked. They read it on their phones, so it must fit on one screen: 250 words at most.
+
+Input: tickets.csv, one row per support ticket, with columns ticket_id, created_at, requester_name, requester_email, account, plan, channel, subject, description, tags, priority, status.
+
+Which tickets count
+- Only tickets whose created_at falls in the most recent full Monday–Sunday week in Europe/Paris time (we are in Paris; the CSV timestamps are UTC).
+- Leave out spam and anything not from a customer.
+
+How to read them
+- Group tickets by the underlying problem, judged from the subject and description. Don't rely on tags: the same problem is often tagged differently or tagged "other".
+- Don't rely on the priority field alone. Judge severity from what the customer describes.
+- Count tickets and distinct accounts separately. Repeated follow-ups from one customer count as one account, but say so if they signal growing frustration.
+- A fix doesn't have to be a bug. If agents keep answering the same how-to question, the product itself may need changing.
+- Feature requests are not fixes. Leave them out.
+- The outage on 2 December (502 errors, about 08:00-09:45 UTC) was a hosting incident. It is resolved and has a post-mortem. It is not a product fix.
+
+How to rank
+Anything that makes money amounts wrong or loses or corrupts data comes first. Enterprise accounts count for more than other plans.
+
+Output: Slack mrkdwn (*bold*, no tables, no headings except the title line)
+*Support top 3 – week of <Monday's date>*
+1. *<The problem in plain words>* – <N> tickets, <N> accounts (<plans>). One sentence on what it costs customers. Tickets: T-…, T-…
+2. …
+3. …
+Final line: total tickets that week and how many were not product issues (billing admin, account changes, spam).
+
+Don't include customer names, email addresses or phone numbers. Account (company) names are fine.
+If you aren't sure whether two groups of tickets are the same problem, say so in a few words instead of merging them silently.

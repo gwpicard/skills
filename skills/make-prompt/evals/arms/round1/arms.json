@@ -1,0 +1,5 @@
+[{"name": "raw", "type": "raw"},
+ {"name": "noskill", "type": "noskill"},
+ {"name": "C-current", "type": "skill", "skill_file": "C.SKILL.md"},
+ {"name": "V2-nochecklist", "type": "skill", "skill_file": "V2.SKILL.md"},
+ {"name": "V3-judgedskip", "type": "skill", "skill_file": "V3.SKILL.md"}]

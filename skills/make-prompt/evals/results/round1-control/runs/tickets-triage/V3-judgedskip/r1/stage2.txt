@@ -1,0 +1,33 @@
+I used tickets from *Mon 30 Nov – Sun 6 Dec 2026* in Paris time. Paris is on winter time then (UTC+1), so that's 29 Nov 23:00 UTC to 6 Dec 23:00 UTC. Because of the time shift, T-4107 (Sunday 23:40 UTC, which is Monday in Paris) is in, and T-4166 is out. The Android crash tickets (T-4167, T-4168) and the payment-reminder tickets fall outside the week. The draft is about 215 words:
+
+---
+
+*What to fix first: Mon 30 Nov – Sun 6 Dec 2026*
+
+*1. VAT is calculated on the price before discount*
+Broken: When a line has a discount, VAT is still charged on the full price, so invoice totals are wrong.
+Why #1: Money amounts are wrong on invoices already sent to clients. One account needs about 40 credit notes, and another calls it a compliance problem. Two Enterprise accounts are affected.
+Accounts: 4, including Enterprise *Halvorsen Group* and *Meridian Freight*
+Tickets: T-4119, T-4137, T-4150, T-4160
+
+*2. Bank feed imports transactions twice after a reconnect*
+Broken: When a bank connection drops and is reconnected, up to 30 days of transactions are imported again.
+Why #2: Corrupts ledger data and makes reconciliation impossible. It affects the most accounts this week, but only one Enterprise. Verda Foods has followed up twice.
+Accounts: 6, including Enterprise *Castellan Health*
+Tickets: T-4107, T-4110, T-4116, T-4121, T-4142, T-4146, T-4157
+
+*3. PDF export cuts off long item descriptions*
+Broken: Invoice PDFs cut item descriptions off after two lines, so clients receive incomplete invoices.
+Why #3: No money or data loss, but clients see it and it's escalating. Brightwell Logistics has filed 6 tickets and is now marking them urgent after their biggest client complained.
+Accounts: 2 (no Enterprise)
+Tickets: T-4113, T-4117, T-4136, T-4141, T-4155, T-4162, T-4143
+
+*Known:* Dark-mode contrast in reports (12 tickets this week) is scheduled for next sprint.
+*Usability:* 6 accounts, including Halvorsen Group, asked how to add a second VAT number. The Entities setting seems hard to find.
+
+---
+
+**How I ranked them:**
+- **#1 vs #2:** Both are rule-1 problems (wrong money amounts and corrupted data). The VAT bug ranks first because it affects two Enterprise accounts and the bank bug affects one, even though the bank bug reaches more accounts overall.
+- **Left out:** the 2 Dec 502 outage tickets, spam, billing and account admin requests, and Xero and mobile dark-mode feature requests.
+- **Privacy:** No customer names, emails or phone numbers are included. Several tickets had them in their descriptions.

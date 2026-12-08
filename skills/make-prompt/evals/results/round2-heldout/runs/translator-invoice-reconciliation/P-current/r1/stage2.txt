@@ -1,0 +1,56 @@
+# November 2026 translator invoices: payment run (Friday)
+
+I checked 15 invoices against the job log. 14 are dated on or before 30 Nov and go in this run. 1 is dated after the cutoff and goes in Next run.
+
+**Total to pay in this run: €3,058.77**
+
+## Pay as invoiced: €2,061.77
+
+| Invoice | Translator | Job ref | Amount (EUR) |
+|---|---|---|---|
+| INV-T-01 | Ilse Brandvold | J-4101 | 352.00 |
+| INV-T-02 | Tomasz Wierzba | J-4102 | 540.00 |
+| INV-T-03 | Aiko Nakahara-Lund (invoiced as "A. Nakahara Lund") | J-4103 | 256.80 |
+| INV-T-05 | Saoirse Mulcahy | J-4105 | 159.12 (invoiced £136.00 × 1.17) |
+| INV-T-07 | Tomasz Wierzba | J-4107 | 208.00 |
+| INV-T-09 | Ilse Brandvold | J-4108 | 247.50 |
+| INV-T-12 | Saoirse Mulcahy | J-4111 | 298.35 (invoiced £255.00 × 1.17) |
+
+Notes:
+- **INV-T-01 and T-09:** Ilse's agreed rate is €0.11 and was applied. T-09 includes rush, and the log says rush = yes: 1,800 × 0.11 = 198.00 + 25% = 247.50.
+- **INV-T-02:** rush is in the log: 5,400 × 0.08 = 432.00 + 108.00 = 540.00.
+- **INV-T-03:** she billed 2,140 words against 2,100 in the log, which is 1.9% over. That's within 2%, so the invoiced count stands.
+- **INV-T-12:** rush is in the log: 2,400 × £0.085 = £204.00 + £51.00 = £255.00, then × 1.17 = €298.35.
+
+## Pay adjusted amount: €997.00
+
+| Invoice | Translator | Job ref | Invoiced | Pay (EUR) | What changed |
+|---|---|---|---|---|---|
+| INV-T-04 | Rafael Quintero | J-4104 | €581.00 | **546.00** | Billed 8,300 words but the log has 7,800 (6.4% over, above the 2% limit). Paid on log words: 7,800 × 0.07 = 546.00 |
+| INV-T-10 | Rafael Quintero | **J-4109** (invoice says J-4190) | €231.00 | **231.00** | Amount unchanged, only the job ref is wrong. J-4190 isn't in the log. J-4109 matches on translator, words (3,300) and rate (0.07), and has no other invoice: 3,300 × 0.07 = 231.00 |
+| INV-T-11 | Aiko Nakahara-Lund | J-4110 | €135.00 | **108.00** | Rush surcharge removed because the log says rush = no: 900 × 0.12 = 108.00 |
+| INV-T-13 | Dmitri Olenko | J-4112 | €280.00 | **112.00** | Client cancelled on 18 Nov after the translator had started, so a 40% kill fee applies: 3,500 × 0.08 = 280.00 × 40% = 112.00 |
+
+## Hold: €948.00 invoiced, nothing paid
+
+| Invoice | Translator | Job ref | Invoiced | Reason |
+|---|---|---|---|---|
+| INV-T-06 | Dmitri Olenko | J-4106 | €320.00 | Client cancelled on 2 Nov, before work began. Nothing is payable. |
+| INV-T-08 | Tomasz Wierzba (invoiced as "T. Wierzba") | J-4107 | €208.00 | Duplicate of INV-T-07 (same job, words and amount), which is being paid above. |
+| INV-T-14 | Rafael Quintero | J-4113 | €420.00 | Job not delivered yet (in progress, due 11 Dec 2026). Pay once it's delivered. Words and rate match the log, so €420.00 would be payable. |
+
+## Next run
+
+| Invoice | Translator | Job ref | Date | Invoiced | Would pay | Adjustment |
+|---|---|---|---|---|---|---|
+| INV-T-15 | Tomasz Wierzba | J-4114 | 2 Dec 2026 | €106.00 | **€96.00** | The invoice total is wrong: 1,200 × 0.08 = 96.00. Words and rate match the log, there's no rush, and the job is delivered. |
+
+## Records to fix
+
+1. **INV-T-10:** the job ref should be J-4109, not J-4190.
+2. **Job log, Ilse Brandvold:** the rate still shows €0.09. It should be €0.11 from October 2026 (affects J-4101 and J-4108).
+3. **Job log, Saoirse Mulcahy:** the log shows €0.10/word, but she invoices at £0.085 by agreement. Worth recording the GBP rate so her invoices don't look like mismatches.
+4. **INV-T-08:** tell Tomasz Wierzba it's a duplicate of INV-T-07 and won't be paid.
+5. **INV-T-06:** tell Dmitri Olenko that J-4106 was cancelled before work began and isn't payable. Also tell him that INV-T-13 is being paid as a 40% kill fee, not the full amount.
+6. **INV-T-04 and INV-T-11:** tell Rafael Quintero and Aiko Nakahara-Lund the reasons for the reductions (over-billed words, and a rush charge the log doesn't show).
+7. **Name variants:** "A. Nakahara Lund" and "T. Wierzba" were treated as Aiko Nakahara-Lund and Tomasz Wierzba, since the job refs and jobs match. Ask both to use their full names on invoices.

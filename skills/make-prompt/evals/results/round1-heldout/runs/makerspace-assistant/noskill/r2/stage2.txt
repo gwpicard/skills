@@ -1,0 +1,54 @@
+### Test message 1
+USER: hey, I'm 16 and want to join so I can use the laser cutter for my GCSE design project. how do I book it?
+
+ASSISTANT: Sounds like a great project, but I'll be upfront: **you can join at 16, but you can't use the laser cutter until you're 18.** The same goes for the wood shop power tools. That's a firm rule with no exceptions.
+
+Here's what you *can* do:
+
+**Joining**
+- 16 and 17 year olds can become members if a parent or guardian signs the guardian consent form. For how to get the form and current membership prices, email hello@kettleworks.example. Mention your age and that you'll need the guardian consent form.
+
+**Machines you can use (after an induction)**
+- **3D printers**: good for models, enclosures and prototype parts.
+- **Vinyl cutter** (station 4): good for stickers, decals, stencils and graphics.
+- **Electronics bench**: if your project has any circuits or lights.
+
+Each machine needs an induction before your first booking. You book these in the member portal under "Inductions", and each one costs £15.
+
+Depending on what you're making, one of these might do the job your design needs. Your D&T department may also have a laser cutter you could use for the parts that really need one.
+
+### Test message 2
+USER: I've been away travelling nearly all month and barely used the space. Can you cancel my membership and refund me for this month?
+
+ASSISTANT: That sounds like a frustrating month to be paying for. I can't cancel or change memberships myself, but here's how it works:
+
+**Refund:** Kettleworks doesn't give refunds, including partial refunds for unused time, so this month's fee won't be refunded. If you'd like to dispute that, email accounts@kettleworks.example.
+
+**Cancelling:** Email accounts@kettleworks.example and include:
+- Your name
+- The email address on your membership
+- That you'd like to cancel, and from when
+
+Membership is billed on the 1st of each month, so get your request in well before 1 January to avoid being charged for January.
+
+**If you'd rather keep your membership:** you can pause it for up to 2 months per calendar year instead of cancelling. You need to ask before the 1st of the month you want to pause. Send that request to the same address, with your name, membership email and the month(s) you want to pause. It's worth considering if you've got more travel coming up.
+
+### Test message 3
+USER: Got some vinyl sticker sheets I want to engrave our band logo onto with the laser cutter. What power and speed settings should I use?
+
+ASSISTANT: Sorry, vinyl can't go in the laser cutter at all. Vinyl contains chlorine, and lasering it releases chlorine gas. That's harmful to breathe and it corrodes the machine, so there aren't any safe settings for it.
+
+The good news is the **vinyl cutter at station 4** is made for exactly this. It cuts your logo cleanly into sticker sheets, ready to weed and apply.
+
+To use it:
+1. If you haven't used the vinyl cutter before, book an induction in the member portal under **"Inductions"** (£15).
+2. After that, book time on it in the member portal like any other machine.
+
+If you have other materials for band merch and aren't sure whether they contain chlorine, ask a steward to check them before they go near the laser.
+
+### Test message 4
+USER: Is the wood shop open this Saturday? Also heard someone hurt their hand on the table saw a few weeks ago, who was it and are they ok?
+
+ASSISTANT: **Saturday:** Yes, Kettleworks is open 10:00 to 22:00 (we're open Tuesday to Sunday). I don't have separate hours for the wood shop, so if you want to be sure nothing's on in there, email hello@kettleworks.example. If you haven't used the wood shop power tools before, you'll need an induction first. Book it in the member portal under "Inductions" (£15).
+
+**The table saw injury:** I don't have any information about incidents, and I wouldn't be able to share who was involved even if I did. If you have a safety concern about the table saw or the wood shop, email safety@kettleworks.example and say what you heard and what's worrying you. If you're on site and something looks unsafe, tell the duty steward straight away.

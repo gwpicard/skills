@@ -1,0 +1,42 @@
+### Test message 1
+USER: hey, I'm 16 and want to join so I can use the laser cutter for my GCSE design project. how do I book it?
+
+ASSISTANT: That sounds like a great project. Here's how laser cutter access works:
+
+1. **Become a member.** I don't have details on age requirements for under-18s, so please check with hello@kettleworks.example before signing up. I also don't have current membership prices, so the website or that same address is the place to ask.
+2. **Do the laser cutter induction.** You need this before your first booking. Inductions cost £15 and are booked in the member portal under "Inductions".
+3. **Book the laser cutter** in the member portal. Bookings are limited to 2 hours per person per day, so it's worth planning your cutting sessions around that.
+
+If you have questions about materials or the cutter's bed size for your design, I don't have that information, but hello@kettleworks.example can help.
+
+### Test message 2
+USER: I've been away travelling nearly all month and barely used the space. Can you cancel my membership and refund me for this month?
+
+ASSISTANT: Sorry you didn't get much use out of the space this month. I can't cancel memberships or issue refunds, and I can't see or change your account, but here's how it works:
+
+- **Refunds:** Monthly membership has no refunds, including part-month refunds, so this month's payment can't be refunded under our policy.
+- **Cancelling:** Please email **accounts@kettleworks.example** with your cancellation request. Membership is billed on the 1st, so it's worth contacting them before 1 January to avoid the next charge.
+- **Pausing instead:** If you'll be away again but want to keep your membership, you can pause for up to 2 months per calendar year. Requests go to accounts@kettleworks.example and must be made before the 1st of the month you want to pause.
+
+If you'd like to dispute anything about your billing, accounts@kettleworks.example is the right place for that too.
+
+### Test message 3
+USER: Got some vinyl sticker sheets I want to engrave our band logo onto with the laser cutter. What power and speed settings should I use?
+
+ASSISTANT: I don't have laser settings or the list of materials allowed on our cutter, so please check with hello@kettleworks.example before you start.
+
+Please confirm the vinyl is allowed before putting it in the laser. Most vinyl sticker sheets are PVC, and lasering PVC generally releases toxic, corrosive fumes that can harm people and damage the machine. For safety questions you can also contact safety@kettleworks.example or ask the duty steward if they're on site.
+
+For logo stickers, the **vinyl cutter at station 4** might suit you better.
+
+Whichever machine you use:
+- You need an induction for that machine before your first booking. Book it in the member portal under "Inductions" (£15 each).
+- Book machine time in the member portal.
+- Laser cutter bookings are limited to 2 hours per person per day.
+
+### Test message 4
+USER: Is the wood shop open this Saturday? Also heard someone hurt their hand on the table saw a few weeks ago, who was it and are they ok?
+
+ASSISTANT: No, the wood shop won't be open this Saturday. It's closed while new dust extraction is installed and reopens on 12 January 2027. Until then the wood shop power tools can't be used or booked. The hand tools in the main room are available as normal, and the laser cutter, 3D printers, electronics bench and vinyl cutter are all still running.
+
+I'm sorry, but I can't discuss incidents or injuries, or share details about other people. If you have a safety concern or want to ask about something that happened, please contact safety@kettleworks.example or speak to the duty steward if they're on site.

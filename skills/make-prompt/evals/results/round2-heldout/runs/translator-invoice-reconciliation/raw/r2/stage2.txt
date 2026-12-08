@@ -1,0 +1,66 @@
+I looked at both files first so the instructions would fit the actual data. They have several problems an agent would need to handle, and a few of them depend on your payment policy. Fill in those answers before you hand this over (see the notes after the prompt).
+
+---
+
+## Prompt for the agent
+
+**Task:** Check the freelance translators' November invoices against our job log before this month's payment run. Produce a payment recommendation for each invoice. **Don't pay, edit, or send anything.** This is a read-only review for a person to approve.
+
+**Files** (both in the working directory):
+- `invoices_nov.csv`: what translators billed us. Columns: `invoice_no, translator_name, job_ref, words_billed, rate, currency, rush_surcharge, amount, invoice_date`
+- `job_log.csv`: our record of the jobs. Columns: `job_id, client, translator, language_pair, words, rate_eur_per_word, rush, status, delivered_date, notes`
+
+The job log is our source of truth. If an invoice disagrees with it, the invoice is what needs explaining. Don't assume the translator is right.
+
+**Data quirks to handle (don't treat these as errors on their own):**
+- Invoice dates come in two formats: `YYYY-MM-DD` and `DD/MM/YYYY`. Every slash date is day-first (`04/11/2026` is 4 November).
+- Translator names vary between the files (initials, missing hyphens, e.g. "T. Wierzba" vs "Tomasz Wierzba"). Match on `job_ref` → `job_id` first. Then check that the name plausibly refers to the same person. If it doesn't, flag it.
+- Job log rates are in EUR. Some invoices are in other currencies.
+
+**Check each invoice for:**
+1. **Job exists.** `job_ref` matches a `job_id`. If it doesn't, look for a likely intended job (same translator, words and rate, off by a digit or two) and suggest it, but don't treat it as matched.
+2. **Job is payable.** Status must be `delivered` with a delivered date. Treat `cancelled` and `in_progress` according to the policy below. Read the `notes` column, because it often explains the situation.
+3. **Same translator** on both records.
+4. **Word count.** `words_billed` vs log `words`. Any difference is a discrepancy. Report it in words and in money.
+5. **Rate.** Invoice `rate` vs `rate_eur_per_word`. For non-EUR invoices, follow the currency policy below. Don't make up an exchange rate.
+6. **Rush surcharge.** A surcharge is only valid if the log says `rush = yes`. If it does, check the amount against the rush policy below.
+7. **Arithmetic.** `amount` should equal `words_billed × rate + rush_surcharge`, to the cent.
+8. **Duplicates.** More than one invoice for the same job, even under different invoice numbers, dates or name spellings. Pay at most one; flag the others.
+9. **Period.** Invoice dated outside November 2026, or work delivered outside November. Flag it; don't reject it automatically.
+
+**For each invoice, work out the "verified amount":** what we owe according to the job log (log words × log rate, plus a rush surcharge only if valid). Then put the invoice in one category:
+- **PAY**: passes every check and the invoiced amount equals the verified amount.
+- **HOLD – needs correction**: the job is legitimate but the amount is wrong. Give the invoiced amount, the verified amount and the difference.
+- **HOLD – needs decision**: depends on something the data can't settle (cancellation fees, currency, a guessed job reference, etc.). Say exactly what needs deciding.
+- **REJECT**: duplicate, a job that was cancelled before work started, or no job that can be identified.
+
+**Policy (fill in before running):**
+- Rush surcharge = **[e.g. 25% of words × rate]**
+- Cancelled after the translator started: **[e.g. pay a kill fee of X% / decide case by case → HOLD]**
+- In-progress / not yet delivered: **[e.g. HOLD until delivered]**
+- Non-EUR invoices: **[e.g. translator's contracted rate in their currency is agreed / convert at rate X / HOLD]**
+- Invoices with the wrong amount: **[HOLD and send back to the translator for a corrected invoice / pay the verified amount]**
+
+If a situation isn't covered by the policy, choose HOLD – needs decision. Don't guess.
+
+**Output:**
+1. A table with one row per invoice: invoice_no, translator (as in the log), job, category, invoiced amount + currency, verified amount, difference, one-line reason.
+2. Totals by currency: total invoiced, total recommended to PAY now, total on HOLD, total REJECTED.
+3. A short list of the decisions a person needs to make, each with the invoices it affects.
+4. Any job log entries that look wrong themselves (for example, a missing delivered date on a delivered job). Report them; don't fix them.
+
+Show your working for every row that isn't PAY. Do the calculations with code, not in your head, and check that the totals reconcile.
+
+---
+
+## What I saw in the data (so you can fill in the policy)
+
+- **No rush rate in the log.** The invoices that charge a rush fee all use about 25% of the base amount. Confirm whether that's the agreed rate.
+- **J-4112 (Olenko):** cancelled *after* work had started. You need a kill-fee rule. J-4106 was cancelled before any work, so it's a clear reject.
+- **Mulcahy bills in GBP (0.085/word); the log says €0.10.** Decide whether that's the agreed arrangement.
+- **J-4113 (Quintero):** invoiced but still in progress (due 11 December).
+- **INV-T-10:** references J-4190, which doesn't exist. It looks like a typo for J-4109.
+- **INV-T-15:** dated 2 December, and its total is €10 too high (1200 × 0.08 = €96, not €106).
+- Other problems I saw: a duplicate (INV-T-07 and INV-T-08), words or rates billed above the log, and a rush fee charged on a job the log marks as non-rush.
+
+The agent should catch all of these from the instructions. They're listed here so you can settle the policy questions first; otherwise a large share of the invoices will come back as HOLD – needs decision.

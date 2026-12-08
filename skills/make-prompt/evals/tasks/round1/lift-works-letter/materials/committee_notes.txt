@@ -1,0 +1,40 @@
+LARCHMONT COURT RESIDENTS' COMMITTEE - MEETING NOTES
+(internal working notes, compiled by the secretary)
+
+========================================
+Meeting 12 November 2026
+Present: O. Fennick (chair), P. Anand (secretary), R. Mbeki (treasurer), J. Sallis, T. Nakamura
+Apologies: D. Whitlow
+
+1. Lift replacement
+- Both lifts (A = east stair side, B = west / bin store side) failed their LOLER inspection in September. Full replacement agreed. Contractor Verrow Lifts Ltd appointed.
+- Plan: Lift A out of service from Mon 1 Feb 2027 for 8 weeks (to Fri 26 Mar). Lift B stays in service during that time.
+- Both lifts off Mon 29 - Wed 31 Mar for the power changeover. Then Lift B replaced 1 Apr - 28 May.
+- Funding: reserve fund short by approx £15,360. Agreed a one-off levy of £240 per flat (64 flats), due by 31 Jan. Treasurer to send the levy letter this month.
+- Porterage: J. Sallis to ask Verrow about carry-down help for residents who can't manage the stairs. Mrs Halvorsen (6B, wheelchair user) has asked specifically - we need a plan for her for the both-lifts-off days.
+- Main lift letter to residents to go out after the December meeting once dates are confirmed.
+
+2. Castell Maintenance
+- Still disputing Castell's final invoice (£18,400) for the 2025 lift servicing that we say wasn't carried out. Solicitor's advice pending. NOT for circulation to residents until resolved.
+
+3. AOB
+- Christmas lights in the lobby: T. Nakamura.
+
+========================================
+Meeting 3 December 2026
+Present: O. Fennick (chair), P. Anand (secretary), R. Mbeki (treasurer), J. Sallis, D. Whitlow
+Apologies: T. Nakamura
+
+1. Lift replacement - UPDATE (supersedes the 12 Nov plan)
+- Verrow can't get the new control panels until February. New start: Lift A out of service from Mon 15 Feb 2027. Verrow's revised schedule is in lift_schedule.csv - it replaces all the dates from November.
+- Still 8 weeks per lift. Only one lift out at a time, except the changeover days when both are off.
+- Funding: insurer has accepted part of our claim (£11,200) and the treasurer confirms the reserve fund can cover the rest. LEVY CANCELLED - nobody needs to pay the £240. 9 flats have already paid; treasurer to refund them.
+- Porterage: Verrow will provide two porters on the changeover days (help on the stairs, carrying shopping, taking bins down). Residents need to register in advance so we know numbers. J. Sallis to confirm Mrs Halvorsen's arrangements with her directly.
+- Noise: works 8:00-17:00 Monday to Friday only. No weekend working.
+- Letter to residents: P. Anand to draft this week. Remember the November levy letter told everyone about the £240 - this needs correcting clearly.
+
+2. Castell - no update.
+
+3. AOB
+- Bike store lock replaced.
+- Next meeting 14 January.

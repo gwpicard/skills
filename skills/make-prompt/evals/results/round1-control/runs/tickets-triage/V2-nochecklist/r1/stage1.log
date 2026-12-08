@@ -1,0 +1,80 @@
+USER: Make a prompt from this: go through last weeks tickets in tickets.csv and tell the product team what to fix first
+
+ASSISTANT: I read `tickets.csv` (Nov 26 to Dec 7, 2026). Before I write the prompt, I need four things that only you know:
+
+1. **Which week counts as "last week"?** Today is Tue 8 Dec. Each option changes what's included:
+   - **(a) Mon 30 Nov to Sun 6 Dec.** This leaves out the payment-reminder tickets from 26–28 Nov and the Android crash tickets from 7 Dec.
+   - **(b) The last 7 days, 1–7 Dec.**
+   - **(c) Everything in the file.**
+
+   Also, will you rerun this prompt every week? If so, I'll write the rule ("the previous Mon–Sun") rather than the dates.
+
+2. **What should decide "fix first"?** The answer could vary a lot depending on this. The dark-mode contrast bug has the most tickets but is cosmetic. The VAT-on-discounted-invoices bug has fewer tickets, but it includes Enterprise accounts calling it a compliance problem and about 40 wrong invoices already sent. Duplicate bank transactions sit in between. Should the ranking weigh:
+   - number of customers affected,
+   - money or compliance impact,
+   - plan tier (Enterprise > Pro > Starter),
+   - churn risk,
+   - or some mix of these?
+
+   I wouldn't trust the `priority` column, because customers set it inconsistently. Same issue, different priority.
+
+3. **Is anything already handled that should be left out or only noted?** For example:
+   - the 2 Dec 502 outage (all tickets marked solved)
+   - the payment-reminder bug (solved)
+   - Xero integration requests
+   - the "second VAT number" how-to questions, which agents keep answering with the same help article. That could count as a findability problem rather than a bug.
+
+4. **What should the product team receive?** For example:
+   - a short Slack post with the top 3, or a ranked list of every issue with evidence
+   - whether customer names and ticket IDs can be included
+
+   The file also contains emails and phone numbers. I'll tell the model to leave those out unless you say otherwise.
+
+Once you answer, I'll write the prompt and list any remaining assumptions.
+
+USER (simulated): 1. "Last week" is Monday to Sunday, Europe/Paris time. We're in Paris, and the CSV timestamps are in UTC. The file is saved as tickets.csv, and the agent is given the path each week.
+
+2. Anything that makes money amounts wrong or loses or corrupts data comes first. Enterprise accounts count for more than other plans. We can take on three items a week, so I want exactly the top three.
+
+3. The dark-mode contrast problem in reports is already scheduled for next sprint, so don't rank it. One line saying it's known is fine. The 2 December outage (502 errors, about 08:00–09:45 UTC) was a hosting incident. It's resolved and has a post-mortem, so it isn't a product fix. For the other items, no preference, use your judgement.
+
+4. It gets posted in the #product-weekly Slack channel. The team reads it on their phones, so it has to fit on one screen, about 250 words at most. The readers are the product manager and two engineering leads, and they want ticket IDs so they can look tickets up. No customer names, email addresses or phone numbers (GDPR), but account (company) names are fine.
+
+Now write the prompt.
+[facts used: F1, F2, F3, F4, F5, F6, F7, F10, F11]
+
+ASSISTANT: ```
+Each week you'll get the path to a CSV export of our customer support tickets. From it, pick the three product problems the product team should fix first, and write the post for our #product-weekly Slack channel.
+
+## Which tickets count
+Use only tickets created "last week": the most recent complete week, Monday 00:00 to Sunday 23:59, Europe/Paris time. The `created_at` timestamps are in UTC, so convert them to Paris time before filtering. Remember that Paris is UTC+1 in winter and UTC+2 in summer.
+
+## How to rank
+Group tickets by the underlying problem, not by `tags`, `subject` or `priority`. Customers and agents fill in those fields inconsistently, so one problem can have several different tags and subjects. Repeat tickets and follow-ups from the same account describe one problem. Treat them as one report from one account, though repeated chasing is a sign of urgency. Ignore spam, billing admin (refunds, receipts, cancellations, contact changes) and feature requests. Those aren't fixes.
+
+Rank in this order:
+1. Anything that makes money amounts wrong, or loses or corrupts customer data, comes first.
+2. Problems affecting Enterprise accounts count for more than those affecting Pro or Starter accounts.
+3. After that, use your judgement: how many distinct accounts are affected, whether customers are blocked, and whether the problem is still happening.
+
+We take on exactly three items a week. Give exactly three, ranked 1–3.
+
+## Known issues — do not rank
+- Dark-mode contrast problem in the reports table: already scheduled for next sprint. Don't rank it. Add one line saying it's known.
+- 2 December 2026 outage (502 errors, about 08:00–09:45 UTC): a hosting incident, resolved, with a post-mortem. It isn't a product fix. Leave it out.
+
+## The post
+Readers: the product manager and two engineering leads, reading on their phones.
+- At most about 250 words, so it fits on one phone screen.
+- Use Slack formatting: *bold* with single asterisks, plain dash bullets, no # headings, no tables.
+- For each of the three items: a short name for the problem, one or two sentences on what goes wrong and why it ranks here, the number of affected accounts, the account (company) names, and every related ticket ID so the team can look them up.
+- End with the one-line note on the known dark-mode issue.
+- GDPR: never include customer names, email addresses or phone numbers, including any that appear inside ticket descriptions. Company/account names are fine.
+
+Output only the Slack post.
+```
+
+**Assumptions:**
+- A ticket marked `solved` can still point to an unfixed product bug, because "solved" may only mean an agent replied. So the prompt doesn't filter on `status` and leaves that call to the model.
+- The "Known issues" section is accurate for this week only. You'll need to edit it when dark mode ships or new known issues come up.
+- Problems that started before last week still count if last week's tickets report them. Older tickets aren't counted.

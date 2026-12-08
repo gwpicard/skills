@@ -1,0 +1,46 @@
+I read last week's tickets (Mon 30 Nov – Sun 6 Dec, 61 tickets) and ranked the issues for the product team. Below is a draft you can forward.
+
+---
+
+## Support summary for last week (30 Nov – 6 Dec): what to fix first
+
+### 1. VAT is wrong on invoices with a line discount (fix now)
+The VAT is worked out on the full price, before the discount is taken off. **4 accounts are affected, including 2 Enterprise** (Halvorsen Group, Meridian Freight), plus Oakline Studio and Kestrel Bikes (T-4119, T-4137, T-4150, T-4160).
+- This is the most serious issue even though it has fewer tickets. Customers are sending tax documents with wrong totals to *their* clients. Halvorsen alone has sent about 40 and now needs credit notes for all of them. Meridian calls it a compliance problem.
+- Every day it stays unfixed, more bad invoices go out.
+- The tickets were marked low or normal priority, so nobody has escalated it.
+- **Beyond the fix:** find which invoices are affected across all customers and help those customers issue credit notes.
+
+### 2. Bank feed adds duplicate transactions after a reconnect (fix next)
+The bank connection drops. When the user reconnects, the last ~30 days are imported again with no check for duplicates, which makes reconciliation impossible. **There are 6 tickets from 5 accounts, including 1 Enterprise (Castellan Health), and all are still open.** One more account (Cobalt Design) reported it on 29 Nov. (T-4110, T-4116, T-4121, T-4142, T-4146, T-4157)
+- The tickets are tagged five different ways (bank-sync, integrations, login, bug, other), so it probably hasn't shown up as one issue.
+- **Fix the duplicate check on re-import first.** Affected users will also need a way to clean up the duplicates. Why the connection keeps dropping is a separate, second problem.
+
+### 3. Long item descriptions get cut off in invoice PDFs
+**2 accounts.** One of them, Brightwell Logistics, has sent **6 tickets in 6 days** ("5th time asking", "our biggest client complained") and all are still open. Rook Analytics reported it too.
+- Their customers are receiving incomplete invoices.
+- **Someone should reply to Brightwell today,** whenever the fix ships. Right now this is as much a gap in support follow-up as it is a bug.
+
+### 4. Report numbers are unreadable in dark mode (quick win)
+This is the biggest issue by count, with **13 tickets from 10 accounts,** but it's cosmetic and users can get around it by turning dark mode off. It's probably a small styling change, so just do it.
+- 11 of the tickets have exactly the same wording, which suggests they come from a template or pre-filled form. The volume overstates how severe it is, though 10 different accounts reporting it is still real.
+
+### Other quick win: adding a second VAT number is hard to find
+**6 "how do I add a second VAT number?" questions** all got the same answer: Settings > Company > Entities. One Enterprise user said they "searched settings for 20 minutes." Making this easier to find would remove a steady flow of tickets.
+
+### Keep an eye on
+- **Android app crashes on open since the Android 15 update.** 2 reports came in on 7 Dec, after the week ended. It's new and could grow quickly.
+- **502 outage on 2 Dec, about 08:05–09:40.** 8 tickets, all resolved. It needs a post-mortem, not a product fix.
+- **Payment reminders not sending (26–28 Nov),** the week before. All 4 tickets are resolved. Check it's still working, because customers rely on reminders to get paid.
+
+### For the roadmap
+- **Xero integration:** 3 requests, including Meridian Freight (Enterprise).
+
+### Not product issues
+Refunds, cancellations, receipt requests, billing contact changes, one duplicate ticket and one spam message.
+
+---
+
+Two notes for whoever reads the queue:
+- **Priority and tags aren't reliable.** The tax bug was marked low or normal and some dark-mode tickets were marked high, so sorting by those fields would put things in the wrong order.
+- **I counted "last week" as Monday to Sunday.** I left the reminder tickets from 26–28 Nov and the 7 Dec Android tickets out of the main ranking but listed them above.

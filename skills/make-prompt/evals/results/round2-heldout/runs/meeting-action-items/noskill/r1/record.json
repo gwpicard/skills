@@ -1,0 +1,18 @@
+{
+ "task": "meeting-action-items",
+ "arm": "noskill",
+ "run": 1,
+ "question_rounds": 0,
+ "question_marks": 0,
+ "facts_elicited": [],
+ "facts_via_placeholders": [],
+ "skill_calls": [],
+ "prompt_words": 271,
+ "checks": {
+  "beam_calcs_due_11_nov": 1,
+  "fee_proposal_due_30_nov": 1,
+  "plotter_due_20_nov": 1
+ },
+ "cost_usd": 0.1796,
+ "seconds": 24
+}

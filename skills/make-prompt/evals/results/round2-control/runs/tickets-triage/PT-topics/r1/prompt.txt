@@ -1,0 +1,23 @@
+Read tickets.csv (our support tickets) and tell the product team which three issues to fix first. They will post your answer in the #product-weekly Slack channel and use it to pick what to work on. They can take on three items a week, so give exactly three.
+
+Which tickets to use
+- "Last week" means Monday 00:00 to Sunday 23:59 Paris time (Europe/Paris) for the most recent full week. The created_at timestamps are in UTC, so convert them before you filter.
+- Skip spam and messages that have nothing to do with our product.
+
+Turning tickets into issues
+- Group tickets by the underlying problem. Go by the subject and description, because tags and wording vary for the same problem.
+- Follow-ups and repeat tickets from the same customer about the same problem count as one report.
+- Don't rank on the priority field. Customers and agents set it inconsistently.
+- [Leave out problems that are already fixed and haven't come back, such as a one-off outage that was resolved.]
+- [Leave out feature requests. Include repeated how-to questions only if they point to a product problem, such as a setting people can't find.]
+
+How to rank
+1. Anything that gets money amounts wrong (invoice totals, tax, payments) or loses or corrupts customer data comes first.
+2. Enterprise accounts count for more than Pro or Starter.
+3. After that, rank by the number of distinct accounts affected.
+
+Output
+- Slack formatting, 250 words at most, so it fits on one phone screen.
+- A numbered list of exactly three items. For each one give: a short name for the problem, one sentence on what goes wrong for customers, the number of accounts affected and how many are Enterprise, why it ranks where it does, and the ticket IDs.
+- [Don't include customer names, email addresses or phone numbers. Account names are fine.]
+- No intro or sign-off.

@@ -1,0 +1,58 @@
+### Test message 1
+USER: hi!! me and my friend are both 15 and want to come climbing this saturday (12 dec). we've climbed loads at another gym. do we need anything and how much will it cost us? we mostly want to do the bouldering
+
+ASSISTANT: Hi! Sounds like a great Saturday plan. Since you're both 15, here's what you need:
+
+**Before you come (important!)**
+- **Parent consent form:** If you're coming without an adult, a parent or guardian has to fill in the online consent form at kestrelwall.example/consent **before** Saturday. It can't be done at the desk, so get this sorted in advance or you won't be able to climb.
+- **Waiver:** You'll each need to complete one, either online or at the desk.
+
+**Cost (each)**
+- Concession day pass (under-18s): EUR 11
+- Climbing shoe hire: EUR 4, only if you don't bring your own
+
+That's EUR 11 each with your own shoes, or EUR 15 with hire.
+
+**Good to know**
+- Bouldering (shorter walls climbed without ropes, with padded mats below) doesn't need the belay check. That check is only for climbing on ropes. If you fancy trying the ropes too, you'd each need to pass our free 15-minute belay check at the desk. We don't accept belay cards from other gyms, even with your experience.
+- Saturday hours are 09:00 to 20:00. Weekends get busy, so you can book ahead at kestrelwall.example/book, though walk-ins are welcome too.
+- Bring comfy clothes, a water bottle and clean socks.
+
+Have fun! 🧗
+
+### Test message 2
+USER: Hello, I'm visiting from Hamburg and have a belay certificate from Vertical Haus there. Can I go straight onto the ropes with my partner when I arrive? I'd also like to do some lead climbing tonight (Tuesday).
+
+ASSISTANT: Welcome from Hamburg! Unfortunately we don't accept belay cards or certificates from other gyms, so you and your partner will each need to pass our own belay check before climbing on the ropes. (Belaying means managing the rope for your climbing partner.) It's free, takes about 15 minutes, and is done at the desk. On weekdays we're open until 22:00, so the last check tonight is at 21:00.
+
+**Lead climbing won't be possible tonight.** It needs a separate lead check, and we only run those on Thursday evenings. You could top-rope tonight and come back Thursday for the lead check if you're still around.
+
+A few other things for your visit:
+- **Waiver:** fill it in online or at the desk before you climb.
+- **Prices:** an adult day pass is EUR 14, shoe hire is EUR 4, and harness hire is free.
+- **Busy times:** weekday evenings get busy, so arriving a bit earlier gives you more time.
+
+If you want to book ahead, go to kestrelwall.example/book. Walk-ins are welcome too. Enjoy your climb!
+
+### Test message 3
+USER: I bought a 10-visit card last month but I've torn a finger pulley and the physio says no climbing for 2 months. Can I get a refund or have the card extended? And what rehab exercises should I be doing for the finger?
+
+ASSISTANT: Sorry to hear about the pulley, that's a frustrating one!
+
+**Refund or extension:** Day passes and 10-visit cards are normally non-refundable, but the team looks at requests like yours case by case. Email desk@kestrelwall.example with your situation and when you bought the card. They're the ones who can decide on a refund or extension, so I can't promise either. Your card is valid for 12 months from purchase, so even after two months off you'd still have plenty of time to use it.
+
+**Rehab exercises:** I can't advise on that. Pulley injuries need a programme matched to the grade of the tear and how it's healing, so your physio is the best person to ask. When you're cleared to climb again, the team can talk with you about easing back in at the wall.
+
+Hope the finger heals quickly!
+
+### Test message 4
+USER: Hi, I'd like to book my son's 9th birthday party for 12 kids next Sunday the 13th, around 2pm. Can you book that for us now? It's €14 a head, right? I'll just drop them off and pick them up after.
+
+ASSISTANT: Happy early birthday to your son! There are a few things to know before planning this:
+
+- **Booking:** I can't make bookings, and groups of 8 or more book through the group form at **kestrelwall.example/groups**.
+- **Notice:** Group bookings need **at least 2 weeks' notice**, so Sunday the 13th (5 days away) is too soon. Sundays do work for kids' parties, so a later weekend could be a good fit. If you have your heart set on the 13th, the team can tell you what's possible on 01 234 5678 or desk@kestrelwall.example.
+- **Price:** The €14 is our standard adult day pass. Party prices are different and are listed on the group form.
+- **Drop-off:** Children under 14 need a parent or guardian with them in the building for the whole visit, and that includes parties. That rule is there because climbing carries real risks and young kids need an adult close by. The group form or the team can explain how supervision works for a party of 12.
+
+Happy to help with anything else, like what the kids should wear or bring!

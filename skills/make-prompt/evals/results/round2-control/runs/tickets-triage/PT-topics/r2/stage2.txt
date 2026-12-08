@@ -1,0 +1,26 @@
+Here's the Slack post. Your date window, Mon 30 Nov to Sun 6 Dec, is the last full week before today (Tue 8 Dec).
+
+---
+
+59 tickets created Mon 30 Nov – Sun 6 Dec 2026 (UTC). 19 left out: the 2 Dec outage, billing admin and spam.
+
+*Fix first:*
+1. *VAT is charged on the full price when a line has a discount*, so invoice totals are wrong. 4 accounts (2 Enterprise, 1 Pro, 1 Starter). First because the money amounts are wrong on invoices customers have already sent to their clients. Halvorsen Group needs credit notes for about 40 invoices, and Meridian Freight calls it a compliance problem. T-4119, T-4137
+2. *Reconnecting a bank feed imports up to 30 days of transactions a second time.* 5 accounts (1 Enterprise, 2 Pro, 2 Starter). It corrupts customers' books and blocks reconciliation. Verda Foods is chasing. It was already reported before this week (T-4107, 29 Nov). T-4110, T-4142
+3. *PDF invoice export cuts off long item descriptions.* 2 accounts (both Pro). Customers' clients receive incomplete invoices. Brightwell Logistics has filed 6 tickets this week and is escalating. T-4113, T-4143
+
+*Also seen:*
+• Dark mode makes the reports table unreadable. This is the most widespread issue: 10 accounts (8 Starter, 2 Pro), reported since 28 Nov. It's cosmetic and has a workaround, so it ranks below the top 3. T-4122
+• Customers can't find where to add a second VAT number or entity. 6 accounts including Halvorsen Group (Enterprise). Support answered each one, so this is a findability problem. T-4149
+• The 2 Dec 502 outage (8 tickets) is excluded: it was a hosting incident and is resolved.
+
+*Requests:* Xero integration or export (3 accounts, including Meridian Freight, Enterprise); dark mode in the mobile app (1 account).
+
+---
+
+About 215 words. It contains no personal names, emails, phone numbers or card details.
+
+Calls you may want to check:
+- **Order of #1 and #2:** I put the VAT bug first because it affects 2 Enterprise accounts and the wrong amounts have already gone out to customers' clients. The bank-duplicates issue reaches more accounts (5 vs 4) and was reported earlier, so swapping them would also be reasonable.
+- **#3 over dark mode:** dark mode affects far more accounts (10 vs 2). I ranked the PDF bug higher because it breaks invoices customers send out, while dark mode only makes reports hard to read and can be turned off.
+- **Not in the post:** two Android app crash tickets came in on Mon 7 Dec (T-4167, T-4168), which is after the week, so I left them out. They'll probably come up next week. The payment-reminder complaints from 26–28 Nov had no new tickets this week.

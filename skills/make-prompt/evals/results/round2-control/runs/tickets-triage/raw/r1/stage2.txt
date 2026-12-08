@@ -1,0 +1,55 @@
+I read all 68 tickets. I took "last week" to mean **Mon 30 Nov – Sun 6 Dec**, which covers 59 tickets (T-4108 to T-4166). I also included a few tickets from just before and after that week where they change the picture. Below is a summary you can send to the product team.
+
+---
+
+## Product priorities from support tickets, week of 30 Nov – 6 Dec
+
+**Note first:** the `priority` and `tags` fields in the tickets can't be trusted for ranking. The dark-mode complaints are often marked *high*. The VAT bug, which is the most serious problem here, is marked *low* or *normal* on half its tickets and spread across four different tags. The ranking below is based on what each ticket describes.
+
+### 1. Fix now: VAT is calculated on the price before discount
+- **What happens:** when an invoice line has a discount, VAT is still charged on the full price, so invoice totals are wrong.
+- **Tickets:** T-4119, T-4137, T-4150, T-4160, from **4 accounts, including 2 Enterprise** (Halvorsen Group, Meridian Freight).
+- **Why it's first:**
+  - These are legal tax documents sent to our customers' clients. Halvorsen has already sent about 40 wrong invoices and needs credit notes for every one. Meridian calls it "a compliance problem."
+  - The damage is silent and still happening: every discounted invoice is wrong. Most users won't notice until their accountant does, so 4 tickets probably understates how many people are affected.
+- **Also needed:** a list of affected invoices so we can contact customers before they find it themselves.
+
+### 2. Fix now: reconnecting a bank feed duplicates about 30 days of transactions
+- **What happens:**
+  - The bank connection drops and shows "disconnected."
+  - The user logs in again.
+  - The last month of transactions is imported a second time.
+- **Tickets:** T-4110, T-4116, T-4121, T-4142, T-4146, T-4157, from **5 accounts, including 1 Enterprise** (Castellan Health). T-4107 from 29 Nov makes 6.
+- **Why it matters:** it corrupts the books and blocks reconciliation. Bad tagging hides it (bank-sync, integrations, login, bug, other).
+- **Two fixes needed:**
+  - Remove duplicates when re-importing after a reconnect.
+  - Find out why connections keep dropping (T-4116, T-4121).
+- Affected accounts will also need a cleanup tool or script.
+
+### 3. Fix next: long item descriptions are cut off in invoice PDFs
+- **What happens:** item descriptions longer than two lines are truncated in exported PDFs, so customers receive incomplete invoices.
+- **Tickets:** 2 accounts. Brightwell Logistics has sent **6 tickets** (T-4113 → T-4162, the latest titled "5th time asking" and now urgent because their biggest client complained). Rook Analytics sent T-4143.
+- **Support problem:** as far as the tickets show, Brightwell has had no update. **Someone should reply to them today**, whatever the fix date.
+
+### 4. Quick win: dark-mode text in the reports table is unreadable
+- **What happens:** dark grey text on a black background.
+- **Tickets:** **13 tickets from 10 accounts**, the most of any issue, plus 2 more from before the week. Most are Starter plans.
+- **Why it ranks lower:**
+  - It's cosmetic, and turning dark mode off works around it.
+  - The ticket texts are word-for-word identical, which suggests an in-app form or template. That makes the problem look bigger than it is.
+  - It's likely a small CSS fix, so ship it soon to stop the flow of tickets.
+
+### 5. Quick win: users can't find where to add a second VAT number
+- **Tickets:** 6 tickets (T-4109, 4120, 4132, 4147, 4149, 4164). Each was answered with the same help article (Settings > Company > Entities > Add entity). One Enterprise admin searched for 20 minutes.
+- **Fix:** make it easier to find (search, or a link from the VAT field).
+
+### Not a fix, but worth noting
+- **Outage on 2 Dec, about 08:05–09:40 UTC:** every page returned a 502 error. 8 tickets, including 3 Enterprise accounts that were fully locked out. It's resolved, but it needs a postmortem. A status page would have prevented most of these tickets.
+- **Xero integration:** 3 requests (T-4111, T-4145, T-4161), including 1 Enterprise. Add it to the roadmap list.
+- **Emerging, 7 Dec:** the Android app crashes on open since the Android 15 update. 2 tickets in one morning (T-4167, T-4168). Keep an eye on it, since it could grow fast.
+- **Earlier:** payment reminders weren't sent around 26–28 Nov (4 tickets). All are solved and nothing came in last week, so it looks fixed.
+- **Not product issues:** refunds, cancellations, receipt requests, billing contact changes, one spam ticket (T-4139) and one duplicate (T-4134/4135).
+
+---
+
+Some tickets contain customers' phone numbers and a personal email address. I left those out of the summary.

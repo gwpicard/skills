@@ -1,0 +1,15 @@
+Read meeting_notes.txt and pull out every action item from the meeting. Present them as a single markdown table that I can paste straight into our team chat.
+
+Columns: Owner | Task | Due date
+
+Rules:
+- Owner: use the person who owns the task by the end of the meeting. If a task was handed to someone else later in the discussion, list the new owner only.
+- Leave out anything the meeting dropped or decided not to do, and anything that was already done by the time of the meeting (e.g. "already booked it", "that's sorted").
+- Due date: give the actual calendar date, worked out from the meeting date at the top of the notes. "Friday", "Monday", "next Wednesday", "end of the month" and "today" all become real dates. If a deadline was changed during the meeting, use the final one.
+- For "before X" deadlines, use the date of X itself and keep the word "before" in the task if it matters.
+- If a task has no deadline at all, write "No date" and put it at the bottom of the table.
+- Sort by due date, earliest first.
+- Write each task as one short line in plain words. Add the project name if the notes give one, e.g. "Marsh Lane: send revised elevations to planning officer".
+- Date format: Fri 6 Nov.
+
+Output the table only. If an item's owner or date is genuinely unclear from the notes, add one line under the table saying which item it is and what's unclear. Don't guess silently.

@@ -1,0 +1,23 @@
+{
+ "task": "volunteer-csv",
+ "arm": "noskill",
+ "run": 3,
+ "question_rounds": 2,
+ "question_marks": 0,
+ "facts_elicited": [
+  "F1"
+ ],
+ "skill_calls": [],
+ "prompt_words": 291,
+ "checks": {
+  "duplicate_removed": 1,
+  "kwame_two_rows": 1,
+  "lior_old_shift_absent": 1,
+  "lior_new_shift_present": 1,
+  "ines_end_converted": 1,
+  "dev_times_converted": 1,
+  "no_angle_brackets_in_email": 1
+ },
+ "cost_usd": 0.606,
+ "seconds": 46
+}

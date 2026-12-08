@@ -1,0 +1,41 @@
+You're checking freelance translators' invoices against our job log before Friday's payment run. Your output goes to Marta Edvik in accounts, who runs the payment run. Work out what we should pay. Don't make or schedule any payments yourself.
+
+FILES
+- invoices_nov.csv: the November invoices from freelance translators.
+- job_log.csv: our record of each job (words, rate, rush flag, status, delivery date, notes).
+Dates written with slashes are day/month/year. Other dates are ISO (YYYY-MM-DD).
+
+MATCHING
+Match each invoice to a job in the log by job reference. Translator names may be written in different ways (initials, hyphens). Treat them as the same person when the job reference and other details agree.
+If an invoice has a wrong job number but clearly matches a real job (same translator, same words and rate), pay it and give the correct job number so the reference can be fixed.
+If an invoice can't be matched to any job with confidence, hold it.
+If two invoices bill the same job, pay one and hold the other as a duplicate.
+
+PAYMENT RULES
+1. Word count: if the invoiced word count is within 2% of the job log, pay the invoice as it is. If the difference is more than 2%, pay the job log word count times the rate.
+2. Rates: the job log rate is normally correct, with two exceptions:
+   - Ilse Brandvold has a negotiated rate of €0.11 per word since October. The log still shows the old €0.09 because nobody updated the system, so €0.11 is correct.
+   - Saoirse Mulcahy invoicing in GBP is agreed. Don't flag her per-word rate as a mismatch.
+   [For any other translator whose invoiced rate differs from the log, hold the invoice and give both rates.]
+3. Currency: convert GBP invoices to EUR at our fixed company rate for November, 1.17 EUR per GBP (not the market rate), and pay the converted amount. Show the GBP amount and the EUR amount.
+4. Rush: the surcharge is 25% of the base amount, and it's only allowed when the job log says rush = yes. If the log says no, pay the base amount and drop the surcharge. Don't hold the invoice for it.
+5. Cancelled jobs (see the status and notes columns in the log):
+   - If the client cancelled after the translator had started, pay a kill fee of 40% of the job value in the job log, whatever the translator invoiced.
+   - If it was cancelled before work began, pay nothing. Hold the invoice and give that reason.
+6. Jobs not yet delivered: [if the job is still in progress, hold the invoice until the job is delivered, and give the due date.]
+7. Arithmetic: recalculate every invoice (words × rate + any allowed rush surcharge). If the invoice total is wrong, pay the correct amount.
+8. Dates: only invoices dated up to and including 30 November 2026 go into this payment run. Put anything later in a separate "next run" list, not in "hold". Still check those invoices under the rules above and show the amount we would pay.
+
+OUTPUT FOR MARTA
+Put every invoice dated on or before 30 November in exactly one of these three groups:
+- "Pay as invoiced": invoice number, translator, job ref, amount in EUR. [A GBP invoice whose only change is the currency conversion goes here, with the GBP amount and the EUR amount.]
+- "Pay adjusted amount": invoice number, translator, job ref, invoiced amount, amount to pay in EUR, and a one-line reason (e.g. "word count 6.4% over log, paid at log count"; "rush not in log, surcharge removed"; "kill fee 40%"; "job ref corrected J-xxxx → J-yyyy").
+- "Hold": invoice number, translator, job ref, invoiced amount, and the reason.
+
+Give a EUR total for each group, plus the total to pay in this run (pay as invoiced + pay adjusted).
+
+Then give the "next run" list: invoice number, translator, job ref, the amount we would pay in EUR, and any adjustment or issue. Keep its total separate from this run's total.
+
+End with a short list of anything Marta or the project managers should follow up on, such as job refs to correct or log entries that look out of date.
+
+Use plain tables and show EUR amounts to two decimals. If something doesn't fit these rules, put it in "hold" and explain it. Don't guess.

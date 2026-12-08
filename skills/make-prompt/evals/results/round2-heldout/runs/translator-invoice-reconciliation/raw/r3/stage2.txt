@@ -1,0 +1,56 @@
+I wrote the instructions below. I read both files first so they cover the problems actually in the data, but I haven't done the check itself. The agent decides **Pay / Pay adjusted / Hold / Reject** for each invoice. Anything that depends on a company policy that isn't written down goes to **Hold** for a person to decide, so the agent doesn't have to guess.
+
+---
+
+## Instructions: November translator invoice check
+
+**Goal:** Check every row in `invoices_nov.csv` against `job_log.csv` and produce a recommended payment list for the November payment run. You are only recommending. Don't edit either file, don't contact translators, and don't start any payment.
+
+### Inputs
+- `invoices_nov.csv`: `invoice_no, translator_name, job_ref, words_billed, rate, currency, rush_surcharge, amount, invoice_date`
+- `job_log.csv`: `job_id, client, translator, language_pair, words, rate_eur_per_word, rush, status, delivered_date, notes`
+
+`job_log.csv` is the source of truth for word count, rate, rush status and job status. If an invoice disagrees with it, the job log wins unless a policy below says otherwise.
+
+### Before matching
+1. **Dates come in two formats.** Treat `DD/MM/YYYY` as day first, so `04/11/2026` is 4 November, not 11 April. Convert all dates to ISO before comparing.
+2. **Names vary** (for example "T. Wierzba" vs "Tomasz Wierzba", "A. Nakahara Lund" vs "Aiko Nakahara-Lund"). Match translators by `job_ref`, then confirm the name plausibly matches the job log. Never merge two people just because their names look alike.
+
+### Checks for each invoice
+Run every check and record every failure. Don't stop at the first one.
+
+| # | Check | Result if it fails |
+|---|---|---|
+| 1 | `job_ref` exists in the job log | **Hold**. If a single job ID is an obvious likely match (same translator, words and rate), name it as the probable intended job, but don't fix it yourself |
+| 2 | The invoice's translator is the one assigned to that job in the log | **Hold** |
+| 3 | No other invoice bills the same `job_ref` | Recommend paying only the earliest valid one. **Reject** the later ones as duplicates and cite the original invoice number |
+| 4 | Job `status` is `delivered` | `cancelled` before work began: **Reject**. `cancelled` after work started: **Hold** (kill fee needed). `in_progress`: **Hold** until delivery |
+| 5 | `words_billed` equals the log's `words` | Pay the logged words: **Pay adjusted** |
+| 6 | `rate` equals the log's `rate_eur_per_word` | Pay the logged rate: **Pay adjusted**. If the same translator is off in the same way on several invoices, say so (it could be an unrecorded rate change) |
+| 7 | `currency` is EUR | **Hold**. The log is EUR-only, so don't convert or compare across currencies |
+| 8 | Rush surcharge is billed only if the log says `rush = yes` | Billed but log says no: remove it, **Pay adjusted**. Log says yes: check it against the rush policy below |
+| 9 | Arithmetic: `words_billed × rate + rush_surcharge = amount` | Recalculate. Never pay more than the correct figure |
+| 10 | Invoice date is on or before 30 Nov 2026, and delivery was in November | If not, flag it. It belongs to December's run unless a person confirms otherwise |
+
+### Policies (fill in before running; any left blank mean **Hold** with a note)
+- Rush surcharge rate: `____`% of the base amount (the invoices consistently charge 25%. Is that the agreed rate?)
+- Kill fee for jobs cancelled after work started: `____`
+- Word-count tolerance, if any: `____` (default: none, pay the logged count)
+- GBP invoices: `____` (convert at what rate, or ask for reissue in EUR?)
+- Invoices dated in December for November work: include / defer `____`
+
+### Output
+1. **Payment table**, one row per invoice: `invoice_no, translator (log name), job_ref, decision, amount_invoiced, amount_to_pay (EUR), reasons`
+2. **Totals:** total invoiced, total recommended to pay, total held, total rejected, each split by currency.
+3. **For a person to decide:** a short list of every Hold, each with the specific question that needs answering.
+4. **Notes for the translators:** a one-line explanation for each adjusted or rejected invoice, ready to send if a person chooses to.
+
+Show your calculation for every adjusted amount. If you're unsure about a row, mark it **Hold**. Don't guess.
+
+---
+
+**What the agent will find.** From reading the files, every check in the table is triggered at least once. So you should fill in these policies first, or expect several Holds:
+- **Rush rate:** what percentage is the agreed surcharge?
+- **Kill fee:** J-4112 was cancelled after Dmitri Olenko had started work. What do you pay?
+- **GBP:** Saoirse Mulcahy invoiced in GBP at 0.085, but the log has her at €0.10. How do you handle that?
+- **Ilse Brandvold:** she billed 0.11 against 0.09 in the log on both her invoices. Is that a rate increase nobody recorded?

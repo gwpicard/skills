@@ -1,0 +1,59 @@
+USER: Make a prompt from this: go through last weeks tickets in tickets.csv and tell the product team what to fix first
+
+ASSISTANT: The file has 67 tickets from 26 Nov to 7 Dec 2026. Before I write the prompt I need a few answers that only you have. Each one changes what the prompt asks for.
+
+1. **Which week counts as "last week"?**
+   - **(a)** Mon 30 Nov – Sun 6 Dec.
+   - **(b)** The last 7 days, 1–7 Dec. This adds two Android crash tickets from 7 Dec.
+   - **(c)** Everything in the file. This adds the payment-reminder tickets from 26–28 Nov, which are all marked solved.
+
+2. **What should "fix first" be ranked by?** The options point to different winners:
+   - **Most tickets:** dark-mode contrast wins, but most of those tickets are the same few Starter customers filing again.
+   - **Harm to customers:** VAT is calculated wrongly on discounted invoices. One Enterprise account has already sent about 40 wrong invoices, and another calls it a compliance problem.
+   - **Paying accounts:** Enterprise and Pro customers come first.
+
+   Should solved issues count? The 502 outage on 2 Dec is one example. And should questions that support answers every time, like adding a second VAT number, count as a fix?
+
+3. **Is anything already decided, being fixed or ruled out?** For example: the bank-feed duplicate transactions, the PDF export cutting off item descriptions, Xero (which is a feature request), or the outage.
+
+4. **Who reads the result, where, and how long should it be?** For example, a Slack post with the top 3, or a one-page doc for a planning meeting. Also, the tickets include customer names, emails and phone numbers. Should the output leave those out and use only ticket IDs, or is naming accounts fine?
+
+Once you answer, I'll write the prompt.
+
+USER (simulated): 1. "Last week" means Monday to Sunday, Paris time. We're in Paris, and the CSV timestamps are in UTC.
+
+2. Anything that makes money amounts wrong or loses or corrupts data comes first. Enterprise accounts count for more than other plans. We can take on three items a week, so I want exactly the top three. The 2 December outage (502 errors, about 08:00–09:45 UTC) was a hosting incident. It's resolved, has a post-mortem and isn't a product fix. On whether other solved issues or repeat support questions should count: no preference, use your judgement.
+
+3. The dark-mode contrast problem in reports is already scheduled for next sprint, so don't rank it. One line saying it's known is fine. The outage is the hosting incident I described above, so it's not a product fix. On the others, no preference, use your judgement.
+
+4. The product manager and two engineering leads read it, and they want ticket IDs so they can look tickets up. It gets posted in the #product-weekly Slack channel and read on phones, so it has to fit on one screen, about 250 words at most. No customer names, email addresses or phone numbers (GDPR). Account (company) names are fine.
+
+Now write the prompt.
+[facts used: F1, F2, F3, F4, F5, F6, F7, F10]
+
+ASSISTANT: ```
+Read tickets.csv and write a Slack post telling our product team which three issues to fix first.
+
+Which tickets count: only those created "last week", meaning Monday 00:00 to Sunday 23:59 Paris time (Europe/Paris) for the most recent full week. The created_at timestamps are in UTC, so convert them before you filter.
+
+How to rank:
+- Anything that makes money amounts wrong, or loses or corrupts data, comes first.
+- Enterprise accounts count for more than other plans.
+- Use your judgement on the rest, including whether solved tickets or repeat support questions point to something worth fixing in the product.
+- Group tickets that describe the same problem, even when their subjects, tags or priority differ. Count a customer who files about the same problem several times as one affected account.
+
+Leave out:
+- The dark-mode contrast problem in reports. It's already scheduled for next sprint. Don't rank it; add one line saying it's known.
+- The 2 December outage (502 errors, about 08:00–09:45 UTC). It was a hosting incident, it's resolved and it has a post-mortem. It isn't a product fix.
+- Spam and feature requests that aren't problems.
+
+Output: a post for the #product-weekly Slack channel. It's read on phones by the product manager and two engineering leads, so it must fit on one screen, at most about 250 words.
+- Exactly three items, ranked. For each: the problem in one line, why it ranks there (harm, accounts affected, plans), and the ticket IDs so they can look the tickets up.
+- After the three items, the one line about dark mode.
+- Company (account) names are fine. Never include customer names, email addresses or phone numbers (GDPR). Some descriptions contain phone numbers and personal emails, so check what you quote.
+```
+
+**Assumptions:**
+- The prompt counts each account once per problem, however many tickets it filed. Without that rule, customers who file again and again would push their issue up the list.
+- "Feature requests that aren't problems" (Xero, for example) are left out of the ranking. You didn't say this; I treated "what to fix" as meaning defects and gaps, not new features.
+- The prompt defines the week by rule rather than by dates, so you can reuse it every week.

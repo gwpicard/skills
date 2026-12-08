@@ -1,0 +1,22 @@
+Draft a letter to the residents of Larchmont Court about the replacement of both lifts. Use the two attached files: committee_notes.txt (the committee's internal meeting notes) and lift_schedule.csv (the contractor's revised schedule).
+
+Sources: the 3 December 2026 meeting notes and lift_schedule.csv replace everything in the 12 November notes. Do not use any November dates. Take every date from lift_schedule.csv, and include the day of the week.
+
+Readers: the letter goes to all 64 flats. It is printed and pushed under every door, and the same text is emailed to the residents' list. Many residents are older, so use plain language, short sentences and dates written out in full (e.g. "Monday 15 February 2027"). It must fit on one side of A4, so keep it under 350 words. Use a few short headings or a simple date list so the schedule is easy to scan.
+
+The letter must cover:
+- Why: both lifts failed their safety inspection in September and are being fully replaced by Verrow Lifts Ltd.
+- The schedule: Lift A (east stair side) out first, then a short period with both lifts off for the power changeover, then Lift B (west / bin store side), then final certification with possible short interruptions. Only one lift is out at a time, except on the changeover days.
+- Working hours: 8:00–17:00, Monday to Friday only. No weekend working.
+- The changeover days (both lifts off): Verrow will provide two porters to help on the stairs, carry shopping and take bins down. Anyone who will need the porters must register with the committee by Friday 26 March 2027. They can call or text the committee lift line on 07700 900418, or email lifts@larchmontcourt.example.
+- The levy: this corrects the November levy letter. The £240 levy is CANCELLED and nobody needs to pay it. Make this impossible to miss. The 9 households who already paid will get it back by the end of February, to the account they paid from. They don't need to do anything.
+- Contact: all questions and complaints go to the committee on 07700 900418 or lifts@larchmontcourt.example. Say clearly that residents should not contact Verrow directly, because Verrow asked for this.
+
+Leave out:
+- The dispute with Castell Maintenance. It is confidential.
+- Any named resident or their personal circumstances.
+- The insurance claim and reserve fund details, beyond saying the cost is covered without a levy.
+
+Sign it: "Priya Anand, Secretary, on behalf of Larchmont Court Residents' Committee"
+
+Output the letter text only, ready to print and paste into an email, followed by the word count.

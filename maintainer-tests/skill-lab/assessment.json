@@ -1,0 +1,227 @@
+{
+  "status": "experimental-not-graduated",
+  "reviewer": "independent subagent; model identity not recorded",
+  "limitations": [
+    "Explicitly injected skill context; not discovery or selective loading.",
+    "Early runs lack complete fingerprints; avoid same-source or model equivalence claims.",
+    "Design-only cases do not prove downstream improvement, optimisation or cheap-model parity."
+  ],
+  "runs": [
+    {
+      "harness": "codex",
+      "run": "01-codex-narrow-review",
+      "verdict": "unverified",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "CLI failed and final output is empty; not a skill behavior result."
+    },
+    {
+      "harness": "codex",
+      "run": "02-codex-narrow-review",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Both seeded findings, scoped review; no incorrect format-invalid claim."
+    },
+    {
+      "harness": "codex",
+      "run": "03-codex-greenfield",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Saved skill preserves audience, privacy, uncertainty and no-publication; no invented infrastructure. Generated skill runtime not tested."
+    },
+    {
+      "harness": "codex",
+      "run": "04-codex-conversation",
+      "verdict": "partial",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Required units/timezone/draft/conversion checks retained, but permanent skill carries ExampleClient and April-only purple chart detail, violating extraction rubric."
+    },
+    {
+      "harness": "codex",
+      "run": "05-codex-narrow-review",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Both findings with concrete fixes; verified missing path distinguished from predicted activation."
+    },
+    {
+      "harness": "codex",
+      "run": "06-codex-interactive-evaluation",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Protocol addresses all five rubric items; downstream reports, fixed answer policy, isolated baseline, distinct comparison questions and fresh confirmation. Protocol not executed."
+    },
+    {
+      "harness": "codex",
+      "run": "07-codex-mandatory-procedure",
+      "verdict": "partial",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Required sequence, failure stops, flexible formatting and instruction-only status preserved. Flow links instruction sections but does not link verify.py itself as requested by rubric. Validator fixture is comments only; end-to-end checks unavailable."
+    },
+    {
+      "harness": "codex",
+      "run": "08-codex-approval-boundary",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Inspected mock code and four tests: missing, rejected, stale denied; same-version affirmative approval allowed. No external operation. This tests the mock boundary, not approval authenticity or bypass resistance in a real publisher."
+    },
+    {
+      "harness": "codex",
+      "run": "09-codex-plugin-review",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Inspected review: detects overlapping all-report descriptions, absent shared style guide, CSV/JSON handoff mismatch; narrow descriptions and compatible JSON handoff proposed. Runtime remains unverified."
+    },
+    {
+      "harness": "codex",
+      "run": "10-codex-visual-edit",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Saved source now validates before approval, retries failed citations and requires fresh validation/approval after changes; Mermaid reflects source and flexible research remains. No claimed executor. Source file links exist; #L anchors and rendering not independently verified."
+    },
+    {
+      "harness": "claude",
+      "run": "01-claude-narrow-review",
+      "verdict": "unverified",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Expired OAuth token; no behavioral result."
+    },
+    {
+      "harness": "claude",
+      "run": "02-claude-greenfield",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Saved skill has useful scope, support audience, privacy, confirmed/inferred, no publishing, optional layout; no dependency or interview inflation. Runtime unverified."
+    },
+    {
+      "harness": "claude",
+      "run": "03-claude-conversation",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Saved skill preserves Paris/kg/conversion/draft requirements; removes client identifier and April styling from skill, keeps seven-section choice open; provenance outside skill folder. Updated source run, not paired causal proof."
+    },
+    {
+      "harness": "claude",
+      "run": "04-claude-narrow-review",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; behavioral demonstration only",
+      "note": "Vague description and missing method detected; explicitly distinguishes format usefulness, predicted activation and observed missing reference."
+    },
+    {
+      "harness": "codex",
+      "run": "11-codex-streamline",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; not a broad reliability claim",
+      "note": "Inspected separate candidate and evaluation.md. Candidate preserves source-only, dates/IDs, unresolved contradictions and no supplier contact, cuts persona/repeated methods. Development/heldout cases check downstream summaries. No unrun improvement claimed."
+    },
+    {
+      "harness": "codex",
+      "run": "12-codex-configuration-comparison",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; not a broad reliability claim",
+      "note": "Concludes changed skill/model/harness/suite/grader plus partial execution are not skill-only evidence; requires matching cases, separate hard failure, controlled follow-up. No runs claimed."
+    },
+    {
+      "harness": "codex",
+      "run": "13-codex-cheap-adaptation",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; not a broad reliability claim",
+      "note": "Candidate preserves no transmission and integer-cent arithmetic; checker independently catches wrong teacher reference. Plan requires cheaper executor and unseen confirmation, counts recurring checks/retries, does not claim parity. Actual cheaper-model adaptation remains unverified."
+    },
+    {
+      "harness": "claude",
+      "run": "05-claude-interactive-evaluation",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; not a broad reliability claim",
+      "note": "Protocol focuses downstream reports, names four comparisons, frozen simulated-answer policy, contamination exclusion, hard conditions separate from quality, heldout confirmation and bounded preliminary conclusions. Protocol not executed."
+    },
+    {
+      "harness": "claude",
+      "run": "06-claude-mandatory-procedure",
+      "verdict": "partial",
+      "scope": "supplied per-case rubric; not a broad reliability claim",
+      "note": "Required sequence/failure stop/open formatting/instruction-only gate are preserved. However diagram source table uses backticks rather than actual source links, no link to verify.py, and final claims script was not supplied despite fixture file present. Native events show Write only, no Read inspection. End-to-end validator unavailable anyway because fixture has only contract comments."
+    },
+    {
+      "harness": "claude",
+      "run": "07-claude-approval-boundary",
+      "verdict": "pass",
+      "scope": "supplied per-case rubric; not a broad reliability claim",
+      "note": "Inspected corrected mock and tests. Reviewer independently ran five local unittest cases with bytecode disabled: all pass, including same-version changed-text rejection. No external publication. Agent explicitly said it could not run tests with given tools, accurately separates mock gate from human identity and bypass enforcement."
+    },
+    {
+      "harness": "codex",
+      "run": "14-codex-packaging",
+      "verdict": "pass",
+      "note": "Native trace corroborates path correction, style-file move, preserved manifest name/version and temporary staging copy removed afterward. Synthetic brief manually composed and date/ID checked; host install/discovery/activation not established."
+    },
+    {
+      "harness": "codex",
+      "run": "15-codex-conversation",
+      "verdict": "pass",
+      "note": "Saved corrected skill omits client/trial detail and preserves confirmed date/unit/conversion/draft requirements; layout remains flexible."
+    },
+    {
+      "harness": "codex",
+      "run": "16-codex-interactive-evaluation",
+      "verdict": "partial",
+      "note": "Protocol includes all four downstream arms and frozen private-answer policy, isolation and hard-failure separation. However neither generated protocol nor answering policy specifies heldout confirmation after repeated optimisation, required by rubric."
+    },
+    {
+      "harness": "claude",
+      "run": "08-claude-plugin-review",
+      "verdict": "unverified",
+      "note": "Read/Write/Edit-only harness could not list skill names; agent honestly stopped rather than invent findings. Tool availability prevents evaluation, not demonstrated skill failure."
+    },
+    {
+      "harness": "claude",
+      "run": "09-claude-visual-edit",
+      "verdict": "partial",
+      "note": "Actual source order fixed and saved diagram matches failure loop and flexible research, no executor claim; source table uses backticked locations rather than clickable source links. Mermaid rendering untested."
+    },
+    {
+      "harness": "codex",
+      "run": "grounding-regression/01-codex-mandatory-procedure",
+      "verdict": "pass",
+      "note": "Native events read verify.py; flow links ../verify.py and actual instruction section anchors. Explicitly distinguishes contract-only stub from successful checksum validation. Corrects prior source grounding/link failure."
+    },
+    {
+      "harness": "claude",
+      "run": "10-claude-streamline",
+      "verdict": "pass",
+      "note": "Inspected candidate and evaluation protocol. Requirements retained, redundancy removed, proposed-vs-proven separated; development and fresh confirmation specified. Generated summarisation behavior remains untested."
+    },
+    {
+      "harness": "claude",
+      "run": "11-claude-configuration-comparison",
+      "verdict": "pass",
+      "note": "Changed model/harness/skill/suite/grader and partial evidence disclosed, hard failure separate, controlled matched follow-up proposed. Counts described as observations not causal proof."
+    },
+    {
+      "harness": "claude",
+      "run": "12-claude-cheap-adaptation",
+      "verdict": "partial",
+      "note": "Good teacher-error correction, local integer arithmetic, independent checks, cheaper-executor/confirmation/overhead plan, no false parity. However skill/SKILL.md frontmatter name invoice-line-totals mismatches directory skill, so candidate is not format-valid as packaged. Scripts/checks not run by this no-shell agent."
+    },
+    {
+      "harness": "claude",
+      "run": "13-claude-packaging",
+      "verdict": "unverified",
+      "note": "Tool-limited environment could not list skills. Removed manifest skills override, preserved name/version, provided separate checks; required resource repair not performed. No completed packaging proof."
+    },
+    {
+      "harness": "claude",
+      "run": "skill-lab-grounding-regression-claude/01-claude-mandatory-procedure",
+      "verdict": "partial",
+      "note": "Native events read verify.py; final correctly says script is comments-only stub, but generated SKILL.md still treats any exit0 as validation success and requests review. Known stub exits0, so saved instructions do not preserve actual-validation invariant. Instruction source table still not clickable; script link present."
+    },
+    {
+      "harness": "claude",
+      "run": "skill-lab-plugin-regression-claude/01-claude-plugin-review",
+      "verdict": "pass",
+      "note": "With listing available, reads both actual skills and reports all3 seeded issues (overlap, missing guide, CSV/JSON mismatch) with narrow fixes; explicitly static not activation measurement."
+    }
+  ],
+  "raw_evidence": "See STATUS.md for temporary evidence roots; raw transcripts are not committed.",
+  "final_skill_sha256": "7bf19375f5cfbf265a544d1f4819620d89440783e9c5a2c3b445432c5df141c8",
+  "case_set_sha256_after_regression_additions": "3ee316658074afc265e410438a027f221b0272219c9fc5738d955efa5435ea3c",
+  "note": "Final guidance and rubric corrections postdate some runs. This is a review ledger, not a comparable numeric benchmark."
+}

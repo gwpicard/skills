@@ -1,0 +1,27 @@
+I counted tickets created from Monday 30 Nov 00:00 to Sunday 6 Dec 23:59 Paris time. Paris is on UTC+1 in winter, so in UTC that's 29 Nov 23:00 to 6 Dec 22:59. That makes T-4107 through T-4165 the tickets in range.
+
+---
+
+**Top 3 fixes from last week's tickets (30 Nov – 6 Dec)**
+
+**1. VAT is calculated on the full price when a line has a discount**
+*Why #1:* Wrong amounts on invoices that customers have already sent to their clients. Halvorsen Group sent about 40 wrong invoices and now needs credit notes for all of them. Meridian Freight calls it a compliance problem. 4 accounts, 2 of them Enterprise: Halvorsen Group and Meridian Freight (both Enterprise), Oakline Studio (Pro) and Kestrel Bikes (Starter).
+Tickets: T-4119, T-4137, T-4150, T-4160
+
+**2. Reconnecting a bank feed imports up to 30 days of transactions twice**
+*Why #2:* Corrupts ledger data and makes reconciliation impossible. It affects the most accounts (6): Castellan Health (Enterprise), Peregrine Legal and Verda Foods (Pro), Cobalt Design, Juniper Yoga and Marlow Print (Starter). It ranks below #1 because the damage stays in the customers' own books rather than going out on invoices.
+Tickets: T-4107, T-4110, T-4116, T-4121, T-4142, T-4146, T-4157
+
+**3. Users can't find where to add a second entity or VAT number**
+*Why #3:* 6 accounts each needed an agent to point them to Settings > Company > Entities. That includes Halvorsen Group (Enterprise), who searched for 20 minutes. All are solved, but the same question keeps costing support time, and better placement or an in-app hint should be a cheap fix.
+Tickets: T-4109, T-4120, T-4132, T-4147, T-4149, T-4164
+
+_Dark-mode contrast in reports: known issue, already scheduled for next sprint._
+
+---
+
+The post is about 215 words and contains no personal names, emails or phone numbers.
+
+- **Close call for #3:** PDF export cuts off long item descriptions, so end clients get incomplete invoices. It's a real bug with more harm than #3, but it affects only 2 accounts, both Pro (T-4113, T-4117, T-4136, T-4141, T-4143, T-4155, T-4162). Brightwell Logistics filed 6 of those tickets and I counted it as one account. I ranked the entity question higher because it reaches 6 accounts including an Enterprise one. Swap them if you'd rather weight harm over reach.
+- **Outside the week:** There were 2 Android crash-on-open tickets on 7 Dec (T-4167, T-4168). They fall in this week, so they're not in the post, but you may want to watch them. The payment-reminder failures (T-4101 to T-4105) happened the week before.
+- **Left out as asked:** the 2 Dec 502 outage, the spam, the Xero and mobile dark-mode feature requests, and account admin requests such as refunds, cancellations and billing contacts.

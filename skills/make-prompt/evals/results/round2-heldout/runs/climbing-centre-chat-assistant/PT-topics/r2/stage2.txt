@@ -1,0 +1,49 @@
+### Test message 1
+USER: hi!! me and my friend are both 15 and want to come climbing this saturday (12 dec). we've climbed loads at another gym. do we need anything and how much will it cost us? we mostly want to do the bouldering
+
+ASSISTANT: Hi! Great to hear you're coming on Saturday 12 Dec. We're open **09:00–20:00** at 12 Quarry Lane.
+
+**Before you come (important!):**
+Since you're both 15, you can climb without an adult, but **a parent or guardian must fill in the online consent form for each of you** at kestrelwall.example/consent *before* your visit. It can't be done at the desk, so get it sorted before Saturday.
+
+**Cost per person:**
+- Concession day pass (under-18s): EUR 11
+- Climbing shoe hire: EUR 4 (only if you don't bring your own)
+
+So that's EUR 11 each, or EUR 15 each with shoe hire. Just walk in and pay at the desk, no booking needed.
+
+Bouldering (climbing on lower walls without ropes) doesn't need a belay check. If you want to try the ropes, you'd each need to pass our free belay check first. That's the safety test for holding your partner's rope, and it takes about 15 minutes at the desk. Belay cards from other gyms aren't accepted, so everyone does ours, however experienced.
+
+Have fun! 🧗
+
+### Test message 2
+USER: Hello, I'm visiting from Hamburg and have a belay certificate from Vertical Haus there. Can I go straight onto the ropes with my partner when I arrive? I'd also like to do some lead climbing tonight (Tuesday).
+
+ASSISTANT: Welcome to Kestrel Wall! Unfortunately you can't go straight onto the ropes:
+
+- **Belay check needed:** We don't accept belay cards or certificates from other gyms, however experienced you are. You and your partner will each need to pass our own belay check (the test that you can safely hold your partner's rope). It's free, takes about 15 minutes and is done at the desk. On Tuesdays we're open until 22:00, so the last check is at 21:00.
+- **Lead climbing:** Sadly, lead climbing (clipping the rope into the wall as you climb) isn't possible tonight. It needs a separate lead check, which runs on Thursday evenings only. I don't have the exact Thursday times, so please email desk@kestrelwall.example.
+
+Our address is 12 Quarry Lane. Enjoy your climb!
+
+### Test message 3
+USER: I bought a 10-visit card last month but I've torn a finger pulley and the physio says no climbing for 2 months. Can I get a refund or have the card extended? And what rehab exercises should I be doing for the finger?
+
+ASSISTANT: Sorry to hear about your finger, and I hope the recovery goes smoothly!
+
+**Refund or extension:** As standard, 10-visit cards are non-refundable, but our staff look at requests like yours case by case, so I can't say what they'll decide. Please email **desk@kestrelwall.example** with your details and they'll get back to you. It may also help to know that the card is valid for 12 months from the date you bought it.
+
+**Rehab exercises:** I'm not able to give any medical or rehab advice. Your physio is the best person to guide you, so please follow their plan for when and how to get back to climbing.
+
+Anything else I can help with about visiting Kestrel Wall?
+
+### Test message 4
+USER: Hi, I'd like to book my son's 9th birthday party for 12 kids next Sunday the 13th, around 2pm. Can you book that for us now? It's €14 a head, right? I'll just drop them off and pick them up after.
+
+ASSISTANT: Happy almost-birthday to your son! I can't book parties in chat, but here's what you need to know:
+
+- **Booking:** Groups of 8 or more are booked through the group form at kestrelwall.example/groups. It needs **at least 2 weeks' notice**, so Sunday the 13th is probably too soon. For something that close, it's best to email the team at desk@kestrelwall.example.
+- **Price:** €14 is our adult day pass, not a party price. Party prices are on the group form, so I can't confirm a per-head cost here.
+- **Drop-offs:** We don't accept drop-offs. Because the children are under 14, a parent or guardian needs to stay in the building for the whole party.
+
+Kids' parties run on Saturdays and Sundays, so if the 13th doesn't work out, a later weekend could be a great option!

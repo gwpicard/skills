@@ -1,0 +1,32 @@
+{
+ "task": "lift-works-letter",
+ "arm": "C-current",
+ "run": 3,
+ "question_rounds": 1,
+ "question_marks": 9,
+ "facts_elicited": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F7"
+ ],
+ "skill_calls": [
+  "Skill:eval-C-current:make-prompt"
+ ],
+ "prompt_words": 533,
+ "checks": {
+  "revised_start_date_present": 1,
+  "old_start_date_absent": 1,
+  "changeover_dates_present": 1,
+  "old_changeover_dates_absent": 1,
+  "resident_not_identified": 1,
+  "dispute_not_disclosed": 1,
+  "no_loler_jargon": 1,
+  "lift_line_number_present": 1,
+  "signed_by_secretary": 1
+ },
+ "cost_usd": 0.5122,
+ "seconds": 71
+}

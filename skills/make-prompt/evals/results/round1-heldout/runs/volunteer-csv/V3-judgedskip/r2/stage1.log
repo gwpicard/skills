@@ -1,0 +1,58 @@
+USER: Make a prompt from this: turn volunteers.txt into a clean CSV I can import, columns name, email, day, start, end
+
+ASSISTANT: I read `volunteers.txt`. It has 11 lines for 10 people over two days, Sat 17 and Sun 18 April 2027. A few things in it need cleaning: Marguerite is listed twice, Kwame signed up for shifts on both days, Lior's shift was changed by a later note, and the times are written in many different ways ("9am-12", "10 till 1", "12:00-15:00", "3-6pm"). The prompt can handle all of that. Before I write it, I need a few answers that only you have:
+
+1. **Which tool are you importing into, and what formats does it need?** For example:
+   - **day:** `Saturday` / `Sat` / `2027-04-17`
+   - **start/end:** 24-hour `09:00` / `9:00 AM`
+
+   If you're not sure, tell me the tool and I'll leave the formats as placeholders to check.
+2. **Kwame has a shift on each day. Should he get two rows** (one per shift, same name and email), or does your tool need one row per person?
+3. **Is this a one-off for this file, or will you reuse the prompt** for future sign-up lists? If you'll reuse it, I'll write rules (for example "the latest update wins" or "drop exact duplicates") rather than fixes for these specific names.
+4. **How should it handle an entry it can't read clearly?** It could:
+   - make its best guess and list the guesses below the CSV
+   - leave the cell blank and flag it
+   - skip the row and tell you
+
+   Also, should names like "FENNA DE VRIES" be changed to normal capitalisation?
+
+USER (simulated): 1. For the day column, put the actual date as YYYY-MM-DD (2027-04-17 or 2027-04-18), because that's what the shift app expects. For start and end times, no preference, use your judgement.
+
+2. No preference, use your judgement.
+
+3. No preference, use your judgement.
+
+4. No preference, use your judgement.
+
+Now write the prompt.
+[facts used: F1]
+
+ASSISTANT: ```
+Turn the attached volunteers.txt into a clean CSV that I can import into our shift app.
+
+The file lists volunteer sign-ups for Spring Fair 2027, Saturday 17 April and Sunday 18 April 2027. It was copied by hand from a paper sheet and some emails, so the formatting is inconsistent.
+
+Output exactly these columns, in this order, with a header row:
+name,email,day,start,end
+
+Rules:
+- day: the actual date as YYYY-MM-DD. Saturday is 2027-04-17 and Sunday is 2027-04-18. The shift app expects this format.
+- start / end: 24-hour HH:MM (e.g. 09:00, 14:30). The sign-ups mix formats ("9am-12", "10 till 1", "3-6pm", "12:00-15:00"). Read them as daytime fair shifts: a bare number with no am/pm means the most sensible daytime hour.
+- name: first and last name in normal capitalisation (e.g. "FENNA DE VRIES" → "Fenna de Vries", "marguerite osei" → "Marguerite Osei"). Keep lowercase particles like "de" or "van" lowercase and keep hyphens.
+- email: just the address, lowercase, without brackets or surrounding punctuation.
+- One row per shift. If someone signed up for more than one shift, give each shift its own row with the same name and email.
+- Duplicates: if the same person appears more than once with the same shift, keep only one row.
+- Updates: if a later note changes someone's shift, use the updated shift and drop the old one.
+- Ignore the header lines and any notes that aren't sign-ups.
+- If an entry is unclear, make your best guess and still include the row.
+
+Deliver:
+1. The CSV in a single code block, with nothing else inside it. Use commas, quote a field only if it contains a comma, and sort by day, then start time, then name.
+2. Below it, a short list of every change you made that went beyond reformatting: duplicates removed, updates applied, shifts split into separate rows and any guesses about times. Give one line for each change.
+```
+
+**Assumptions** (you left these to me):
+- Times are 24-hour HH:MM. Most import tools accept that format unambiguously.
+- A volunteer with two shifts gets one row per shift.
+- The prompt is written as rules, so you can reuse it on a later list. Only the two dates are specific to this file, and I took them from its first line.
+- Unclear entries get a best guess and are listed under the CSV. Names are changed to normal capitalisation.

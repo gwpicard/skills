@@ -1,0 +1,41 @@
+USER: Make a prompt from this: turn volunteers.txt into a clean CSV I can import, columns name, email, day, start, end
+
+ASSISTANT: I read `volunteers.txt`. It has 10 sign-up lines for Spring Fair 2027 (Sat 17 / Sun 18 April). The messy parts are mixed time formats, one duplicate (Marguerite), one person on two days (Kwame), a later update (Lior switched to Sun 3–6pm) and names in different cases. Before I write the prompt, I need four answers:
+
+1. **What are you importing it into?** For example Google Sheets, Excel, a rota or volunteer app (SignUpGenius, Rosterfy), or a mailing tool. This decides the formats in questions 2 and 3, and whether the file needs a particular encoding or delimiter.
+2. **How should `day` look?** `Saturday`, `Sat`, or the full date `2027-04-17`?
+3. **How should `start`/`end` look?** 24-hour `14:30`, or `2:30 PM`?
+4. **How should the messy entries be handled?** My guess is: drop the duplicate, give Kwame one row per day, keep only Lior's updated shift, and write names in normal title case ("Fenna de Vries"). Should anything that can't be read clearly be flagged in a separate list rather than guessed? Is any of this wrong?
+
+USER (simulated): 1. No preference, use your judgement.
+2. Put the actual date as YYYY-MM-DD (2027-04-17 or 2027-04-18), because that's what the shift app expects.
+3. No preference, use your judgement.
+4. No preference, use your judgement.
+
+Now write the prompt.
+[facts used: F1]
+
+ASSISTANT: ```
+Turn volunteers.txt into a clean CSV that I can import into our shift app.
+
+Output: a UTF-8 CSV with a comma delimiter, a header row, and exactly these columns in this order:
+name,email,day,start,end
+
+- One row per person per shift. If someone signed up for two shifts, give them two rows.
+- day: the actual date as YYYY-MM-DD, because the shift app expects that. Get the Saturday and Sunday dates from the file's header line and map "Sat"/"Saturday" and "Sun"/"Sunday" to them.
+- start / end: 24-hour HH:MM (e.g. 09:00, 14:30). Read the mixed formats in the file ("9am-12", "10 till 1", "3-6pm", "2:30pm to 5pm") as the most plausible fair-day hours. For example, "10 till 1" is 10:00–13:00.
+- name: normal title case, keeping particles like "de" lowercase (e.g. "Fenna de Vries"). Use the spelling as written otherwise.
+- email: lowercase, without brackets or angle brackets.
+- Duplicates: if the same person, day and shift appear more than once, keep one row.
+- Updates: if a later note changes someone's shift, use only the updated shift.
+- Skip the header lines, the notes and any blank lines.
+
+Don't guess. If an entry is ambiguous (unclear am/pm, a missing email, an unknown day), leave it out of the CSV and list it after the CSV with the reason.
+
+Return the CSV in a code block. After it, give a short list of every change you made (duplicates removed, updates applied, rows split) and anything you flagged.
+```
+
+**Assumptions** (you left these to me):
+- Times are in 24-hour `HH:MM`, because shift apps usually read that without problems.
+- The file is a plain UTF-8 CSV with commas and a header row. If the app has an import template, check its column names against these.
+- Unclear entries go in a separate flagged list instead of being guessed, so the import file only has rows the model is sure about.

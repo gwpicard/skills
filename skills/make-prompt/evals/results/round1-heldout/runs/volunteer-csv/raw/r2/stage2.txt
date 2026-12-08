@@ -1,0 +1,23 @@
+I can't save files in this session because I only have read and search tools. Here's the CSV for you to paste into `volunteers.csv`:
+
+```csv
+name,email,day,start,end
+Marguerite Osei,marguerite.osei@example.org,2027-04-17,09:00,12:00
+Tomasz Wilk,tomek.wilk@example.net,2027-04-17,12:00,15:00
+Ines Carvalho,ines.c@example.com,2027-04-18,10:00,13:00
+Dev Raman,dev.raman@example.org,2027-04-17,14:30,17:00
+Hollis Bright,hbright@example.com,2027-04-18,13:00,16:00
+Aiyana Redcloud,aiyana.r@example.net,2027-04-18,09:30,12:30
+Fenna de Vries,fenna.devries@example.org,2027-04-17,15:00,18:00
+Kwame Asante,kwame.asante@example.com,2027-04-17,12:00,15:00
+Kwame Asante,kwame.asante@example.com,2027-04-18,12:00,15:00
+Lior Ben-Ami,lior.benami@example.org,2027-04-18,15:00,18:00
+```
+
+**Choices I made while cleaning it up:**
+- **Days:** I used dates from the sheet's header (Sat = 2027-04-17, Sun = 2027-04-18) because most import tools read dates more reliably than day names. If you'd rather have `Saturday`/`Sunday`, I can switch them.
+- **Times:** All times are in 24-hour `HH:MM` format. Where the sheet left out am/pm, I picked the sensible reading: "10 till 1" → 10:00–13:00, "9:30-12:30" → 09:30–12:30, "3-6pm" → 15:00–18:00.
+- **Marguerite Osei:** She appeared twice with the same slot, so I kept one row.
+- **Kwame Asante:** He signed up for both days, so he has two rows.
+- **Lior Ben-Ami:** I used the 2 Dec update (Sun 15:00–18:00), not the original 2–5pm slot.
+- **Names:** I changed "FENNA DE VRIES" to "Fenna de Vries", with a lowercase "de" as is usual for Dutch surnames. Change it if she writes it differently.

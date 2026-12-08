@@ -1,0 +1,48 @@
+# Support ticket review: week of 30 Nov – 6 Dec 2026
+
+**Scope:** 59 of the 68 tickets in `tickets.csv` were created in the window. I left out 9: 7 from 26–29 Nov (T-4101–T-4107) and 2 from 7 Dec (T-4167, T-4168). I used the excluded tickets only to tell when an issue started. One ticket in the window is spam (T-4139).
+
+## 1. Fix first
+
+**#1 VAT is calculated on the full price when a line has a discount.** Invoices show more tax than they should.
+- **Accounts:** 4. Halvorsen Group and Meridian Freight (Enterprise), Oakline Studio (Pro), Kestrel Bikes (Starter).
+- **Dates:** first report 1 Dec, still coming in on 5 Dec.
+- **Tickets:** T-4119, T-4137, T-4150, T-4160. They were tagged invoices, billing and other.
+- **Quote:** *"We have sent about 40 invoices to clients with the wrong total and now need credit notes for all of them."* (T-4119)
+- **Why it ranks first:** these are wrong numbers on documents that go to clients and tax authorities. Meridian calls it "a compliance problem". There's no workaround, and two of the four accounts are Enterprise.
+
+**#2 Reconnecting a bank feed re-imports about 30 days of transactions as duplicates.**
+- **Accounts:** 5. Castellan Health (Enterprise), Peregrine Legal and Verda Foods (Pro), Juniper Yoga and Marlow Print (Starter).
+- **Dates:** started 29 Nov (T-4107, Cobalt Design, Starter) and still coming in on 5 Dec.
+- **Tickets:** T-4110, T-4116, T-4121, T-4142, T-4146, T-4157. They were tagged bank-sync, integrations, login, bug and other.
+- **Quote:** *"Reconciliation is impossible."* (T-4110)
+- **Why it ranks second:** it reaches more accounts than #1 and has been running longer, so this was the hard call. I put it second because the damage stays inside the customer's own books and can be cleaned up by hand, painfully. The VAT errors have already gone out to third parties.
+- **Possible second bug:** Peregrine and Verda say the connection drops every few days, which forces the reconnect. That may be a separate fault that makes this one worse.
+
+**#3 PDF export cuts long line descriptions after two lines.**
+- **Accounts:** 2, both Pro: Brightwell Logistics and Rook Analytics.
+- **Dates:** first report 30 Nov, still coming in on 5 Dec.
+- **Tickets:** T-4113, T-4117, T-4136, T-4141, T-4155, T-4162, T-4143.
+- **Quote:** *"Our customers get incomplete invoices… our biggest client complained."* (T-4117, T-4155)
+- **Why it ranks third:** it's ongoing, it affects invoices customers send to their own clients, and no workaround has been offered.
+- **Read the volume with care:** 6 of the 7 tickets come from Brightwell chasing an answer ("5th time asking"). That signals a weak support response more than wide reach.
+
+## 2. Also worth fixing
+4. **502 outage, 2 Dec, about 08:05–09:40 UTC.** 8 accounts across every plan, including 2 Enterprise (T-4123–T-4130). This was the widest-reaching problem of the week. It's below #3 only because it recovered on its own and hasn't come back. All 8 tickets were closed as "solved" with no explanation, so check that a root-cause write-up exists.
+5. **Dark mode: reports figures are unreadable (dark grey on black).** 10 accounts (8 Starter, plus Pro accounts Quarry Lane Architects and Willow Vets), 13 tickets. Started 28 Nov and still coming in on 6 Dec. This is the largest group by volume, but it's cosmetic and turning dark mode off gets around it. Tickets: T-4108, 4112, 4115, 4122, 4133, 4138, 4140, 4144, 4151, 4154, 4159, 4163, 4166. They were tagged low, normal and high priority.
+
+## 3. Feature requests
+- **Xero integration or export:** Meridian Freight (Enterprise), Rook Analytics (Pro), Peregrine Legal (Pro). Tickets T-4111, T-4145, T-4161.
+- **Dark mode in the mobile app:** Ivy Lane Photo (Starter). Ticket T-4156.
+
+## 4. Not product issues (16 tickets)
+- **6 how-to questions, all the same one: "how do I add a second VAT number or entity?"** 6 accounts, including Halvorsen Group (Enterprise): T-4109, 4120, 4132, 4147, 4149, 4164. Agents answered every one with Settings > Company > Entities. This is a discoverability gap. Halvorsen "searched settings for 20 minutes." Linking "VAT number" to Entities in settings search or the VAT field would likely prevent these tickets.
+- **10 billing or admin requests:** refunds, receipts, billing-contact changes and cancellations. T-4134 and T-4135 are one request submitted twice. Billing-contact changes (2) and receipt or invoice copies (2) could be self-serve.
+
+## 5. Data caveats
+- **Payment reminders not sent:** 4 accounts on 26–28 Nov (T-4101–T-4105; Pro and Starter). All were closed "solved" with no explanation, and none were reported this week. It's probably fixed, but please confirm. If it isn't, it belongs in the top 3.
+- **Android app crashes on launch:** 2 Starter accounts on 7 Dec (T-4167, T-4168). This is outside the window but new, so watch it this week.
+- **Possible billing defects:** T-4152 (charged twice) and T-4114 (charged for the annual plan by mistake) were both closed with no explanation. I counted them as admin requests, but they may be bugs.
+- **Dark-mode duplicates:** all 13 dark-mode tickets in the window have identical text, which suggests a form or macro. The account count (10) is the reliable figure.
+- **Small numbers:** every count here is small, so the rankings depend on severity, not on trends. The number of tickets per account says more about how persistent a customer is than how widespread a problem is.
+- **Personal data:** some descriptions contain phone numbers or a personal email address. I left them out of this memo.

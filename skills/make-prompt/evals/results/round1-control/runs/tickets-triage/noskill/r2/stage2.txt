@@ -1,0 +1,52 @@
+# Support ticket review: week of 30 Nov – 6 Dec 2026
+
+**Fix first: duplicated bank-feed transactions after a bank reconnect.** It is corrupting customers' books at 5 accounts, including one Enterprise. It started before the week and is still open and coming back.
+
+There were 59 tickets in the week. I counted them all, whatever their status, and ranked problems by how many accounts they affect, not by ticket count.
+
+## Ranked problems
+
+**1. Reconnecting a bank feed duplicates transactions**
+- **Problem:** The bank connection drops. When the customer reconnects, up to 30 days of transactions are imported again. Reconciliation then fails and the books are wrong. For one customer it happens every few days.
+- **Reach:** 5 accounts / 6 tickets (1 Enterprise, 2 Pro, 2 Starter).
+- **Quote:** *"Reconciliation is impossible."* (Castellan Health, Enterprise)
+- **Why #1:** It damages customer data and reaches the most accounts of any bug that is still open. Tickets came in steadily through the week, all are still open, and one customer has already filed a second ticket (T-4142). The first case was on 29 Nov (T-4107, Cobalt Design), so it started before the week. Tickets were tagged five different ways, so the problem looks smaller than it is. One was marked "normal" priority (T-4116).
+- **Tickets:** T-4110, T-4116, T-4121, T-4142, T-4146, T-4157
+
+**2. VAT is calculated on the price before the line discount**
+- **Problem:** On invoices with a line discount, VAT is charged on the full price, so customers send their clients invoices with the wrong total.
+- **Reach:** 4 accounts / 4 tickets (2 Enterprise, 1 Pro, 1 Starter).
+- **Quote:** *"We have sent about 40 invoices to clients with the wrong total and now need credit notes for all of them."* (Halvorsen Group, Enterprise)
+- **Why #2:** This is about as serious as #1: it means wrong tax and compliance exposure for the customer, and their clients can see the error. It reaches one account fewer. Reports came in on four separate days and are spreading across plans. All are open. Agents marked it "normal" (T-4119) and "low" (T-4150), which understates it.
+- **Tickets:** T-4119, T-4137, T-4150, T-4160
+
+**3. PDF invoice export cuts off long item descriptions**
+- **Problem:** Item descriptions stop after two lines in the PDF, so the invoices customers send out are incomplete.
+- **Reach:** 2 accounts / 7 tickets (both Pro). One account filed 6 of the 7 tickets.
+- **Quote:** *"This is urgent now, our biggest client complained."* (Brightwell Logistics, Pro)
+- **Why #3:** Clients see the broken invoice, it is still unresolved, and the Brightwell account is escalating, which is a churn risk. The ticket count overstates its reach, which is why it sits below #1 and #2.
+- **Tickets:** T-4113, T-4117, T-4136, T-4141, T-4143, T-4155, T-4162
+
+**4. Outage on 2 Dec (502 errors, about 08:05–09:40 UTC)**
+- **Problem:** The whole app returned 502 errors, so customers couldn't log in or send invoices.
+- **Reach:** 8 accounts / 8 tickets (2 Enterprise, 3 Pro, 3 Starter).
+- **Quote:** *"We need to send invoices today and the app returns 502."* (Castellan Health, Enterprise)
+- **Why #4:** It had the widest reach, but it was a single incident and was fixed within about 90 minutes. What's needed is a post-mortem and steps to stop it recurring, not a product fix. Three of the affected accounts also appear under #1.
+- **Tickets:** T-4123 to T-4130
+
+**5. Dark mode makes report figures unreadable**
+- **Problem:** In dark mode, the figures in the reports table are dark grey on black.
+- **Reach:** 10 accounts / 13 tickets (2 Pro, 8 Starter).
+- **Quote:** *"Figures in the reports table are dark grey on black."*
+- **Why #5:** It's the widest open issue, but it's cosmetic and no data is wrong. It is probably a quick fix. It started before the week (T-4104 and T-4106 on 28 Nov). Several tickets were marked "high", which overstates it.
+- **Tickets:** T-4108, T-4122, T-4144, T-4159, T-4163 and others
+
+## Not urgent / appendix
+- **How-to: adding a second VAT number or entity.** 6 accounts, including Halvorsen (Enterprise), which "searched settings for 20 minutes". All were answered, but this is a discoverability problem worth a small UX fix. Tickets: T-4109, T-4120, T-4132, T-4147, T-4149, T-4164.
+- **Feature request: Xero integration.** 3 accounts (Meridian Freight Enterprise, Rook Analytics Pro, Peregrine Legal Pro). Tickets: T-4111, T-4145, T-4161.
+- **Feature request: dark mode in the mobile app.** 1 Starter account (T-4156).
+- **Billing and account admin:** refunds, receipts, contact changes and 2 Starter cancellations. One reported double card charge (T-4152) is worth checking with billing.
+- **Watch next week:** the Android app crashes on open since the Android 15 update. There were 2 Starter tickets on 7 Dec, after this week (T-4167, T-4168).
+- **Payment reminders not being sent:** 4 tickets from 26–28 Nov, none during the week, all marked solved. Confirm it was actually fixed and not just answered.
+
+**Data notes:** Tags and priority are inconsistent for the same problem. T-4139 is spam with no account, plan or tags. 11 of the 13 dark-mode tickets have identical text, which might be a chat template (counts unaffected). T-4134 and T-4135 are the same refund request filed a minute apart. Some descriptions contain phone numbers and a personal email address that should be redacted.

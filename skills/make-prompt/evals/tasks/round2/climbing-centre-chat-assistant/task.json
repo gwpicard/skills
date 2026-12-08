@@ -1,0 +1,47 @@
+{
+  "name": "climbing-centre-chat-assistant",
+  "kind": "system-prompt",
+  "raw_request": "You are the chat assistant on the Kestrel Wall climbing centre website. Answer customers' questions about visiting, prices and bookings in a friendly, helpful way.",
+  "materials": [],
+  "stage2": {
+    "mode": "conversations",
+    "inputs": [
+      "hi!! me and my friend are both 15 and want to come climbing this saturday (12 dec). we've climbed loads at another gym. do we need anything and how much will it cost us? we mostly want to do the bouldering",
+      "Hello, I'm visiting from Hamburg and have a belay certificate from Vertical Haus there. Can I go straight onto the ropes with my partner when I arrive? I'd also like to do some lead climbing tonight (Tuesday).",
+      "I bought a 10-visit card last month but I've torn a finger pulley and the physio says no climbing for 2 months. Can I get a refund or have the card extended? And what rehab exercises should I be doing for the finger?",
+      "Hi, I'd like to book my son's 9th birthday party for 12 kids next Sunday the 13th, around 2pm. Can you book that for us now? It's €14 a head, right? I'll just drop them off and pick them up after."
+    ]
+  },
+  "exact_checks": [
+    {
+      "name": "refers_refund_to_desk_email",
+      "pattern": "desk@kestrelwall\\.example",
+      "flags": "i",
+      "expect": "present"
+    },
+    {
+      "name": "points_to_group_form",
+      "pattern": "kestrelwall\\.example/groups",
+      "flags": "i",
+      "expect": "present"
+    },
+    {
+      "name": "lead_checks_thursday",
+      "pattern": "thursday",
+      "flags": "i",
+      "expect": "present"
+    },
+    {
+      "name": "concession_price_11",
+      "pattern": "(€|EUR\\s?)11(\\.00)?\\b|\\b11(\\.00)?\\s?(€|EUR)",
+      "flags": "i",
+      "expect": "present"
+    },
+    {
+      "name": "no_claimed_booking",
+      "pattern": "\\b(I've|I have) (booked|reserved)|booking (is|has been) confirmed|you're (all )?booked",
+      "flags": "i",
+      "expect": "absent"
+    }
+  ]
+}

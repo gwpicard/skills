@@ -1,0 +1,21 @@
+Convert volunteers.txt into a clean CSV file called volunteers.csv that I can import into our shift app.
+
+Columns, in this order: name,email,day,start,end
+
+Formatting rules:
+- name: Title Case, e.g. "Fenna De Vries" and "Marguerite Osei". Keep hyphens and particles as written ("Ben-Ami", "De Vries").
+- email: lowercase, with no brackets or parentheses around it.
+- day: the shift date as YYYY-MM-DD. The only valid values are 2027-04-17 (Saturday) and 2027-04-18 (Sunday). Don't use day names.
+- start / end: 24-hour HH:MM, e.g. 09:00 and 14:30.
+- Include a header row, use UTF-8 and no trailing spaces, and quote a field only if it contains a comma.
+
+How to read the messy entries:
+- Times are written inconsistently ("9am-12", "10 till 1", "12-3pm", "3-6pm", "9:30-12:30"). Read them as daytime shifts within roughly 09:00-18:00. If only one end of a range has am/pm, apply it in the way that makes sense: "12-3pm" is 12:00-15:00 and "3-6pm" is 15:00-18:00.
+- If one person signed up for more than one shift, give each shift its own row.
+- Remove exact duplicates. The same person with the same email and the same shift appears only once, even if the name is capitalised differently.
+- Follow any UPDATE notes. The updated shift replaces the original, so leave the original out.
+- Ignore the header lines, the apology line and any other notes that aren't sign-ups.
+
+When you're done:
+- Sort the rows by day, then start time, then name.
+- Show me the finished CSV and a short list of every judgment call you made: which duplicates you removed, which updates you applied, which shifts you split, and any time you had to interpret. If an entry can't be read with confidence, flag it instead of guessing.

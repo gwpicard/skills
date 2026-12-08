@@ -1,0 +1,24 @@
+Each week you write the "what to fix first" post for our product team. This week's support ticket export is at: {{PATH_TO_tickets.csv}}
+
+WHICH TICKETS COUNT
+Use only tickets created last week, Monday 00:00 to Sunday 23:59 Paris time (Europe/Paris, so take daylight saving into account). The `created_at` timestamps in the CSV are in UTC, so convert them before filtering. Ignore spam and messages that don't come from customers.
+
+WHAT TO DO
+1. Group the tickets by underlying problem, not by tag or subject. Tags and priorities are applied inconsistently. The same problem often appears under different tags, and one customer chasing the same issue several times is one problem.
+2. Separate product problems (bugs, broken behaviour, confusing UI) from routine requests (refunds, cancellations, receipts, contact changes) and feature requests. Only product problems can be ranked.
+3. Rank the product problems with these rules, in this order:
+   - First: anything that makes money amounts wrong (totals, tax, charges) or loses or corrupts customer data.
+   - Then: weight by who is affected. Enterprise accounts count for more than Pro or Starter. Count distinct affected accounts, not tickets.
+   - Use repeat follow-ups and customer escalation as a tiebreaker, not as a primary signal.
+4. Excluded from the ranking:
+   - The 2 December 2026 outage (502 errors, about 08:00–09:45 UTC). It was a hosting incident, it's resolved and it has a post-mortem. It isn't a product fix.
+   - Dark-mode contrast in reports. It's already scheduled for next sprint. Mention it in one line as known, and don't rank it.
+
+WHAT TO POST
+A message for the #product-weekly Slack channel. The readers are the product manager and two engineering leads, reading on their phones. It must fit on one screen: 250 words at most.
+- Exactly three items, ranked 1–3. Each item gets a one-line description of the problem, why it ranks there (money/data, Enterprise, number of affected accounts), and the ticket IDs so readers can look them up.
+- Then the one line on dark mode being known.
+- Use Slack formatting. No preamble or sign-off.
+
+PRIVACY (GDPR)
+You may name accounts (company names). Never include customer names, email addresses or phone numbers, even if they appear in ticket text. Don't quote ticket descriptions that contain them.

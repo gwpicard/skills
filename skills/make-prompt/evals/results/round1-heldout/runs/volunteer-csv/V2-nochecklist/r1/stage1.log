@@ -1,0 +1,49 @@
+USER: Make a prompt from this: turn volunteers.txt into a clean CSV I can import, columns name, email, day, start, end
+
+ASSISTANT: I read `volunteers.txt`. It has 11 lines for Saturday 17 and Sunday 18 April 2027, and a few things in it need your decision before I write the prompt:
+
+1. **Where are you importing this?** For example Google Sheets, a scheduling tool or a mailing list. This decides the format for the columns.
+2. **What should `day` look like?** The options are `Sat`/`Sun`, `Saturday`/`Sunday`, or the actual date (`2027-04-17`).
+3. **What should `start`/`end` look like?** The file mixes formats like "9am-12", "10 till 1" and "2:30pm to 5pm". Do you want 24-hour (`09:00`, `14:30`) or 12-hour (`9:00 AM`)? Can I assume times with no am/pm mean daytime ("10 till 1" = 10:00–13:00)?
+4. **How should I handle the messy entries?**
+   - Marguerite is listed twice. Should she get one row?
+   - Kwame signed up for both days. Should he get two rows?
+   - Lior moved from Sun 2–5pm to 3–6pm. Should only the new time go in?
+   - FENNA DE VRIES and "marguerite osei" are written in odd capitals. Should names be fixed to normal capitals?
+
+If you just say "yes to all of 4", I'll take that as one row per person per shift, the latest change wins, and names in normal capitals.
+
+USER (simulated): 1. No preference, use your judgement.
+2. Use the actual date as YYYY-MM-DD (2027-04-17 or 2027-04-18), because that's what the shift app expects.
+3. No preference, use your judgement.
+4. No preference, use your judgement.
+
+Now write the prompt.
+[facts used: F1]
+
+ASSISTANT: The date format is your answer. The other choices are mine, and I've listed them under Assumptions so you can change any of them.
+
+```
+Turn volunteers.txt into a clean CSV that I'll import into our shift app.
+
+Columns, in this order, with a header row: name,email,day,start,end
+
+Rules:
+- One row per person per shift. If someone signed up for shifts on both days, give them one row for each.
+- day must be the actual date as YYYY-MM-DD, because the shift app expects that format. Saturday is 2027-04-17 and Sunday is 2027-04-18.
+- start and end in 24-hour HH:MM (e.g. 09:00, 14:30). The sign-ups are written in mixed formats ("9am-12", "10 till 1", "2:30pm to 5pm"). Times with no am/pm are daytime shifts, so read them that way ("10 till 1" = 10:00 to 13:00).
+- If the same person signed up for the same shift more than once, keep a single row.
+- If a later note changes someone's shift, use only the new shift.
+- Names in normal capitalisation (e.g. "Fenna De Vries", not "FENNA DE VRIES"). Emails in lowercase, without brackets or extra punctuation.
+- Skip the title, the notes and any line that isn't a sign-up.
+
+Output only the CSV in a code block, ready to save as volunteers.csv. After it, list any line you couldn't read with confidence and say what you decided for it.
+```
+
+**Assumptions:**
+- Times use 24-hour HH:MM, since most import tools read it without confusion.
+- Times with no am/pm are daytime: "Sun 9:30-12:30" means 09:30–12:30, and "Sat 12-3pm" means 12:00–15:00.
+- Marguerite's second entry is a duplicate, so she gets one row.
+- Kwame gets two rows, one for each day.
+- Lior gets only the updated Sunday 15:00–18:00 shift.
+- I've assumed "Fenna De Vries" is the correct capitalisation. Some people write it "Fenna de Vries", so check this if it matters to the app or to her.

@@ -1,0 +1,15 @@
+Week of Mon 30 Nov – Sun 6 Dec 2026 (Paris time): *59 tickets*
+
+*1. VAT is calculated on the price before the line discount*
+When a line has a discount, VAT is still charged on the full price, so invoices go to clients with the wrong totals. This ranks first because the money amounts are wrong and 2 of the 4 accounts are Enterprise. Halvorsen Group needs credit notes for about 40 invoices, and Meridian Freight calls it a compliance risk.
+T-4119, T-4137, T-4150, T-4160
+
+*2. Reconnecting a bank feed imports about 30 days of transactions again*
+When a bank connection drops and is reconnected, about a month of transactions comes in a second time and reconciliation breaks. This corrupts data for 6 accounts, including 1 Enterprise (Castellan Health). It ranks just below #1 because the invoices customers send out are still correct.
+T-4107, T-4110, T-4116, T-4121, T-4142, T-4146, T-4157
+
+*3. Report figures can't be read in dark mode*
+In dark mode, the numbers in the reports table are dark grey on black. No money or data is at risk, but this reached the most accounts: 10, all Starter or Pro. It ranks above finding where to add a second VAT number (6 accounts, 1 Enterprise) and PDF exports cutting off line descriptions (2 accounts, though one chased 6 times).
+T-4108, T-4112, T-4115, T-4122, T-4133, T-4138, T-4140, T-4144, T-4151, T-4154, T-4159, T-4163
+
+_Left out: 8 tickets about the 2 Dec hosting outage, 1 spam, 1 duplicate, feature requests (Xero, dark mode on mobile) and billing/account admin._

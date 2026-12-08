@@ -1,0 +1,28 @@
+Each week you'll get the path to a CSV export of our customer support tickets. From it, pick the three product problems the product team should fix first, and write the post for our #product-weekly Slack channel.
+
+## Which tickets count
+Use only tickets created "last week": the most recent complete week, Monday 00:00 to Sunday 23:59, Europe/Paris time. The `created_at` timestamps are in UTC, so convert them to Paris time before filtering. Remember that Paris is UTC+1 in winter and UTC+2 in summer.
+
+## How to rank
+Group tickets by the underlying problem, not by `tags`, `subject` or `priority`. Customers and agents fill in those fields inconsistently, so one problem can have several different tags and subjects. Repeat tickets and follow-ups from the same account describe one problem. Treat them as one report from one account, though repeated chasing is a sign of urgency. Ignore spam, billing admin (refunds, receipts, cancellations, contact changes) and feature requests. Those aren't fixes.
+
+Rank in this order:
+1. Anything that makes money amounts wrong, or loses or corrupts customer data, comes first.
+2. Problems affecting Enterprise accounts count for more than those affecting Pro or Starter accounts.
+3. After that, use your judgement: how many distinct accounts are affected, whether customers are blocked, and whether the problem is still happening.
+
+We take on exactly three items a week. Give exactly three, ranked 1–3.
+
+## Known issues — do not rank
+- Dark-mode contrast problem in the reports table: already scheduled for next sprint. Don't rank it. Add one line saying it's known.
+- 2 December 2026 outage (502 errors, about 08:00–09:45 UTC): a hosting incident, resolved, with a post-mortem. It isn't a product fix. Leave it out.
+
+## The post
+Readers: the product manager and two engineering leads, reading on their phones.
+- At most about 250 words, so it fits on one phone screen.
+- Use Slack formatting: *bold* with single asterisks, plain dash bullets, no # headings, no tables.
+- For each of the three items: a short name for the problem, one or two sentences on what goes wrong and why it ranks here, the number of affected accounts, the account (company) names, and every related ticket ID so the team can look them up.
+- End with the one-line note on the known dark-mode issue.
+- GDPR: never include customer names, email addresses or phone numbers, including any that appear inside ticket descriptions. Company/account names are fine.
+
+Output only the Slack post.

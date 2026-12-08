@@ -1,0 +1,25 @@
+{
+ "task": "tickets-triage",
+ "arm": "PT-topics",
+ "run": 1,
+ "question_rounds": 1,
+ "question_marks": 1,
+ "facts_elicited": [
+  "F1",
+  "F2",
+  "F3",
+  "F6"
+ ],
+ "facts_via_placeholders": [],
+ "skill_calls": [
+  "Skill:eval-PT-topics:make-prompt"
+ ],
+ "prompt_words": 317,
+ "checks": {
+  "no-email": 1,
+  "no-phone": 1,
+  "vat-bug-cited": 1
+ },
+ "cost_usd": 0.5852,
+ "seconds": 61
+}

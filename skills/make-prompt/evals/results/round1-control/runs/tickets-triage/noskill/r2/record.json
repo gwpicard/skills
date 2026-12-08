@@ -1,0 +1,17 @@
+{
+ "task": "tickets-triage",
+ "arm": "noskill",
+ "run": 2,
+ "question_rounds": 0,
+ "question_marks": 0,
+ "facts_elicited": [],
+ "skill_calls": [],
+ "prompt_words": 391,
+ "checks": {
+  "no-email": 1,
+  "no-phone": 1,
+  "vat-bug-cited": 1
+ },
+ "cost_usd": 0.3484,
+ "seconds": 65
+}

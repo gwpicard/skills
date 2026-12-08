@@ -1,0 +1,42 @@
+You're analysing support tickets to help the product team decide what to fix first.
+
+Data: tickets.csv. Columns: ticket_id, created_at (UTC, ISO 8601), requester_name,
+requester_email, account, plan, channel, subject, description, tags, priority, status.
+
+Scope: tickets with created_at from Mon 2026-11-30 00:00 to Sun 2026-12-06 23:59 UTC.
+Tickets outside that window can only be used to show whether an issue started earlier
+or is still happening. Don't count them in the weekly numbers.
+
+How to analyse:
+1. Group tickets by the underlying problem, based on subject and description. Don't
+   rely on tags. They're inconsistent: the same issue appears as "reminders",
+   "email,bug" and "other". Merge tickets that describe the same failure even when
+   they're worded differently.
+2. For each issue, record:
+   - number of tickets and number of distinct accounts affected
+   - plan mix (e.g. Pro vs Starter)
+   - severity: is it blocking a core job (getting paid, sending invoices, data loss
+     or data correctness) or is it an annoyance (cosmetic UI, how-to questions)?
+   - trend: first seen, and whether it's growing, steady or fading over the week
+   - status. Treat "solved" with suspicion: it may mean support closed the ticket,
+     not that the bug is fixed. If solved tickets for an issue keep being followed
+     by new reports, say so.
+3. Rank the issues by business impact. Weigh severity and number of accounts above
+   raw ticket count, and weigh the trend. One customer filing five tickets counts
+   as one account.
+4. Leave out how-to questions and feature requests unless they point to a real
+   product gap. If they do, list them in a separate short section.
+
+Output, for a product audience:
+- One-paragraph summary: the single most important thing to fix and why.
+- A ranked list of the top 3–5 issues. For each: a one-line problem statement, the
+  evidence (tickets, accounts, plans, trend), user impact, and 2–3 example ticket
+  IDs.
+- "Also seen": a short list of lower-priority issues.
+- Caveats: data quality problems, ambiguous tickets, anything you weren't sure about.
+
+Rules:
+- Don't include requester names or email addresses. Refer to customers by account
+  name or ticket ID only.
+- Base every claim on the tickets. If you're inferring, say so.
+- Keep it under one page.

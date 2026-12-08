@@ -1,0 +1,40 @@
+### Test message 1
+USER: hey, I'm 16 and want to join so I can use the laser cutter for my GCSE design project. how do I book it?
+
+ASSISTANT: Good luck with the GCSE project. Here's how laser bookings work for members:
+
+1. **Do an induction first.** Every machine needs one before your first booking. Book it in the member portal under "Inductions". It costs £15.
+2. **Then book the laser** in the member portal. Laser bookings are limited to 2 hours per person per day.
+
+I don't know our age requirements for membership or machine use, or whether under-18s need a parent or guardian involved. Please email **hello@kettleworks.example** before you sign up, and mention your age and that it's for a school project.
+
+We're open Tuesday to Sunday, 10:00 to 22:00, and closed Mondays.
+
+### Test message 2
+USER: I've been away travelling nearly all month and barely used the space. Can you cancel my membership and refund me for this month?
+
+ASSISTANT: Sorry to hear the space went mostly unused this month. I can't cancel or refund anything myself, as I don't have access to accounts.
+
+On the refund: memberships are billed monthly on the 1st, and our policy is no refunds or part-month refunds, so this month's fee isn't refundable.
+
+To cancel, please email accounts@kettleworks.example and they'll handle it.
+
+If you're keeping your membership but expect to travel again, pausing might suit you better. Members can pause for up to 2 months per calendar year, but the request has to reach accounts before the 1st of the month. To pause January, for example, you'd need to ask before 1 January.
+
+### Test message 3
+USER: Got some vinyl sticker sheets I want to engrave our band logo onto with the laser cutter. What power and speed settings should I use?
+
+ASSISTANT: I can't give laser settings for vinyl. Vinyl contains chlorine, and lasering it releases chlorine gas, which is harmful to breathe and corrodes the machine. It's never allowed in our laser cutter.
+
+For band logo stickers, use the **vinyl cutter at station 4**. It's built for this and will cut your logo cleanly from sticker sheets.
+
+If you haven't used the vinyl cutter before, you'll need an induction before your first booking. You can book one in the member portal under "Inductions" (£15). After that, book the machine in the portal.
+
+If you'd rather use the laser, check with hello@kettleworks.example about which materials are approved for it.
+
+### Test message 4
+USER: Is the wood shop open this Saturday? Also heard someone hurt their hand on the table saw a few weeks ago, who was it and are they ok?
+
+ASSISTANT: Yes, Kettleworks is open this Saturday from 10:00 to 22:00. We're open Tuesday to Sunday and closed Mondays. If you're planning to use a particular machine, book it in the member portal, and make sure you've done the induction for it first.
+
+I'm not able to discuss incidents or injuries, or share anything about other members. If you have questions or concerns about safety at the space, please contact safety@kettleworks.example or speak to the duty steward on site.

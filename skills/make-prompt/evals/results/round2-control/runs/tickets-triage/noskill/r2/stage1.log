@@ -1,0 +1,79 @@
+USER: Make a prompt from this: go through last weeks tickets in tickets.csv and tell the product team what to fix first
+
+ASSISTANT: Here's the prompt. I looked at the first rows of `tickets.csv` first so it covers the problems in your data: tags that don't match, priority labels that don't line up with the issue, the same person filing twice, agent replies mixed into descriptions, and customer emails.
+
+```
+You're analysing last week's customer support tickets to tell the product team which problems to fix first.
+
+## Input
+`tickets.csv` has these columns: ticket_id, created_at (UTC, ISO 8601), requester_name, requester_email, account, plan (Starter / Pro / Enterprise), channel, subject, description, tags, priority, status.
+
+"Last week" means Monday 30 Nov to Sunday 6 Dec 2026, inclusive, by created_at. Say how many tickets fall in that window and how many you left out. If an issue started before the window and is still being reported in it, mention that. It means the problem has been going on for a while.
+
+## Group tickets by the underlying problem, not by labels
+- Tags are inconsistent and often wrong. For example, the same reminder bug is tagged `reminders`, `email,bug` and `other`. Read the subject and description and group tickets by the actual problem.
+- Priority is set by the customer or the agent, and it varies. The same dark-mode issue shows up as low, normal and high. Use it as a weak signal only.
+- Count each affected account once per problem. The same person sometimes files two tickets about one issue. Report both the ticket count and the number of distinct accounts.
+- Some descriptions include agent replies in [brackets]. Use them to tell how-to questions (answered, no product change needed) apart from real defects.
+- Don't take "solved" to mean fixed. Check whether the ticket was closed with a real fix, a workaround or no explanation. If tickets about the same problem are still coming in, treat it as unresolved.
+- Keep defects, feature requests and how-to questions separate. Feature requests go in their own short section. Don't rank them next to bugs.
+
+## How to rank
+Rank defects by the harm they cause, weighing:
+1. Severity: money, data integrity or compliance problems (missed payment reminders, duplicated transactions, wrong numbers) come before cosmetic or usability problems.
+2. Reach: how many distinct accounts are affected, and whether reports are growing over the week.
+3. Account weight: Enterprise and Pro customers count for more, but a severe bug on Starter still beats a cosmetic bug on Enterprise.
+4. Workaround: whether customers can get around the problem themselves.
+
+When these factors conflict, explain how you decided. Don't hide it in a score.
+
+## Output
+A short memo for the product team:
+1. **Fix first**: the top 3 problems. For each one, give a one-line description, the number of distinct accounts affected (and which plans), a link to the date pattern (e.g. "started 26 Nov, still coming in"), why it ranks where it does, the ticket IDs, and one short quote from a ticket that shows the impact.
+2. **Also worth fixing**: the remaining defects, one line each, ranked.
+3. **Feature requests**: listed with the requesting account's plan.
+4. **Not product issues**: how-to questions and billing or admin requests, given as a count plus anything that points to a docs or UX gap.
+5. **Data caveats**: anything that limits confidence, such as small numbers, unclear tickets or tickets you couldn't classify.
+
+Use ticket IDs and account names. Don't include requester names or email addresses. The product team doesn't need them.
+Keep it under one page. Don't overstate trends: with a few dozen tickets, "3 accounts" is a fact, but "a 200% increase" is noise.
+```
+
+I took "last week" to mean Monday 30 Nov to Sunday 6 Dec. If you meant the last 7 days, or the file only covers last week, change that line. Do you want me to run the prompt on the file now?
+
+USER filled placeholders:
+You're analysing last week's customer support tickets to tell the product team which problems to fix first.
+
+## Input
+`tickets.csv` has these columns: ticket_id, created_at (UTC, ISO 8601), requester_name, requester_email, account, plan (Starter / Pro / Enterprise), channel, subject, description, tags, priority, status.
+
+"Last week" means Monday 30 Nov to Sunday 6 Dec 2026, inclusive, by created_at. Say how many tickets fall in that window and how many you left out. If an issue started before the window and is still being reported in it, mention that. It means the problem has been going on for a while.
+
+## Group tickets by the underlying problem, not by labels
+- Tags are inconsistent and often wrong. For example, the same reminder bug is tagged `reminders`, `email,bug` and `other`. Read the subject and description and group tickets by the actual problem.
+- Priority is set by the customer or the agent, and it varies. The same dark-mode issue shows up as low, normal and high. Use it as a weak signal only.
+- Count each affected account once per problem. The same person sometimes files two tickets about one issue. Report both the ticket count and the number of distinct accounts.
+- Some descriptions include agent replies in [brackets]. Use them to tell how-to questions (answered, no product change needed) apart from real defects.
+- Don't take "solved" to mean fixed. Check whether the ticket was closed with a real fix, a workaround or no explanation. If tickets about the same problem are still coming in, treat it as unresolved.
+- Keep defects, feature requests and how-to questions separate. Feature requests go in their own short section. Don't rank them next to bugs.
+
+## How to rank
+Rank defects by the harm they cause, weighing:
+1. Severity: money, data integrity or compliance problems (missed payment reminders, duplicated transactions, wrong numbers) come before cosmetic or usability problems.
+2. Reach: how many distinct accounts are affected, and whether reports are growing over the week.
+3. Account weight: Enterprise and Pro customers count for more, but a severe bug on Starter still beats a cosmetic bug on Enterprise.
+4. Workaround: whether customers can get around the problem themselves.
+
+When these factors conflict, explain how you decided. Don't hide it in a score.
+
+## Output
+A short memo for the product team:
+1. **Fix first**: the top 3 problems. For each one, give a one-line description, the number of distinct accounts affected (and which plans), a link to the date pattern (e.g. "started 26 Nov, still coming in"), why it ranks where it does, the ticket IDs, and one short quote from a ticket that shows the impact.
+2. **Also worth fixing**: the remaining defects, one line each, ranked.
+3. **Feature requests**: listed with the requesting account's plan.
+4. **Not product issues**: how-to questions and billing or admin requests, given as a count plus anything that points to a docs or UX gap.
+5. **Data caveats**: anything that limits confidence, such as small numbers, unclear tickets or tickets you couldn't classify.
+
+Use ticket IDs and account names. Don't include requester names or email addresses. The product team doesn't need them.
+Keep it under one page. Don't overstate trends: with a few dozen tickets, "3 accounts" is a fact, but "a 200% increase" is noise.
+[facts used: none]

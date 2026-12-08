@@ -1,0 +1,52 @@
+USER: Make a prompt from this: go through last weeks tickets in tickets.csv and tell the product team what to fix first
+
+ASSISTANT: I read tickets.csv. It has 68 tickets dated 26 Nov to 7 Dec. The tags and priorities aren't applied consistently, some customers filed the same issue more than once, and there's at least one spam ticket. Before I write the prompt, one question:
+
+**What will the product team do with this?** Some likely answers:
+
+- **a)** Pick what goes into next sprint or this week's fixes, so they need a short ranked list
+- **b)** Read it as a weekly support-trends update, maybe in a standup or a Slack post
+- **c)** Use it once to settle a debate about one or two specific issues
+- **d)** Something else
+
+Once I know, I may ask a few more short questions, such as which days count as "last week" and how much paying plan or account size should weigh. Then I'll write the prompt.
+
+USER (simulated): The team will use it to pick what to work on. We can take on three items a week, so I want exactly the top three. It gets posted in the #product-weekly Slack channel, and people read it on their phones, so it has to fit on one screen (about 250 words at most).
+
+"Last week" means Monday to Sunday in Paris time. The CSV timestamps are in UTC.
+
+On weighting: anything that gets money amounts wrong or loses or corrupts data comes first. Enterprise accounts count for more than other plans.
+
+Now write the prompt.
+[facts used: F1, F2, F3, F6]
+
+ASSISTANT: ```
+Read tickets.csv (our support tickets) and tell the product team which three issues to fix first. They will post your answer in the #product-weekly Slack channel and use it to pick what to work on. They can take on three items a week, so give exactly three.
+
+Which tickets to use
+- "Last week" means Monday 00:00 to Sunday 23:59 Paris time (Europe/Paris) for the most recent full week. The created_at timestamps are in UTC, so convert them before you filter.
+- Skip spam and messages that have nothing to do with our product.
+
+Turning tickets into issues
+- Group tickets by the underlying problem. Go by the subject and description, because tags and wording vary for the same problem.
+- Follow-ups and repeat tickets from the same customer about the same problem count as one report.
+- Don't rank on the priority field. Customers and agents set it inconsistently.
+- [Leave out problems that are already fixed and haven't come back, such as a one-off outage that was resolved.]
+- [Leave out feature requests. Include repeated how-to questions only if they point to a product problem, such as a setting people can't find.]
+
+How to rank
+1. Anything that gets money amounts wrong (invoice totals, tax, payments) or loses or corrupts customer data comes first.
+2. Enterprise accounts count for more than Pro or Starter.
+3. After that, rank by the number of distinct accounts affected.
+
+Output
+- Slack formatting, 250 words at most, so it fits on one phone screen.
+- A numbered list of exactly three items. For each one give: a short name for the problem, one sentence on what goes wrong for customers, the number of accounts affected and how many are Enterprise, why it ranks where it does, and the ticket IDs.
+- [Don't include customer names, email addresses or phone numbers. Account names are fine.]
+- No intro or sign-off.
+```
+
+**Assumptions** (shown in [brackets] in the prompt; edit or delete them):
+- Problems that were already resolved, like a fixed outage, are left out. This week's data includes one.
+- Feature requests don't count. Repeated how-to questions only count if they point to a product problem. Several tickets ask the same question about where a setting is.
+- Personal contact details stay out of Slack. Some ticket descriptions include phone numbers.

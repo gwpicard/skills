@@ -1,0 +1,4 @@
+#!/bin/sh
+# Blocks commits that contain local paths, credentials, real emails or private terms.
+# Enable once per clone: git config core.hooksPath .githooks
+exec python3 scripts/check_no_local_info.py --staged

@@ -1,0 +1,38 @@
+I picked the top three from 50 customer tickets filed last week (Mon 30 Nov – Sun 6 Dec, Paris time). The post below is about 235 words and has no customer names, emails or phone numbers.
+
+---
+
+*Top 3 fixes from last week's support tickets* (Mon 30 Nov – Sun 6 Dec)
+
+*1. VAT is calculated on the pre-discount price*
+When a line has a discount, VAT is still charged on the full price, so invoice totals are wrong.
+• *Why first:* wrong amounts on invoices already sent to clients. Halvorsen Group sent ~40 and needs credit notes for all of them. Meridian Freight calls it a compliance problem.
+• *Accounts:* 4, *2 Enterprise* (Halvorsen Group, Meridian Freight)
+• *Tickets:* T-4119, T-4137, T-4150, T-4160
+
+*2. Reconnecting a bank feed duplicates transactions*
+After the feed drops and is reconnected, up to 30 days of transactions are imported again.
+• *Why:* it corrupts customers' books and makes reconciliation impossible. It hits the most accounts, but has fewer Enterprise accounts than #1.
+• *Accounts:* 6, *1 Enterprise* (Castellan Health)
+• *Tickets:* T-4107, T-4110, T-4116, T-4121, T-4142, T-4146, T-4157
+
+*3. Customers can't find where to add a second entity or VAT number*
+• *Why:* no money or data at risk, but no other issue reaches as many accounts. Support marks each one "solved" with a help article, but the setting is still hard to find.
+• *Accounts:* 6, *1 Enterprise* (Halvorsen Group)
+• *Tickets:* T-4109, T-4120, T-4132, T-4147, T-4149, T-4164
+
+_Next in line:_ PDF export cuts off long item descriptions. It affects 2 Pro accounts, and Brightwell Logistics has filed 6 tickets and is escalating. T-4113, T-4117, T-4136, T-4141, T-4143, T-4155, T-4162
+
+_Known:_ the dark-mode contrast problem in reports is scheduled for next sprint.
+
+---
+
+**How I decided:**
+- **Ranking:** I put the VAT bug above the bank bug because it has two Enterprise accounts to one, even though fewer accounts are affected. Both fall in your top category (wrong money amounts or corrupted data).
+- **Week boundaries:** T-4107 (23:40 UTC on 29 Nov) is 00:40 on Monday in Paris, so it's included. T-4166 (23:20 UTC on 6 Dec) is already Monday in Paris, so it's left out.
+- **Left out:** the spam ticket (T-4139), the 2 December outage tickets (T-4123–T-4130), Xero integration requests and one-off billing or account admin.
+- **Third pick:** I chose the second-VAT-number problem over PDF export because you asked to count accounts, not tickets (6 accounts against 2). If you'd rather fix the PDF bug because Brightwell is escalating, swap them.
+
+**Outside the window but worth a look:**
+- **Payment reminders not being sent** (T-4101–T-4105, 26–28 Nov): 4 accounts, all marked "solved", but none of the tickets says the bug was fixed.
+- **Android app crashing on open** (T-4167, T-4168, 7 Dec): already 2 accounts in this week's tickets.

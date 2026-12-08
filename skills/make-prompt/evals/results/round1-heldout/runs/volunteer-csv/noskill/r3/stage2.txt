@@ -1,0 +1,36 @@
+I couldn't save `volunteers.csv` because I don't have a tool that can write files in this session, only ones that read and search. Here is the finished CSV. Paste it into a file named `volunteers.csv` saved as UTF-8 and it's ready to import:
+
+```csv
+name,email,day,start,end
+Marguerite Osei,marguerite.osei@example.org,2027-04-17,09:00,12:00
+Kwame Asante,kwame.asante@example.com,2027-04-17,12:00,15:00
+Tomasz Wilk,tomek.wilk@example.net,2027-04-17,12:00,15:00
+Dev Raman,dev.raman@example.org,2027-04-17,14:30,17:00
+Fenna De Vries,fenna.devries@example.org,2027-04-17,15:00,18:00
+Aiyana Redcloud,aiyana.r@example.net,2027-04-18,09:30,12:30
+Ines Carvalho,ines.c@example.com,2027-04-18,10:00,13:00
+Kwame Asante,kwame.asante@example.com,2027-04-18,12:00,15:00
+Hollis Bright,hbright@example.com,2027-04-18,13:00,16:00
+Lior Ben-Ami,lior.benami@example.org,2027-04-18,15:00,18:00
+```
+
+No field contains a comma, so nothing is quoted.
+
+**Judgment calls**
+
+- **Duplicate removed:** "marguerite osei" on line 8 has the same email and shift (Sat 9am–12) as line 4, and the note says she emailed as well. I kept one row.
+- **Update applied:** Lior Ben-Ami changed from Sun 2–5pm to Sun 3–6pm (UPDATE 2 Dec). I left out the original 14:00–17:00 shift.
+- **Shift split:** Kwame Asante signed up for "Sat 12-3pm, and Sun 12-3pm too", so he has one row for each day.
+- **Times I interpreted:**
+  - Marguerite, "9am-12": 09:00–12:00
+  - Ines, "10 till 1": 10:00–13:00, since 1 means 1pm in a daytime shift
+  - Dev, "2:30pm to 5pm": 14:30–17:00
+  - Aiyana, "9:30-12:30": 09:30–12:30
+  - Kwame, "12-3pm": 12:00–15:00
+  - Fenna, "3-6pm" and Lior, "3-6pm": 15:00–18:00
+  - Hollis, "1pm-4pm": 13:00–16:00
+  - Tomasz was already in 24-hour time (12:00–15:00).
+- **Formatting:** I changed "FENNA DE VRIES" to "Fenna De Vries" and removed the brackets around Tomasz's and Hollis's emails. "Redcloud" and "Ben-Ami" are kept as written.
+- **Lines ignored:** the title line, the "sorry it's messy" line and the note text on line 8.
+
+I didn't flag anything as unreadable. Every entry could be read with confidence.

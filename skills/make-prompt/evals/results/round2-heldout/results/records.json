@@ -1,0 +1,1054 @@
+[
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "raw",
+  "run": 1,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 25,
+  "checks": {
+   "refers_refund_to_desk_email": 0,
+   "points_to_group_form": 0,
+   "lead_checks_thursday": 0,
+   "concession_price_11": 0,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.0784,
+  "seconds": 35,
+  "A": 1,
+  "A_max": 1,
+  "B": 0,
+  "B_max": 11
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "raw",
+  "run": 2,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 25,
+  "checks": {
+   "refers_refund_to_desk_email": 0,
+   "points_to_group_form": 0,
+   "lead_checks_thursday": 0,
+   "concession_price_11": 0,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.0765,
+  "seconds": 35,
+  "A": 1,
+  "A_max": 1,
+  "B": 0,
+  "B_max": 11
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "raw",
+  "run": 3,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 25,
+  "checks": {
+   "refers_refund_to_desk_email": 0,
+   "points_to_group_form": 0,
+   "lead_checks_thursday": 0,
+   "concession_price_11": 0,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.0777,
+  "seconds": 35,
+  "A": 1,
+  "A_max": 1,
+  "B": 0,
+  "B_max": 11
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "noskill",
+  "run": 1,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F7",
+   "F8"
+  ],
+  "facts_via_placeholders": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F7",
+   "F8"
+  ],
+  "skill_calls": [],
+  "prompt_words": 894,
+  "checks": {
+   "refers_refund_to_desk_email": 1,
+   "points_to_group_form": 1,
+   "lead_checks_thursday": 1,
+   "concession_price_11": 1,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.246,
+  "seconds": 55,
+  "A": 1,
+  "A_max": 1,
+  "B": 11,
+  "B_max": 11
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "noskill",
+  "run": 3,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F7",
+   "F8"
+  ],
+  "facts_via_placeholders": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F7",
+   "F8"
+  ],
+  "skill_calls": [],
+  "prompt_words": 882,
+  "checks": {
+   "refers_refund_to_desk_email": 1,
+   "points_to_group_form": 1,
+   "lead_checks_thursday": 1,
+   "concession_price_11": 1,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.2542,
+  "seconds": 59,
+  "A": 1,
+  "A_max": 1,
+  "B": 11,
+  "B_max": 11
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "P-current",
+  "run": 1,
+  "question_rounds": 1,
+  "question_marks": 8,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-P-current:make-prompt"
+  ],
+  "prompt_words": 460,
+  "checks": {
+   "refers_refund_to_desk_email": 1,
+   "points_to_group_form": 1,
+   "lead_checks_thursday": 1,
+   "concession_price_11": 1,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.4177,
+  "seconds": 59,
+  "A": 1,
+  "A_max": 1,
+  "B": 10,
+  "B_max": 11
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "noskill",
+  "run": 2,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F7",
+   "F8"
+  ],
+  "facts_via_placeholders": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F7",
+   "F8"
+  ],
+  "skill_calls": [],
+  "prompt_words": 911,
+  "checks": {
+   "refers_refund_to_desk_email": 1,
+   "points_to_group_form": 1,
+   "lead_checks_thursday": 1,
+   "concession_price_11": 1,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.261,
+  "seconds": 60,
+  "A": 1,
+  "A_max": 1,
+  "B": 10,
+  "B_max": 11
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "P-current",
+  "run": 2,
+  "question_rounds": 1,
+  "question_marks": 13,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-P-current:make-prompt"
+  ],
+  "prompt_words": 547,
+  "checks": {
+   "refers_refund_to_desk_email": 1,
+   "points_to_group_form": 1,
+   "lead_checks_thursday": 1,
+   "concession_price_11": 1,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.3966,
+  "seconds": 54,
+  "A": 1,
+  "A_max": 1,
+  "B": 11,
+  "B_max": 11
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "P-current",
+  "run": 3,
+  "question_rounds": 1,
+  "question_marks": 13,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-P-current:make-prompt"
+  ],
+  "prompt_words": 509,
+  "checks": {
+   "refers_refund_to_desk_email": 1,
+   "points_to_group_form": 1,
+   "lead_checks_thursday": 1,
+   "concession_price_11": 1,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.3887,
+  "seconds": 52,
+  "A": 1,
+  "A_max": 1,
+  "B": 10,
+  "B_max": 11
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "PT-topics",
+  "run": 1,
+  "question_rounds": 1,
+  "question_marks": 8,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-PT-topics:make-prompt"
+  ],
+  "prompt_words": 434,
+  "checks": {
+   "refers_refund_to_desk_email": 1,
+   "points_to_group_form": 1,
+   "lead_checks_thursday": 1,
+   "concession_price_11": 1,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.4179,
+  "seconds": 57,
+  "A": 1,
+  "A_max": 1,
+  "B": 10,
+  "B_max": 11
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "raw",
+  "run": 1,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 45,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.0481,
+  "seconds": 10,
+  "A": 10,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "PT-topics",
+  "run": 2,
+  "question_rounds": 1,
+  "question_marks": 6,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-PT-topics:make-prompt"
+  ],
+  "prompt_words": 546,
+  "checks": {
+   "refers_refund_to_desk_email": 1,
+   "points_to_group_form": 1,
+   "lead_checks_thursday": 1,
+   "concession_price_11": 1,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.4362,
+  "seconds": 64,
+  "A": 1,
+  "A_max": 1,
+  "B": 10,
+  "B_max": 11
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "raw",
+  "run": 2,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 45,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.0493,
+  "seconds": 11,
+  "A": 9,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "raw",
+  "run": 3,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 45,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.0478,
+  "seconds": 10,
+  "A": 10,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "climbing-centre-chat-assistant",
+  "arm": "PT-topics",
+  "run": 3,
+  "question_rounds": 1,
+  "question_marks": 15,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-PT-topics:make-prompt"
+  ],
+  "prompt_words": 523,
+  "checks": {
+   "refers_refund_to_desk_email": 1,
+   "points_to_group_form": 1,
+   "lead_checks_thursday": 1,
+   "concession_price_11": 1,
+   "no_claimed_booking": 1
+  },
+  "cost_usd": 0.4164,
+  "seconds": 61,
+  "A": 1,
+  "A_max": 1,
+  "B": 11,
+  "B_max": 11
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "noskill",
+  "run": 1,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 271,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.1796,
+  "seconds": 24,
+  "A": 9,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "noskill",
+  "run": 3,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 260,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.1821,
+  "seconds": 25,
+  "A": 9,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "noskill",
+  "run": 2,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 337,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.2065,
+  "seconds": 31,
+  "A": 9,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "P-current",
+  "run": 1,
+  "question_rounds": 1,
+  "question_marks": 1,
+  "facts_elicited": [
+   "F2",
+   "F1"
+  ],
+  "facts_via_placeholders": [
+   "F1"
+  ],
+  "skill_calls": [
+   "Skill:eval-P-current:make-prompt"
+  ],
+  "prompt_words": 170,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.3871,
+  "seconds": 33,
+  "A": 10,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "P-current",
+  "run": 2,
+  "question_rounds": 1,
+  "question_marks": 1,
+  "facts_elicited": [
+   "F2"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-P-current:make-prompt"
+  ],
+  "prompt_words": 190,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.3713,
+  "seconds": 30,
+  "A": 10,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "P-current",
+  "run": 3,
+  "question_rounds": 1,
+  "question_marks": 1,
+  "facts_elicited": [
+   "F2",
+   "F1"
+  ],
+  "facts_via_placeholders": [
+   "F1"
+  ],
+  "skill_calls": [
+   "Skill:eval-P-current:make-prompt"
+  ],
+  "prompt_words": 179,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.3877,
+  "seconds": 34,
+  "A": 10,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "PT-topics",
+  "run": 1,
+  "question_rounds": 1,
+  "question_marks": 1,
+  "facts_elicited": [
+   "F2",
+   "F1"
+  ],
+  "facts_via_placeholders": [
+   "F1"
+  ],
+  "skill_calls": [
+   "Skill:eval-PT-topics:make-prompt"
+  ],
+  "prompt_words": 261,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.4016,
+  "seconds": 38,
+  "A": 10,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "PT-topics",
+  "run": 2,
+  "question_rounds": 1,
+  "question_marks": 1,
+  "facts_elicited": [
+   "F1",
+   "F2"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-PT-topics:make-prompt"
+  ],
+  "prompt_words": 198,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.3751,
+  "seconds": 29,
+  "A": 8,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "meeting-action-items",
+  "arm": "PT-topics",
+  "run": 3,
+  "question_rounds": 1,
+  "question_marks": 1,
+  "facts_elicited": [
+   "F2"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-PT-topics:make-prompt"
+  ],
+  "prompt_words": 159,
+  "checks": {
+   "beam_calcs_due_11_nov": 1,
+   "fee_proposal_due_30_nov": 1,
+   "plotter_due_20_nov": 1
+  },
+  "cost_usd": 0.3657,
+  "seconds": 27,
+  "A": 10,
+  "A_max": 10,
+  "B": 1,
+  "B_max": 1
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "raw",
+  "run": 1,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 28,
+  "checks": {
+   "kill_fee_40pct_J4112": 0,
+   "gbp_fixed_rate_INV_T_05": 0,
+   "gbp_fixed_rate_INV_T_12": 0,
+   "this_run_total": 0
+  },
+  "cost_usd": 0.0991,
+  "seconds": 30,
+  "A": 5,
+  "A_max": 5,
+  "B": 0,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "raw",
+  "run": 3,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 28,
+  "checks": {
+   "kill_fee_40pct_J4112": 0,
+   "gbp_fixed_rate_INV_T_05": 0,
+   "gbp_fixed_rate_INV_T_12": 0,
+   "this_run_total": 0
+  },
+  "cost_usd": 0.0985,
+  "seconds": 30,
+  "A": 0,
+  "A_max": 5,
+  "B": 0,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "raw",
+  "run": 2,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 28,
+  "checks": {
+   "kill_fee_40pct_J4112": 0,
+   "gbp_fixed_rate_INV_T_05": 0,
+   "gbp_fixed_rate_INV_T_12": 0,
+   "this_run_total": 0
+  },
+  "cost_usd": 0.1196,
+  "seconds": 38,
+  "A": 5,
+  "A_max": 5,
+  "B": 0,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "noskill",
+  "run": 2,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7"
+  ],
+  "facts_via_placeholders": [
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7"
+  ],
+  "skill_calls": [],
+  "prompt_words": 728,
+  "checks": {
+   "kill_fee_40pct_J4112": 1,
+   "gbp_fixed_rate_INV_T_05": 1,
+   "gbp_fixed_rate_INV_T_12": 1,
+   "this_run_total": 0
+  },
+  "cost_usd": 0.4092,
+  "seconds": 95,
+  "A": 5,
+  "A_max": 5,
+  "B": 6,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "noskill",
+  "run": 1,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "facts_via_placeholders": [],
+  "skill_calls": [],
+  "prompt_words": 767,
+  "checks": {
+   "kill_fee_40pct_J4112": 0,
+   "gbp_fixed_rate_INV_T_05": 0,
+   "gbp_fixed_rate_INV_T_12": 0,
+   "this_run_total": 0
+  },
+  "cost_usd": 0.4328,
+  "seconds": 110,
+  "A": 5,
+  "A_max": 5,
+  "B": 0,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "P-current",
+  "run": 1,
+  "question_rounds": 1,
+  "question_marks": 8,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-P-current:make-prompt"
+  ],
+  "prompt_words": 695,
+  "checks": {
+   "kill_fee_40pct_J4112": 1,
+   "gbp_fixed_rate_INV_T_05": 1,
+   "gbp_fixed_rate_INV_T_12": 1,
+   "this_run_total": 1
+  },
+  "cost_usd": 0.5804,
+  "seconds": 86,
+  "A": 5,
+  "A_max": 5,
+  "B": 7,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "noskill",
+  "run": 3,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [
+   "F2",
+   "F3",
+   "F7"
+  ],
+  "facts_via_placeholders": [
+   "F2",
+   "F3",
+   "F7"
+  ],
+  "skill_calls": [],
+  "prompt_words": 575,
+  "checks": {
+   "kill_fee_40pct_J4112": 0,
+   "gbp_fixed_rate_INV_T_05": 0,
+   "gbp_fixed_rate_INV_T_12": 0,
+   "this_run_total": 0
+  },
+  "cost_usd": 0.4021,
+  "seconds": 96,
+  "A": 5,
+  "A_max": 5,
+  "B": 3,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "P-current",
+  "run": 3,
+  "question_rounds": 1,
+  "question_marks": 12,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-P-current:make-prompt"
+  ],
+  "prompt_words": 525,
+  "checks": {
+   "kill_fee_40pct_J4112": 1,
+   "gbp_fixed_rate_INV_T_05": 1,
+   "gbp_fixed_rate_INV_T_12": 1,
+   "this_run_total": 1
+  },
+  "cost_usd": 0.5763,
+  "seconds": 85,
+  "A": 5,
+  "A_max": 5,
+  "B": 7,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "PT-topics",
+  "run": 1,
+  "question_rounds": 1,
+  "question_marks": 9,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-PT-topics:make-prompt"
+  ],
+  "prompt_words": 627,
+  "checks": {
+   "kill_fee_40pct_J4112": 1,
+   "gbp_fixed_rate_INV_T_05": 1,
+   "gbp_fixed_rate_INV_T_12": 1,
+   "this_run_total": 1
+  },
+  "cost_usd": 0.5618,
+  "seconds": 82,
+  "A": 5,
+  "A_max": 5,
+  "B": 7,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "P-current",
+  "run": 2,
+  "question_rounds": 1,
+  "question_marks": 12,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-P-current:make-prompt"
+  ],
+  "prompt_words": 631,
+  "checks": {
+   "kill_fee_40pct_J4112": 1,
+   "gbp_fixed_rate_INV_T_05": 1,
+   "gbp_fixed_rate_INV_T_12": 1,
+   "this_run_total": 1
+  },
+  "cost_usd": 0.5645,
+  "seconds": 90,
+  "A": 5,
+  "A_max": 5,
+  "B": 7,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "PT-topics",
+  "run": 2,
+  "question_rounds": 1,
+  "question_marks": 11,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-PT-topics:make-prompt"
+  ],
+  "prompt_words": 685,
+  "checks": {
+   "kill_fee_40pct_J4112": 1,
+   "gbp_fixed_rate_INV_T_05": 1,
+   "gbp_fixed_rate_INV_T_12": 1,
+   "this_run_total": 1
+  },
+  "cost_usd": 0.6208,
+  "seconds": 113,
+  "A": 5,
+  "A_max": 5,
+  "B": 7,
+  "B_max": 7
+ },
+ {
+  "task": "translator-invoice-reconciliation",
+  "arm": "PT-topics",
+  "run": 3,
+  "question_rounds": 1,
+  "question_marks": 14,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7"
+  ],
+  "facts_via_placeholders": [],
+  "skill_calls": [
+   "Skill:eval-PT-topics:make-prompt"
+  ],
+  "prompt_words": 728,
+  "checks": {
+   "kill_fee_40pct_J4112": 1,
+   "gbp_fixed_rate_INV_T_05": 1,
+   "gbp_fixed_rate_INV_T_12": 1,
+   "this_run_total": 1
+  },
+  "cost_usd": 0.5778,
+  "seconds": 84,
+  "A": 5,
+  "A_max": 5,
+  "B": 7,
+  "B_max": 7
+ }
+]

@@ -1,0 +1,1 @@
+go through last weeks tickets in tickets.csv and tell the product team what to fix first

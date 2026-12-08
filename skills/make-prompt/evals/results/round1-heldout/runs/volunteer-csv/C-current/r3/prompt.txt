@@ -1,0 +1,20 @@
+Turn volunteers.txt into a CSV that I can import into our shift app.
+
+The file lists volunteer sign-ups for Spring Fair 2027, which runs on Saturday 17 April and Sunday 18 April 2027. It was typed up by hand from a paper sheet and a few emails, so the formats are inconsistent.
+
+Output: one CSV file, UTF-8, comma-separated, with a header row and exactly these columns in this order:
+name,email,day,start,end
+
+Rules:
+- day: the date as YYYY-MM-DD (2027-04-17 for Saturday, 2027-04-18 for Sunday). The shift app needs this exact format.
+- start / end: 24-hour HH:MM, e.g. 09:00, 14:30. Work out am/pm from the wording and from what makes sense for a daytime fair ("10 till 1" is 10:00–13:00; "3-6pm" is 15:00–18:00).
+- One row per shift. If someone signed up for more than one shift, give them one row for each.
+- If the same person appears twice for the same shift, keep only one row.
+- If the file has a later update that changes someone's shift, use the updated shift only and drop the one it replaced.
+- name: write each name the way the person would write it ("Fenna de Vries", not "FENNA DE VRIES" or "fenna de vries").
+- email: lowercase, with no brackets, angle brackets or extra spaces.
+- Leave out notes and comments. Only volunteers' shifts go in the CSV.
+
+If you can't read a line with confidence (unclear times, missing email, unclear day), don't guess. Put it in a short list under the CSV with your best reading, so I can check it before I import.
+
+Return the CSV in a code block, then the list of anything you weren't sure about (or "none").

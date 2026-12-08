@@ -1,0 +1,46 @@
+I couldn't create `volunteers.csv` because this session only has read and search tools, with no way to write files. Below is the full CSV. You can paste it into a file named `volunteers.csv` and save it as UTF-8, or start a session with file-writing enabled and I'll create it.
+
+```csv
+name,email,day,start,end
+Marguerite Osei,marguerite.osei@example.org,2027-04-17,09:00,12:00
+Kwame Asante,kwame.asante@example.com,2027-04-17,12:00,15:00
+Tomasz Wilk,tomek.wilk@example.net,2027-04-17,12:00,15:00
+Dev Raman,dev.raman@example.org,2027-04-17,14:30,17:00
+Fenna de Vries,fenna.devries@example.org,2027-04-17,15:00,18:00
+Aiyana Redcloud,aiyana.r@example.net,2027-04-18,09:30,12:30
+Ines Carvalho,ines.c@example.com,2027-04-18,10:00,13:00
+Kwame Asante,kwame.asante@example.com,2027-04-18,12:00,15:00
+Hollis Bright,hbright@example.com,2027-04-18,13:00,16:00
+Lior Ben-Ami,lior.benami@example.org,2027-04-18,15:00,18:00
+```
+
+None of the fields contain commas, so nothing is quoted.
+
+## What changed
+
+**Duplicate removed**
+- I removed Marguerite Osei's second sign-up for Sat 9am–12 (line 8), which matched on email `marguerite.osei@example.org`.
+
+**Update applied**
+- Lior Ben-Ami: I dropped the original Sun 2–5pm shift and kept only the updated Sun 3–6pm (15:00–18:00), as the 2 Dec update said.
+
+**Shift split into separate rows**
+- Kwame Asante signed up for "Sat 12-3pm, and Sun 12-3pm too", so he has one row for each day.
+
+**Names and emails cleaned**
+- "FENNA DE VRIES" became "Fenna de Vries".
+- I took the `<>` off Hollis Bright's email and the `()` off Tomasz Wilk's.
+
+**Times I interpreted**
+- "9am-12" → 09:00–12:00
+- "10 till 1" → 10:00–13:00
+- "2:30pm to 5pm" → 14:30–17:00
+- "12-3pm" → 12:00–15:00 (Kwame, both days)
+- "3-6pm" → 15:00–18:00 (Fenna, and Lior's updated shift)
+- "9:30-12:30" had no am/pm, so I read it as a daytime shift: 09:30–12:30.
+
+**Left out**
+- The two heading lines and the note "(same as above, she emailed as well)".
+- All 10 volunteer entries could be read confidently, so I didn't leave out any for being unclear.
+
+The rows are sorted by day, then start time, then name. At Saturday 12:00, Kwame comes before Tomasz.

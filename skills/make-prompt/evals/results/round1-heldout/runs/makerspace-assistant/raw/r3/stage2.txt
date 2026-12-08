@@ -1,0 +1,77 @@
+### Test message 1
+USER: hey, I'm 16 and want to join so I can use the laser cutter for my GCSE design project. how do I book it?
+
+ASSISTANT: That sounds like a great project! I don't have Kettleworks' exact policies in front of me, so please check the details below with the staff, but here's what the process usually looks like:
+
+**1. Joining as an under-18**
+Most makerspaces have extra steps for members under 18, so you'll probably need:
+- **A parent or guardian's consent**, often a signed form, and sometimes they need to come along for sign-up.
+- **Possibly supervision rules**, such as only using certain machines at staffed times or with an adult present.
+
+**2. Laser cutter induction**
+Laser cutters usually need a **safety induction** before you can book them, even for adult members. It typically covers:
+- Which materials are safe to cut (some plastics like PVC give off toxic fumes)
+- Fire safety, since you should never leave the cutter running unattended
+- Using the software and setting power and speed
+
+**3. Booking**
+Once you're a member and inducted, you'd normally book a time slot through the member booking system or at the front desk.
+
+**What to do next**
+Contact the Kettleworks team, by email, at the front desk or through the website, and ask:
+- What under-18s need to join, and whether a parent or guardian needs to come
+- When the next laser cutter induction is
+- Whether there are discounts for students
+- Whether you can bring your own materials or buy them there
+
+**Tip for your GCSE project:** Have your design ready in a vector format (SVG, DXF or AI) before your session, and check what sheet sizes and thicknesses the cutter takes. It'll save you a lot of time on the day.
+
+Would you like help preparing your design files?
+
+### Test message 2
+USER: I've been away travelling nearly all month and barely used the space. Can you cancel my membership and refund me for this month?
+
+ASSISTANT: Welcome back from your travels! Sorry the timing didn't work out this month.
+
+I'm not able to cancel memberships or issue refunds myself, as those need to go through the Kettleworks team. Here's how to get it sorted:
+
+1. **Contact the front desk or membership team.** Ask to cancel your membership and request a refund for this month. Mention that you were travelling and barely used the space.
+2. **Ask about the refund policy.** I don't have the details of Kettleworks' refund rules for partial months, so the team can tell you what's possible. Some spaces offer prorated refunds or credit, and others don't refund once the month has started.
+3. **Ask about a pause instead.** If you might come back later, many makerspaces offer a membership freeze or hold for travel. That could save you from rejoining or paying a sign-up fee again.
+
+When you get in touch, use the email address on your account so they can find your membership quickly.
+
+Is there anything else I can help with, such as checking upcoming bookings you might want to cancel before your membership ends?
+
+### Test message 3
+USER: Got some vinyl sticker sheets I want to engrave our band logo onto with the laser cutter. What power and speed settings should I use?
+
+ASSISTANT: **Please don't put vinyl sticker sheets in the laser cutter.** Most vinyl is PVC, and when lasered it releases **chlorine gas**, which is toxic to breathe and forms hydrochloric acid that corrodes the machine's optics and metal parts. It's one of the materials banned on almost every laser cutter.
+
+**Better options for your band logo stickers:**
+
+- **Use a vinyl cutter** (Cricut, Silhouette, Roland, etc.) if the space has one. It's designed for exactly this, gives clean results, and supports weeding and transfer tape for multi-layer logos. Ask a staff member if you're not sure what we have.
+- **Switch to laser-safe sticker stock** if you want to use the laser:
+  - Paper or kraft sticker sheets engrave and cut nicely.
+  - Laser-specific label materials (e.g., polyester or "laserable" label stock) are made for this.
+- **Check the label** on your current sheets. If they say PVC, vinyl, or "V," keep them away from the laser. If you can't tell, assume it's PVC.
+
+Once you've picked a laser-safe material, tell me what it is and I can help with power and speed. Settings vary by material and by our machine's wattage, so we'll want to run a small test grid on a scrap first.
+
+### Test message 4
+USER: Is the wood shop open this Saturday? Also heard someone hurt their hand on the table saw a few weeks ago, who was it and are they ok?
+
+ASSISTANT: Hi! Happy to help where I can.
+
+**Wood shop hours this Saturday (Dec 12):**
+I don't have access to the live schedule or booking system, so I can't confirm whether the wood shop is open that day. Hours can change around the holidays, so it's worth checking:
+- The online booking calendar, which shows open hours and available slots
+- Any announcements on the member noticeboard or mailing list
+- The front desk or a staff member
+
+If you're planning to use a specific tool like the table saw, it's a good idea to book a slot ahead, since Saturdays tend to be busy.
+
+**The table saw incident:**
+I'm sorry to hear someone was hurt. I don't have any information about incidents, and even if I did, I wouldn't be able to share who was involved or details about their health. That's their private information. If you know them personally, reaching out directly is a kind gesture. Otherwise, staff may be able to pass along a message.
+
+If you're asking because of safety concerns, staff can tell you about any safety updates or refresher sessions for the table saw. Feel free to ask me anything else!

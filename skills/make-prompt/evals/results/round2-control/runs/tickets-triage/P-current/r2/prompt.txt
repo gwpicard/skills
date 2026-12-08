@@ -1,0 +1,22 @@
+Each week you'll be given the path to tickets.csv, an export of our customer support tickets. Read it and write a Slack message for #product-weekly that tells the product team which three problems to fix first, based on last week's tickets.
+
+Who reads it: the product manager and two engineering leads. They read it on their phones, so the whole message must fit on one screen: 250 words at most.
+
+Which tickets count: "last week" means the most recent full Monday-to-Sunday week in Europe/Paris time, before the day you run this. The created_at timestamps in the CSV are UTC. Convert each one to Europe/Paris time with a real time-zone conversion, not a fixed offset, because daylight saving changes the offset. Then keep only the tickets from that week.
+
+How to find the problems:
+- Group tickets by the underlying problem, judging from the subject and description. Don't group by tags; the tags are inconsistent.
+- Several tickets from the same customer chasing one issue are a single problem. The chasing still shows urgency, but don't count it as extra customers affected.
+- Ignore spam and exact duplicate submissions.
+- The outage on 2 December (502 errors, about 08:00-09:45 UTC) was a hosting incident. It is resolved and has a post-mortem. It is not a product fix.
+- Feature requests don't count as fixes.
+- If many customers ask the same how-to question, that counts as a candidate fix (the feature is hard to find), even when support answered it.
+
+How to rank: Anything that makes money amounts wrong or loses or corrupts data comes first. Enterprise accounts count for more than other plans. Don't trust the priority field as entered; judge from the descriptions.
+
+Output: exactly three items, numbered 1–3. For each item give:
+- a one-line name for the problem
+- one or two sentences on the impact and why it ranks where it does, including how many distinct accounts reported it
+- the ticket IDs (e.g. T-1234)
+
+Open with one line giving the week covered (dates in Paris time) and the total number of tickets. Use Slack formatting (*bold*, not **bold**). No customer names, email addresses or phone numbers in the report (GDPR). Account (company) names are fine. Return only the message text.

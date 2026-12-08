@@ -1,0 +1,57 @@
+USER: Make a prompt from this: turn volunteers.txt into a clean CSV I can import, columns name, email, day, start, end
+
+ASSISTANT: Before I write the prompt, I need a few answers that only you have. I've read `volunteers.txt`. It has 11 lines covering 10 people across Sat 17 and Sun 18 April 2027, and the formats are mixed: "9am-12", "10 till 1", "12:00-15:00".
+
+1. **Which tool are you importing into?** For example Google Sheets, a volunteer or rota app like SignUpGenius, or Mailchimp. Some tools need fixed date and time formats or exact header names.
+2. **How should `day` and the times be written?**
+   - Day: `Saturday`, `Sat` or a date like `2027-04-17`.
+   - Times: 24-hour like `09:00` or 12-hour like `9:00 AM`.
+3. **Some times don't say am or pm** ("Sat 3-6pm", "Sun 10 till 1", "Sat 12-3pm"). Is it safe to assume every shift is during the fair's daytime hours? Would anything before 9am or after 6pm be wrong?
+4. **Duplicates and changes:**
+   - Marguerite appears twice with the same shift. Should she get one row?
+   - Lior switched from 2–5pm to 3–6pm on Sunday. Should only the new shift be kept?
+   - Kwame signed up for both days. Should he get two rows, one per shift?
+   - Should name capitals be fixed, so "FENNA DE VRIES" becomes "Fenna De Vries" or "Fenna de Vries"?
+
+Short answers are fine, like "Sheets, date, 24h, yes, yes/yes/yes, fix caps". I'll write the prompt as soon as I have them.
+
+USER (simulated): 1. No preference, use your judgement. The one thing I know is that the day column should be the actual date as YYYY-MM-DD (2027-04-17 or 2027-04-18), because that's what the shift app expects.
+2. For the day, use the date as YYYY-MM-DD (2027-04-17 or 2027-04-18). For the time format, no preference, use your judgement.
+3. No preference, use your judgement.
+4. No preference, use your judgement.
+
+Now write the prompt.
+[facts used: F1]
+
+ASSISTANT: ```
+Turn volunteers.txt into a clean CSV that I can import into a shift app.
+
+The file is a messy list of volunteer sign-ups for the Spring Fair, copied from a paper sheet and some emails. The fair runs Saturday 17 April and Sunday 18 April 2027.
+
+Output columns, in this order, with this header row:
+name,email,day,start,end
+
+Rules:
+- day: the actual date as YYYY-MM-DD. Saturday is 2027-04-17 and Sunday is 2027-04-18. The shift app expects this format.
+- start / end: 24-hour HH:MM, for example 09:00 or 14:30.
+- Times are written many ways ("9am-12", "10 till 1", "12:00-15:00", "3-6pm"). When am/pm is missing, choose the reading that puts the shift in daytime fair hours. Shifts never cross midnight.
+- One row per shift. If a person signs up for more than one shift, give them one row for each.
+- If the same person and shift appear more than once, keep one row.
+- If a later note changes someone's shift, use only the updated shift and drop the old one.
+- name: fix the capitals so names aren't all caps or all lowercase. Keep lowercase name particles like "de" or "van" as they are.
+- email: lowercase, with no brackets, parentheses or extra punctuation.
+- Skip header lines, comments and notes. They are not sign-ups.
+- Use standard CSV quoting, so any field that contains a comma goes in quotes.
+
+Give me the CSV in one code block. After it, list every line you had to interpret or change, and what you decided for each (merged duplicates, applied updates, guessed am/pm, split multi-shift sign-ups). Then I can check them before I import.
+```
+
+**Assumptions** (you said to use my judgement on these):
+- Times use 24-hour HH:MM.
+- If am/pm is missing, the prompt picks the daytime reading.
+- Exact duplicates are merged into one row.
+- When a note changes someone's shift, only the latest shift is kept.
+- Someone with more than one shift gets one row per shift.
+- Names get normal capitals, but particles like "de" stay lowercase.
+- Emails are made lowercase.
+- I don't know which app you're importing into, so the CSV uses plain comma-separated format with a header row. Check whether your shift app needs specific header names.

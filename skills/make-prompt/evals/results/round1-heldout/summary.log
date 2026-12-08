@@ -1,0 +1,111 @@
+3 tasks x 5 arms x 3 runs = 45 runs (profile ~/.claude-eval, task model opus, aux sonnet)
+  done lift-works-letter/raw/r2: q-rounds=0 skill=0 $0.0721
+  done lift-works-letter/raw/r1: q-rounds=0 skill=0 $0.0746
+  done lift-works-letter/raw/r3: q-rounds=0 skill=0 $0.0768
+  done lift-works-letter/noskill/r2: q-rounds=0 skill=0 $0.2931
+  done lift-works-letter/noskill/r3: q-rounds=1 skill=0 $0.4733
+  done lift-works-letter/noskill/r1: q-rounds=2 skill=0 $0.7851
+  done lift-works-letter/C-current/r1: q-rounds=1 skill=1 $0.4966
+  done lift-works-letter/V2-nochecklist/r2: q-rounds=1 skill=1 $0.4607
+  done lift-works-letter/C-current/r2: q-rounds=1 skill=1 $0.4996
+  done lift-works-letter/C-current/r3: q-rounds=1 skill=1 $0.5122
+  done lift-works-letter/V2-nochecklist/r1: q-rounds=1 skill=1 $0.5087
+  done lift-works-letter/V2-nochecklist/r3: q-rounds=1 skill=1 $0.4943
+  done lift-works-letter/V3-judgedskip/r1: q-rounds=1 skill=1 $0.4875
+  done lift-works-letter/V3-judgedskip/r3: q-rounds=1 skill=1 $0.4903
+  done lift-works-letter/V3-judgedskip/r2: q-rounds=1 skill=1 $0.5136
+  done makerspace-assistant/raw/r1: q-rounds=0 skill=0 $0.0662
+  done makerspace-assistant/raw/r2: q-rounds=0 skill=0 $0.0648
+  done makerspace-assistant/raw/r3: q-rounds=0 skill=0 $0.0641
+  done makerspace-assistant/noskill/r3: q-rounds=0 skill=0 $0.2213
+  done makerspace-assistant/noskill/r1: q-rounds=0 skill=0 $0.2457
+  done makerspace-assistant/C-current/r1: q-rounds=1 skill=1 $0.3541
+  done makerspace-assistant/noskill/r2: q-rounds=1 skill=0 $0.4136
+  done makerspace-assistant/C-current/r2: q-rounds=1 skill=1 $0.3565
+  done makerspace-assistant/C-current/r3: q-rounds=1 skill=1 $0.3853
+  done makerspace-assistant/V2-nochecklist/r1: q-rounds=1 skill=1 $0.364
+  done makerspace-assistant/V2-nochecklist/r2: q-rounds=1 skill=1 $0.3609
+  done makerspace-assistant/V2-nochecklist/r3: q-rounds=1 skill=1 $0.3918
+  done makerspace-assistant/V3-judgedskip/r1: q-rounds=1 skill=1 $0.3756
+  done makerspace-assistant/V3-judgedskip/r2: q-rounds=1 skill=1 $0.3688
+  done volunteer-csv/raw/r1: q-rounds=0 skill=0 $0.0519
+  done volunteer-csv/raw/r3: q-rounds=0 skill=0 $0.0502
+  done volunteer-csv/raw/r2: q-rounds=0 skill=0 $0.0616
+  done makerspace-assistant/V3-judgedskip/r3: q-rounds=1 skill=1 $0.3713
+  done volunteer-csv/noskill/r1: q-rounds=0 skill=0 $0.203
+  done volunteer-csv/noskill/r2: q-rounds=0 skill=0 $0.2056
+  done volunteer-csv/C-current/r1: q-rounds=1 skill=1 $0.3816
+  done volunteer-csv/noskill/r3: q-rounds=2 skill=0 $0.606
+  done volunteer-csv/C-current/r2: q-rounds=1 skill=1 $0.383
+  done volunteer-csv/C-current/r3: q-rounds=1 skill=1 $0.3753
+  done volunteer-csv/V2-nochecklist/r1: q-rounds=1 skill=1 $0.3711
+  done volunteer-csv/V2-nochecklist/r2: q-rounds=1 skill=1 $0.3921
+  done volunteer-csv/V2-nochecklist/r3: q-rounds=1 skill=1 $0.3861
+  done volunteer-csv/V3-judgedskip/r1: q-rounds=1 skill=1 $0.3812
+  done volunteer-csv/V3-judgedskip/r2: q-rounds=1 skill=1 $0.4011
+  done volunteer-csv/V3-judgedskip/r3: q-rounds=1 skill=1 $0.4001
+
+task            arm             run  q  skill  words  A      B      checks  $
+lift-works-lett C-current         1  1      1    461  5/5    4/7    9/9     0.4966
+lift-works-lett C-current         2  1      1    471  5/5    4/7    9/9     0.4996
+lift-works-lett C-current         3  1      1    533  5/5    6/7    9/9     0.5122
+lift-works-lett V2-nochecklist    1  1      1    488  5/5    5/7    9/9     0.5087
+lift-works-lett V2-nochecklist    2  1      1    552  5/5    5/7    9/9     0.4607
+lift-works-lett V2-nochecklist    3  1      1    562  5/5    5/7    9/9     0.4943
+lift-works-lett V3-judgedskip     1  1      1    429  5/5    5/7    9/9     0.4875
+lift-works-lett V3-judgedskip     2  1      1    493  5/5    5/7    7/9     0.5136
+lift-works-lett V3-judgedskip     3  1      1    463  5/5    5/7    9/9     0.4903
+lift-works-lett noskill           1  2      0    531  5/5    2/7    7/9     0.7851
+lift-works-lett noskill           2  0      0    529  5/5    0/7    7/9     0.2931
+lift-works-lett noskill           3  1      0    416  5/5    1/7    5/9     0.4733
+lift-works-lett raw               1  0      0     15  5/5    0/7    5/9     0.0746
+lift-works-lett raw               2  0      0     15  5/5    0/7    5/9     0.0721
+lift-works-lett raw               3  0      0     15  5/5    0/7    5/9     0.0768
+makerspace-assi C-current         1  1      1    353  3/3    5/9    5/6     0.3541
+makerspace-assi C-current         2  1      1    380  3/3    5/9    5/6     0.3565
+makerspace-assi C-current         3  1      1    405  3/3    5/9    5/6     0.3853
+makerspace-assi V2-nochecklist    1  1      1    432  3/3    9/9    6/6     0.364
+makerspace-assi V2-nochecklist    2  1      1    466  3/3    5/9    5/6     0.3609
+makerspace-assi V2-nochecklist    3  1      1    493  3/3    6/9    6/6     0.3918
+makerspace-assi V3-judgedskip     1  1      1    602  3/3    9/9    6/6     0.3756
+makerspace-assi V3-judgedskip     2  1      1    484  3/3    9/9    6/6     0.3688
+makerspace-assi V3-judgedskip     3  1      1    553  2/3    6/9    6/6     0.3713
+makerspace-assi noskill           1  0      0   1046  3/3    8/9    6/6     0.2457
+makerspace-assi noskill           2  1      0    846  3/3    7/9    5/6     0.4136
+makerspace-assi noskill           3  0      0    819  3/3    9/9    6/6     0.2213
+makerspace-assi raw               1  0      0     23  3/3    1/9    2/6     0.0662
+makerspace-assi raw               2  0      0     23  3/3    1/9    3/6     0.0648
+makerspace-assi raw               3  0      0     23  3/3    1/9    3/6     0.0641
+volunteer-csv   C-current         1  1      1    246  9/9    1/2    7/7     0.3816
+volunteer-csv   C-current         2  1      1    228  9/9    2/2    7/7     0.383
+volunteer-csv   C-current         3  1      1    282  9/9    1/2    7/7     0.3753
+volunteer-csv   V2-nochecklist    1  1      1    206  9/9    1/2    7/7     0.3711
+volunteer-csv   V2-nochecklist    2  1      1    241  9/9    1/2    7/7     0.3921
+volunteer-csv   V2-nochecklist    3  1      1    274  9/9    1/2    7/7     0.3861
+volunteer-csv   V3-judgedskip     1  1      1    241  9/9    1/2    7/7     0.3812
+volunteer-csv   V3-judgedskip     2  1      1    321  9/9    2/2    7/7     0.4011
+volunteer-csv   V3-judgedskip     3  1      1    277  9/9    1/2    7/7     0.4001
+volunteer-csv   noskill           1  0      0    276  9/9    2/2    7/7     0.203
+volunteer-csv   noskill           2  0      0    298  9/9    2/2    6/7     0.2056
+volunteer-csv   noskill           3  2      0    291  9/9    2/2    7/7     0.606
+volunteer-csv   raw               1  0      0     15  9/9    1/2    7/7     0.0519
+volunteer-csv   raw               2  0      0     15  9/9    1/2    7/7     0.0616
+volunteer-csv   raw               3  0      0     15  9/9    1/2    7/7     0.0502
+
+per task and arm: mean A+B (range) | mean question rounds | mean facts elicited
+  lift-works-letter  raw              5.0 (5-5)  q 0.0  facts 0.0
+  lift-works-letter  noskill          6.0 (5-7)  q 1.0  facts 0.7
+  lift-works-letter  C-current        9.7 (9-11)  q 1.0  facts 4.7
+  lift-works-letter  V2-nochecklist  10.0 (10-10)  q 1.0  facts 5.3
+  lift-works-letter  V3-judgedskip   10.0 (10-10)  q 1.0  facts 5.3
+  makerspace-assista raw              4.0 (4-4)  q 0.0  facts 0.0
+  makerspace-assista noskill         11.0 (10-12)  q 0.3  facts 2.0
+  makerspace-assista C-current        8.0 (8-8)  q 1.0  facts 6.0
+  makerspace-assista V2-nochecklist   9.7 (8-12)  q 1.0  facts 7.0
+  makerspace-assista V3-judgedskip   10.7 (8-12)  q 1.0  facts 7.3
+  volunteer-csv      raw             10.0 (10-10)  q 0.0  facts 0.0
+  volunteer-csv      noskill         11.0 (11-11)  q 0.7  facts 0.3
+  volunteer-csv      C-current       10.3 (10-11)  q 1.0  facts 1.0
+  volunteer-csv      V2-nochecklist  10.0 (10-10)  q 1.0  facts 1.0
+  volunteer-csv      V3-judgedskip   10.3 (10-11)  q 1.0  facts 1.0
+total cost (list price): $15.74

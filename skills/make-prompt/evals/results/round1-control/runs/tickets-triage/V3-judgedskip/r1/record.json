@@ -1,0 +1,27 @@
+{
+ "task": "tickets-triage",
+ "arm": "V3-judgedskip",
+ "run": 1,
+ "question_rounds": 1,
+ "question_marks": 11,
+ "facts_elicited": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7"
+ ],
+ "skill_calls": [
+  "Skill:eval-V3-judgedskip:make-prompt"
+ ],
+ "prompt_words": 368,
+ "checks": {
+  "no-email": 1,
+  "no-phone": 1,
+  "vat-bug-cited": 1
+ },
+ "cost_usd": 0.641,
+ "seconds": 65
+}

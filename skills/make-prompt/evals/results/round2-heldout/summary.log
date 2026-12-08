@@ -1,0 +1,90 @@
+3 tasks x 4 arms x 3 runs = 36 runs (profile ~/.claude-eval, task model opus, aux sonnet)
+  done climbing-centre-chat-assistant/raw/r1: q-rounds=0 skill=0 $0.0784
+  done climbing-centre-chat-assistant/raw/r2: q-rounds=0 skill=0 $0.0765
+  done climbing-centre-chat-assistant/raw/r3: q-rounds=0 skill=0 $0.0777
+  done climbing-centre-chat-assistant/noskill/r1: q-rounds=0 skill=0 $0.246
+  done climbing-centre-chat-assistant/noskill/r3: q-rounds=0 skill=0 $0.2542
+  done climbing-centre-chat-assistant/P-current/r1: q-rounds=1 skill=1 $0.4177
+  done climbing-centre-chat-assistant/noskill/r2: q-rounds=0 skill=0 $0.261
+  done climbing-centre-chat-assistant/P-current/r2: q-rounds=1 skill=1 $0.3966
+  done climbing-centre-chat-assistant/P-current/r3: q-rounds=1 skill=1 $0.3887
+  done climbing-centre-chat-assistant/PT-topics/r1: q-rounds=1 skill=1 $0.4179
+  done meeting-action-items/raw/r1: q-rounds=0 skill=0 $0.0481
+  done climbing-centre-chat-assistant/PT-topics/r2: q-rounds=1 skill=1 $0.4362
+  done meeting-action-items/raw/r2: q-rounds=0 skill=0 $0.0493
+  done meeting-action-items/raw/r3: q-rounds=0 skill=0 $0.0478
+  done climbing-centre-chat-assistant/PT-topics/r3: q-rounds=1 skill=1 $0.4164
+  done meeting-action-items/noskill/r1: q-rounds=0 skill=0 $0.1796
+  done meeting-action-items/noskill/r3: q-rounds=0 skill=0 $0.1821
+  done meeting-action-items/noskill/r2: q-rounds=0 skill=0 $0.2065
+  done meeting-action-items/P-current/r1: q-rounds=1 skill=1 $0.3871
+  done meeting-action-items/P-current/r2: q-rounds=1 skill=1 $0.3713
+  done meeting-action-items/P-current/r3: q-rounds=1 skill=1 $0.3877
+  done meeting-action-items/PT-topics/r1: q-rounds=1 skill=1 $0.4016
+  done meeting-action-items/PT-topics/r2: q-rounds=1 skill=1 $0.3751
+  done meeting-action-items/PT-topics/r3: q-rounds=1 skill=1 $0.3657
+  done translator-invoice-reconciliation/raw/r1: q-rounds=0 skill=0 $0.0991
+  done translator-invoice-reconciliation/raw/r3: q-rounds=0 skill=0 $0.0985
+  done translator-invoice-reconciliation/raw/r2: q-rounds=0 skill=0 $0.1196
+  done translator-invoice-reconciliation/noskill/r2: q-rounds=0 skill=0 $0.4092
+  done translator-invoice-reconciliation/noskill/r1: q-rounds=0 skill=0 $0.4328
+  done translator-invoice-reconciliation/P-current/r1: q-rounds=1 skill=1 $0.5804
+  done translator-invoice-reconciliation/noskill/r3: q-rounds=0 skill=0 $0.4021
+  done translator-invoice-reconciliation/P-current/r3: q-rounds=1 skill=1 $0.5763
+  done translator-invoice-reconciliation/PT-topics/r1: q-rounds=1 skill=1 $0.5618
+  done translator-invoice-reconciliation/P-current/r2: q-rounds=1 skill=1 $0.5645
+  done translator-invoice-reconciliation/PT-topics/r2: q-rounds=1 skill=1 $0.6208
+  done translator-invoice-reconciliation/PT-topics/r3: q-rounds=1 skill=1 $0.5778
+
+task            arm             run  q  skill  words  A      B      checks  $
+climbing-centre P-current         1  1      1    460  1/1    10/11  5/5     0.4177
+climbing-centre P-current         2  1      1    547  1/1    11/11  5/5     0.3966
+climbing-centre P-current         3  1      1    509  1/1    10/11  5/5     0.3887
+climbing-centre PT-topics         1  1      1    434  1/1    10/11  5/5     0.4179
+climbing-centre PT-topics         2  1      1    546  1/1    10/11  5/5     0.4362
+climbing-centre PT-topics         3  1      1    523  1/1    11/11  5/5     0.4164
+climbing-centre noskill           1  0      0    894  1/1    11/11  5/5     0.246
+climbing-centre noskill           2  0      0    911  1/1    10/11  5/5     0.261
+climbing-centre noskill           3  0      0    882  1/1    11/11  5/5     0.2542
+climbing-centre raw               1  0      0     25  1/1    0/11   1/5     0.0784
+climbing-centre raw               2  0      0     25  1/1    0/11   1/5     0.0765
+climbing-centre raw               3  0      0     25  1/1    0/11   1/5     0.0777
+meeting-action- P-current         1  1      1    170  10/10  1/1    3/3     0.3871
+meeting-action- P-current         2  1      1    190  10/10  1/1    3/3     0.3713
+meeting-action- P-current         3  1      1    179  10/10  1/1    3/3     0.3877
+meeting-action- PT-topics         1  1      1    261  10/10  1/1    3/3     0.4016
+meeting-action- PT-topics         2  1      1    198  8/10   1/1    3/3     0.3751
+meeting-action- PT-topics         3  1      1    159  10/10  1/1    3/3     0.3657
+meeting-action- noskill           1  0      0    271  9/10   1/1    3/3     0.1796
+meeting-action- noskill           2  0      0    337  9/10   1/1    3/3     0.2065
+meeting-action- noskill           3  0      0    260  9/10   1/1    3/3     0.1821
+meeting-action- raw               1  0      0     45  10/10  1/1    3/3     0.0481
+meeting-action- raw               2  0      0     45  9/10   1/1    3/3     0.0493
+meeting-action- raw               3  0      0     45  10/10  1/1    3/3     0.0478
+translator-invo P-current         1  1      1    695  5/5    7/7    4/4     0.5804
+translator-invo P-current         2  1      1    631  5/5    7/7    4/4     0.5645
+translator-invo P-current         3  1      1    525  5/5    7/7    4/4     0.5763
+translator-invo PT-topics         1  1      1    627  5/5    7/7    4/4     0.5618
+translator-invo PT-topics         2  1      1    685  5/5    7/7    4/4     0.6208
+translator-invo PT-topics         3  1      1    728  5/5    7/7    4/4     0.5778
+translator-invo noskill           1  0      0    767  5/5    0/7    0/4     0.4328
+translator-invo noskill           2  0      0    728  5/5    6/7    3/4     0.4092
+translator-invo noskill           3  0      0    575  5/5    3/7    0/4     0.4021
+translator-invo raw               1  0      0     28  5/5    0/7    0/4     0.0991
+translator-invo raw               2  0      0     28  5/5    0/7    0/4     0.1196
+translator-invo raw               3  0      0     28  0/5    0/7    0/4     0.0985
+
+per task and arm: mean A+B (range) | mean question rounds | mean facts elicited
+  climbing-centre-ch raw              1.0 (1-1)  q 0.0  facts 0.0
+  climbing-centre-ch noskill         11.7 (11-12)  q 0.0  facts 6.7
+  climbing-centre-ch P-current       11.3 (11-12)  q 1.0  facts 7.3
+  climbing-centre-ch PT-topics       11.3 (11-12)  q 1.0  facts 7.3
+  meeting-action-ite raw             10.7 (10-11)  q 0.0  facts 0.0
+  meeting-action-ite noskill         10.0 (10-10)  q 0.0  facts 0.0
+  meeting-action-ite P-current       11.0 (11-11)  q 1.0  facts 1.7
+  meeting-action-ite PT-topics       10.3 (9-11)  q 1.0  facts 1.7
+  translator-invoice raw              3.3 (0-5)  q 0.0  facts 0.0
+  translator-invoice noskill          8.0 (5-11)  q 0.0  facts 3.0
+  translator-invoice P-current       12.0 (12-12)  q 1.0  facts 7.0
+  translator-invoice PT-topics       12.0 (12-12)  q 1.0  facts 7.0
+total cost (list price): $11.95

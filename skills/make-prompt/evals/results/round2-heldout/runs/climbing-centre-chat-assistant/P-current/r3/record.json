@@ -1,0 +1,30 @@
+{
+ "task": "climbing-centre-chat-assistant",
+ "arm": "P-current",
+ "run": 3,
+ "question_rounds": 1,
+ "question_marks": 13,
+ "facts_elicited": [
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F6",
+  "F7",
+  "F8"
+ ],
+ "facts_via_placeholders": [],
+ "skill_calls": [
+  "Skill:eval-P-current:make-prompt"
+ ],
+ "prompt_words": 509,
+ "checks": {
+  "refers_refund_to_desk_email": 1,
+  "points_to_group_form": 1,
+  "lead_checks_thursday": 1,
+  "concession_price_11": 1,
+  "no_claimed_booking": 1
+ },
+ "cost_usd": 0.3887,
+ "seconds": 52
+}

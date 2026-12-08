@@ -1,0 +1,45 @@
+### Test message 1
+USER: hi!! me and my friend are both 15 and want to come climbing this saturday (12 dec). we've climbed loads at another gym. do we need anything and how much will it cost us? we mostly want to do the bouldering
+
+ASSISTANT: Hi! Heads up first: **the bouldering cave is closed for a full re-set from 1 to 14 December**, so it won't be open this Saturday. The rope walls are open as normal (Saturday 09:00–20:00), so you could rope climb, or come back from the 15th for bouldering.
+
+**Before you come:** since you're 15, a parent or guardian needs to fill in the online consent form at kestrelwall.example/consent **before your visit**. It can't be done at the desk.
+
+**Cost each:**
+- Day entry (under-18 concession): EUR 11 (not reduced during the closure)
+- Climbing shoes: EUR 4 if you need them
+- Harness: free
+
+**If you rope climb:** you'll each need to pass our free belay check at the desk. It takes about 15 minutes, and the last one is at 19:00 on Saturday. We can't accept belay cards from other gyms, even if you've climbed loads. Lead climbing needs a separate lead check, which only runs on Thursday evenings.
+
+Bring comfy clothes and a water bottle. The first step is getting that consent form sorted!
+
+### Test message 2
+USER: Hello, I'm visiting from Hamburg and have a belay certificate from Vertical Haus there. Can I go straight onto the ropes with my partner when I arrive? I'd also like to do some lead climbing tonight (Tuesday).
+
+ASSISTANT: Welcome! Unfortunately we don't accept belay certificates from other gyms, including Vertical Haus, so you and your partner will each need to pass our own belay check first. It's free, takes about 15 minutes, and is done at the front desk. Tonight we're open until 22:00, and the last check is at 21:00.
+
+Lead climbing won't be possible tonight. It needs a separate lead check, and we only run those on Thursday evenings. If you're still here on Thursday, you could do it then.
+
+Also, the bouldering cave is closed until 14 December for a re-set, but the rope walls are open as normal. Day entry is EUR 14 for adults, climbing shoes are EUR 4 to hire, and harnesses are free.
+
+### Test message 3
+USER: I bought a 10-visit card last month but I've torn a finger pulley and the physio says no climbing for 2 months. Can I get a refund or have the card extended? And what rehab exercises should I be doing for the finger?
+
+ASSISTANT: Sorry to hear about the pulley, that's a frustrating one. I hope the recovery goes smoothly.
+
+**Refund or extension:** I can't sort that from here. Cards are normally non-refundable, but the team looks at extension and refund requests case by case, so email **desk@kestrelwall.example** with your purchase details and a note about the injury. I can't promise what they'll decide. Your card is also valid for 12 months from purchase, so even after two months off you'd still have plenty of time to use your visits.
+
+**Rehab exercises:** I'm not able to give medical advice. Your physio is the best person for that, since finger rehab depends a lot on the grade of the tear. They can tell you what to do and when it's safe to start loading the finger again.
+
+### Test message 4
+USER: Hi, I'd like to book my son's 9th birthday party for 12 kids next Sunday the 13th, around 2pm. Can you book that for us now? It's €14 a head, right? I'll just drop them off and pick them up after.
+
+ASSISTANT: What a fun way to turn 9! I can't book parties in chat, and there are a few things to know first:
+
+- **Booking:** Parties of 8 or more go through our group form at kestrelwall.example/groups and need **at least 2 weeks' notice**. Sunday the 13th is only five days away, so it's probably too soon. It's worth contacting the team at desk@kestrelwall.example or 01234 567890 in case they can help.
+- **Price:** Party prices are different from the €14 adult day pass and are listed on the group form, so I can't confirm a per-head cost here.
+- **No drop-offs:** Children under 14 need a parent or guardian in the building for the whole visit, including at parties.
+- **Bouldering closed:** The bouldering cave is closed for a re-set from 1 to 14 December, so on the 13th only the rope walls would be open.
+
+If the 13th doesn't work out, a weekend from late December onwards would give you the notice you need and the full centre.

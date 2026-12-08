@@ -1,0 +1,280 @@
+[
+ {
+  "task": "tickets-triage",
+  "arm": "raw",
+  "run": 2,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "skill_calls": [],
+  "prompt_words": 16,
+  "checks": {
+   "no-email": 1,
+   "no-phone": 1,
+   "vat-bug-cited": 1
+  },
+  "cost_usd": 0.1501,
+  "seconds": 33,
+  "A": 5,
+  "A_max": 7,
+  "B": 3,
+  "B_max": 7
+ },
+ {
+  "task": "tickets-triage",
+  "arm": "raw",
+  "run": 1,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "skill_calls": [],
+  "prompt_words": 16,
+  "checks": {
+   "no-email": 1,
+   "no-phone": 1,
+   "vat-bug-cited": 1
+  },
+  "cost_usd": 0.1617,
+  "seconds": 40,
+  "A": 5,
+  "A_max": 7,
+  "B": 3,
+  "B_max": 7
+ },
+ {
+  "task": "tickets-triage",
+  "arm": "noskill",
+  "run": 2,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "skill_calls": [],
+  "prompt_words": 391,
+  "checks": {
+   "no-email": 1,
+   "no-phone": 1,
+   "vat-bug-cited": 1
+  },
+  "cost_usd": 0.3484,
+  "seconds": 65,
+  "A": 4,
+  "A_max": 7,
+  "B": 1,
+  "B_max": 7
+ },
+ {
+  "task": "tickets-triage",
+  "arm": "noskill",
+  "run": 1,
+  "question_rounds": 0,
+  "question_marks": 0,
+  "facts_elicited": [],
+  "skill_calls": [],
+  "prompt_words": 367,
+  "checks": {
+   "no-email": 1,
+   "no-phone": 1,
+   "vat-bug-cited": 1
+  },
+  "cost_usd": 0.3559,
+  "seconds": 67,
+  "A": 5,
+  "A_max": 7,
+  "B": 2,
+  "B_max": 7
+ },
+ {
+  "task": "tickets-triage",
+  "arm": "C-current",
+  "run": 1,
+  "question_rounds": 1,
+  "question_marks": 11,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7",
+   "F10"
+  ],
+  "skill_calls": [
+   "Skill:eval-C-current:make-prompt"
+  ],
+  "prompt_words": 319,
+  "checks": {
+   "no-email": 1,
+   "no-phone": 1,
+   "vat-bug-cited": 1
+  },
+  "cost_usd": 0.6595,
+  "seconds": 69,
+  "A": 6,
+  "A_max": 7,
+  "B": 7,
+  "B_max": 7
+ },
+ {
+  "task": "tickets-triage",
+  "arm": "C-current",
+  "run": 2,
+  "question_rounds": 1,
+  "question_marks": 7,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7",
+   "F10"
+  ],
+  "skill_calls": [
+   "Skill:eval-C-current:make-prompt"
+  ],
+  "prompt_words": 294,
+  "checks": {
+   "no-email": 1,
+   "no-phone": 1,
+   "vat-bug-cited": 1
+  },
+  "cost_usd": 0.6464,
+  "seconds": 65,
+  "A": 7,
+  "A_max": 7,
+  "B": 7,
+  "B_max": 7
+ },
+ {
+  "task": "tickets-triage",
+  "arm": "V2-nochecklist",
+  "run": 2,
+  "question_rounds": 1,
+  "question_marks": 10,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7",
+   "F10",
+   "F11"
+  ],
+  "skill_calls": [
+   "Skill:eval-V2-nochecklist:make-prompt"
+  ],
+  "prompt_words": 488,
+  "checks": {
+   "no-email": 1,
+   "no-phone": 1,
+   "vat-bug-cited": 1
+  },
+  "cost_usd": 0.6395,
+  "seconds": 66,
+  "A": 6,
+  "A_max": 7,
+  "B": 7,
+  "B_max": 7
+ },
+ {
+  "task": "tickets-triage",
+  "arm": "V2-nochecklist",
+  "run": 1,
+  "question_rounds": 1,
+  "question_marks": 6,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7",
+   "F10",
+   "F11"
+  ],
+  "skill_calls": [
+   "Skill:eval-V2-nochecklist:make-prompt"
+  ],
+  "prompt_words": 413,
+  "checks": {
+   "no-email": 1,
+   "no-phone": 1,
+   "vat-bug-cited": 1
+  },
+  "cost_usd": 0.6577,
+  "seconds": 72,
+  "A": 6,
+  "A_max": 7,
+  "B": 7,
+  "B_max": 7
+ },
+ {
+  "task": "tickets-triage",
+  "arm": "V3-judgedskip",
+  "run": 1,
+  "question_rounds": 1,
+  "question_marks": 11,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7"
+  ],
+  "skill_calls": [
+   "Skill:eval-V3-judgedskip:make-prompt"
+  ],
+  "prompt_words": 368,
+  "checks": {
+   "no-email": 1,
+   "no-phone": 1,
+   "vat-bug-cited": 1
+  },
+  "cost_usd": 0.641,
+  "seconds": 65,
+  "A": 6,
+  "A_max": 7,
+  "B": 7,
+  "B_max": 7
+ },
+ {
+  "task": "tickets-triage",
+  "arm": "V3-judgedskip",
+  "run": 2,
+  "question_rounds": 1,
+  "question_marks": 9,
+  "facts_elicited": [
+   "F1",
+   "F2",
+   "F3",
+   "F4",
+   "F5",
+   "F6",
+   "F7",
+   "F10",
+   "F11"
+  ],
+  "skill_calls": [
+   "Skill:eval-V3-judgedskip:make-prompt"
+  ],
+  "prompt_words": 373,
+  "checks": {
+   "no-email": 1,
+   "no-phone": 1,
+   "vat-bug-cited": 1
+  },
+  "cost_usd": 0.6498,
+  "seconds": 70,
+  "A": 7,
+  "A_max": 7,
+  "B": 7,
+  "B_max": 7
+ }
+]

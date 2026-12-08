@@ -1,0 +1,25 @@
+{
+ "task": "meeting-action-items",
+ "arm": "P-current",
+ "run": 1,
+ "question_rounds": 1,
+ "question_marks": 1,
+ "facts_elicited": [
+  "F2",
+  "F1"
+ ],
+ "facts_via_placeholders": [
+  "F1"
+ ],
+ "skill_calls": [
+  "Skill:eval-P-current:make-prompt"
+ ],
+ "prompt_words": 170,
+ "checks": {
+  "beam_calcs_due_11_nov": 1,
+  "fee_proposal_due_30_nov": 1,
+  "plotter_due_20_nov": 1
+ },
+ "cost_usd": 0.3871,
+ "seconds": 33
+}

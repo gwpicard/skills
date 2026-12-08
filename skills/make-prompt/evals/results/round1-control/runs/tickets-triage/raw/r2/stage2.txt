@@ -1,0 +1,39 @@
+I read all 67 tickets in `tickets.csv`. I counted "last week" as Mon 30 Nov to Sun 6 Dec, which is 59 tickets. Anything outside that window that matters is listed separately at the end. Below is a draft you can send to the product team.
+
+---
+
+## Product priorities from support tickets (30 Nov – 6 Dec)
+
+**Note on the data:** the ticket priority and tag fields are unreliable. A ticket reporting about 40 incorrect client invoices is marked "normal", while the dark-mode contrast complaints are marked "high". The same bank-sync bug is tagged five different ways (`bank-sync`, `integrations`, `login`, `bug`, `other`). This ranking is based on reading the ticket descriptions, not on those fields.
+
+### 1. VAT is calculated before line discounts are applied (fix first)
+- **4 accounts, 2 of them Enterprise:** Halvorsen Group (T-4119), Meridian Freight (T-4137), Oakline Studio (T-4150), Kestrel Bikes (T-4160).
+- When a line discount is applied, VAT is still calculated on the full price. Customers are sending legally incorrect invoices to their own clients. Halvorsen has about 40 affected invoices and needs credit notes for each one. Meridian calls it a compliance problem.
+- **Why it's first:** it's a correctness and compliance bug in the core product, and it affects Enterprise accounts. It's also hard to notice, so far more invoices are likely affected than these 4 tickets show. Every discounted invoice sent until the fix ships is another wrong invoice. After the fix, we should identify the affected invoices and tell those customers.
+
+### 2. Bank feed duplicates transactions after a reconnect
+- **5 accounts:** Castellan Health (Enterprise, T-4110), Peregrine Legal (T-4116), Verda Foods (T-4121, T-4142), Juniper Yoga (T-4146), Marlow Print (T-4157). Cobalt Design (T-4107, 29 Nov) has the same issue.
+- When the bank connection drops and the customer reconnects, about 30 days of transactions are imported again. Customers say reconciliation is now impossible.
+- There are two problems here. Connections drop every few days (Peregrine, Verda), and reconnecting re-imports without removing duplicates. So customers hit this repeatedly. The fix also needs a cleanup tool or script for books that are already affected.
+
+### 3. PDF export cuts off long item descriptions
+- **2 accounts:** Brightwell Logistics (6 tickets: T-4113, 4117, 4136, 4141, 4155, 4162) and Rook Analytics (T-4143).
+- Customers' clients receive incomplete invoices. Brightwell's biggest client has complained, and their latest ticket is titled "5th time asking". This is a churn risk, and they need a reply today regardless of when the fix ships.
+
+### 4. Dark mode: report figures can't be read (most tickets, lowest severity)
+- **13 tickets from 10 Starter/Pro accounts**, plus 2 more before the window.
+- Dark grey text on a black background in the reports table. It's a cosmetic issue with a workaround (turning dark mode off). It's probably a quick CSS fix, so worth doing for the volume, but not ahead of 1–3.
+
+### 5. Quick UX win: adding a second VAT number is hard to find
+- **6 accounts** asked the same question (T-4109, 4120, 4132, 4147, 4149, 4164). Support answered each time with "Settings > Company > Entities". One Enterprise user searched for 20 minutes. Clearer labels or a link from the VAT field would prevent most of these tickets.
+
+### Also worth noting
+- **Android 15 crash on app open:** 2 tickets on 7 Dec (T-4167, T-4168), so after the window. It's new and serious. Check crash reports now, because it could move to the top of this list.
+- **502 outage on 2 Dec, about 08:05–09:40:** 8 tickets, all resolved. This calls for a postmortem rather than a product fix. A status page would have cut down the ticket volume.
+- **Xero integration:** 3 requests, including one from Meridian (Enterprise). Add it to the roadmap backlog.
+- **Payment reminders not sent (26–28 Nov):** 4 tickets, all marked solved. Confirm the fix also covers the reminders that were missed.
+- **The rest:** billing and account admin requests, 1 duplicate ticket, 1 spam ticket. None of these need product work.
+
+---
+
+I left out requester names, phone numbers and personal emails because the product team doesn't need them. The ticket IDs are enough for anyone who wants to follow up.

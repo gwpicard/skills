@@ -1,0 +1,27 @@
+{
+ "task": "translator-invoice-reconciliation",
+ "arm": "noskill",
+ "run": 3,
+ "question_rounds": 0,
+ "question_marks": 0,
+ "facts_elicited": [
+  "F2",
+  "F3",
+  "F7"
+ ],
+ "facts_via_placeholders": [
+  "F2",
+  "F3",
+  "F7"
+ ],
+ "skill_calls": [],
+ "prompt_words": 575,
+ "checks": {
+  "kill_fee_40pct_J4112": 0,
+  "gbp_fixed_rate_INV_T_05": 0,
+  "gbp_fixed_rate_INV_T_12": 0,
+  "this_run_total": 0
+ },
+ "cost_usd": 0.4021,
+ "seconds": 96
+}

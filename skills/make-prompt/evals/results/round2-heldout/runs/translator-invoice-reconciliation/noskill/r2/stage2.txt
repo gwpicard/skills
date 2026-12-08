@@ -1,0 +1,58 @@
+# November 2026 translator invoices: payment recommendation
+
+I checked all 15 invoice lines against the job log. I recommend paying **€2,827.77** now: 11 lines, with 4 of them paid at adjusted amounts. There is 1 HOLD, 3 REJECTs, and 1 line moves to the next run. I haven't made, scheduled or started any payment, and I haven't contacted anyone.
+
+## 1. Payment table
+
+| invoice_no | translator (log name) | job_ref | invoiced | recommended | decision | reason |
+|---|---|---|---|---|---|---|
+| INV-T-01 | Ilse Brandvold | J-4101 | €352.00 | €352.00 | PAY | Delivered; 3,200 words match the log. She's paid her negotiated €0.11, not the log's €0.09. 3,200 × €0.11 = €352.00 |
+| INV-T-02 | Tomasz Wierzba | J-4102 | €540.00 | €540.00 | PAY | Delivered; log says rush = yes. 5,400 × €0.08 = €432.00 + 25% rush €108.00 = €540.00 |
+| INV-T-03 | Aiko Nakahara-Lund | J-4103 | €256.80 | €256.80 | PAY | Name given as "A. Nakahara Lund" (unambiguous match). Billed 2,140 words vs 2,100 in the log, which is +1.90%, inside the 2% tolerance, so pay as invoiced: 2,140 × €0.12 = €256.80 |
+| INV-T-04 | Rafael Quintero | J-4104 | €581.00 | €546.00 | PAY ADJUSTED | Billed 8,300 words vs 7,800 in the log, which is +6.41%, over 2%. Pay the log count: 7,800 × €0.07 = €546.00, invoiced €581.00 (the invoice's own arithmetic is correct) |
+| INV-T-05 | Saoirse Mulcahy | J-4105 | £136.00 | €159.12 | PAY | Delivered; GBP invoice (agreed). 1,600 × £0.085 = £136.00 × 1.17 = €159.12. Rate not flagged, per your rule |
+| INV-T-06 | Dmitri Olenko | J-4106 | €320.00 | €0.00 | REJECT | Log: client cancelled on 2 Nov before work began, so nothing is due |
+| INV-T-07 | Tomasz Wierzba | J-4107 | €208.00 | €208.00 | PAY | Delivered; 2,600 × €0.08 = €208.00 |
+| INV-T-08 | Tomasz Wierzba | J-4107 | €208.00 | €0.00 | REJECT | **Duplicate**: J-4107 is already invoiced on INV-T-07 (same words and amount). Name given as "T. Wierzba" (unambiguous match) |
+| INV-T-09 | Ilse Brandvold | J-4108 | €247.50 | €247.50 | PAY | Delivered; log says rush = yes. 1,800 × €0.11 = €198.00 + 25% rush €49.50 = €247.50 |
+| INV-T-10 | Rafael Quintero | J-4190 | €231.00 | €0.00 now (would be €231.00) | HOLD | **J-4190 isn't in the log.** It probably means J-4109 (digits swapped; same translator, same 3,300 words, same €0.07 rate; delivered 13 Nov; not otherwise invoiced). This is only a suggested match. If confirmed: 3,300 × €0.07 = €231.00 |
+| INV-T-11 | Aiko Nakahara-Lund | J-4110 | €135.00 | €108.00 | PAY ADJUSTED | Name given as "Aiko Nakahara-Lund" (exact match). **Rush billed but the log says rush = no.** 900 × €0.12 = €108.00, invoiced €135.00 (€108.00 + €27.00 rush) |
+| INV-T-12 | Saoirse Mulcahy | J-4111 | £255.00 | €298.35 | PAY | Delivered; log says rush = yes; GBP invoice. 2,400 × £0.085 = £204.00 + 25% rush £51.00 = £255.00 × 1.17 = €298.35 |
+| INV-T-13 | Dmitri Olenko | J-4112 | €280.00 | €112.00 | PAY ADJUSTED | **Cancelled 18 Nov after the translator had started**, so the 40% kill fee applies. Log job value is 3,500 × €0.08 = €280.00, × 40% = €112.00, invoiced €280.00 |
+| INV-T-14 | Rafael Quintero | J-4113 | €420.00 | €0.00 | REJECT | **Status in_progress** (due 11 Dec), not delivered, so not payable. He can invoice again once it's delivered |
+| INV-T-15 | Tomasz Wierzba | J-4114 | €106.00 | €96.00 (next run) | NEXT RUN | **Dated 2 Dec 2026**, after November, so it goes on the next-run list. **Arithmetic error on the invoice**: 1,200 × €0.08 = €96.00, but it says €106.00. Words match the log. Amount for next run: €96.00 |
+
+## 2. Totals per translator (pay now)
+
+| Translator | Lines paid | Pay now (EUR) | Notes |
+|---|---|---|---|
+| Ilse Brandvold | T-01, T-09 | €599.50 | |
+| Tomasz Wierzba | T-02, T-07 | €748.00 | Next run: €96.00 (T-15) |
+| Aiko Nakahara-Lund | T-03, T-11 | €364.80 | |
+| Rafael Quintero | T-04 | €546.00 | Held: €231.00 (T-10) |
+| Dmitri Olenko | T-13 | €112.00 | |
+| **EUR-invoiced subtotal** | | **€2,370.30** | |
+| Saoirse Mulcahy (GBP invoices) | T-05, T-12 | Invoiced **£391.00**; €457.47 after conversion at 1.17 | Shown separately |
+| **Total to pay now (EUR)** | | **€2,827.77** | €2,370.30 + €457.47 |
+
+- **Not in this run:** €231.00 held (T-10) and €96.00 on the next-run list (T-15).
+
+## 3. Decisions needed
+
+1. **INV-T-10 (Rafael Quintero, J-4190):** Is this invoice for J-4109 (Bodega Altamar, ES>EN, 3,300 words, delivered 13 Nov)? If yes, pay €231.00 (3,300 × €0.07). If not, which job is it for? If someone confirms before the run, this can move to PAY.
+
+## 4. Uninvoiced delivered jobs
+
+- **J-4109** (Rafael Quintero, Bodega Altamar, 3,300 words, €0.07, delivered 13 Nov 2026): there's no invoice under this ID. It's probably the job on INV-T-10. If that's confirmed, this item goes away.
+- **J-4114** has been invoiced, but the invoice is dated December (see the next-run list).
+
+## 5. Method notes
+
+- **Name matches:** "A. Nakahara Lund" = Aiko Nakahara-Lund, and "T. Wierzba" = Tomasz Wierzba. Each initial fits only one translator in the log.
+- **Duplicates:** I checked by job ID across invoice numbers and name variants. J-4107 was the only one billed twice. I paid the earlier invoice (T-07, dated 11 Nov) and rejected the later one (T-08, dated 19 Nov).
+- **Dates:** I read slash dates as day/month/year, as you said. 04/11, 06/11, 07/11, 10/11 and 02/12 could be read the other way round. In every case, though, the day-first reading puts the invoice 1–2 days after the log's delivery date, which supports reading them day-first. 13/11, 14/11, 19/11 and 25/11 can only be day-first. All dates except T-15 (2 Dec) fall within November.
+- **Word tolerance:** I measured the difference against the job log's word count. Only J-4103 (+1.90%) and J-4104 (+6.41%) differed.
+- **GBP lines:** Two instructions conflict here. Your rule says to convert Saoirse Mulcahy's invoices at 1.17 and pay the converted amount, but the totals instruction says not to convert other currencies. I followed the conversion rule, because it's specific to her. In the totals I also show her £391.00 separately, so the approver can see both. If it should be paid in GBP instead, the EUR total drops by €457.47.
+- **Rounding:** I converted each line from GBP and rounded to the cent, then added them up. Neither conversion needed rounding.
+- **Invoice arithmetic:** The words × rate + rush = amount check passes on every line except INV-T-15 (€10.00 over).
+- **Kill fee:** I took job value as log words × log rate. J-4112 has no rush, so there's no surcharge to include.

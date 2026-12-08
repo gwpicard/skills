@@ -1,0 +1,19 @@
+| Owner | Task | Due Date |
+|---|---|---|
+| Lucía Ferrante | Circulate the meeting notes | 2026-11-04 |
+| Owen Strachan | Send revised Marsh Lane north elevations to the planning officer | 2026-11-06 |
+| Priya Raman | Send updated Corran Street programme to the client | 2026-11-06 |
+| Lucía Ferrante | Chase Fenwright Structures for Corran Street beam calcs | 2026-11-11 |
+| Benedikt Aalto | Renew the plotter service contract | 2026-11-19 |
+| Lucía Ferrante | Update the Tidewell Primary fee proposal for the extra classroom block | 2026-11-30 |
+| Benedikt Aalto | Look into CPD sessions for next year | None stated |
+
+**Notes**
+- **Meeting date:** Wednesday 4 November 2026, taken from the header of the notes.
+- **"Friday"** is read as 2026-11-06, the Friday of the same week.
+- **"Before next Wednesday's meeting"** could mean 2026-11-11 or 2026-11-18, because the meeting itself was on a Wednesday. I used 2026-11-11, the next weekly meeting. Strictly, "before" means the calls should happen before that meeting starts.
+- **Plotter contract:** it lapses on 2026-11-20 and Benedikt said he'd renew it "before then," so I used 2026-11-19.
+- **Priya's programme:** the due date moved from Monday 9 Nov to Friday 6 Nov because she is away from 9 Nov.
+- **Tidewell fee proposal:** this moved from Priya to Lucía, with the same "end of the month" deadline.
+- **Left out:** the brick and slate samples, which were dropped because the client had already chosen the brick. Also the Corran Street site visit, which Benedikt had already booked for the 12th.
+- Today is 2026-12-08, so every dated item is now past its due date.

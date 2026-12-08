@@ -1,0 +1,18 @@
+*Product weekly: top 3 fixes (tickets from Mon 30 Nov to Sun 6 Dec)*
+
+*1. VAT calculated before line discounts*
+When a line has a discount, VAT is still charged on the full price, so invoice totals are wrong. It ranks first because the money amounts are wrong and two Enterprise accounts are affected. One of them has already sent about 40 wrong invoices and needs credit notes, and another calls it a compliance problem.
+- Accounts (4): Halvorsen Group (Ent), Meridian Freight (Ent), Oakline Studio, Kestrel Bikes
+- Tickets: T-4119, T-4137, T-4150, T-4160
+
+*2. Bank reconnect duplicates transactions*
+After a bank feed drops and is reconnected, the last ~30 days of transactions are imported again. Customers' books are corrupted and they can't reconcile. One Enterprise account is affected, it touches the most accounts, and it's still happening.
+- Accounts (6): Castellan Health (Ent), Cobalt Design, Peregrine Legal, Verda Foods, Juniper Yoga, Marlow Print
+- Tickets: T-4107, T-4110, T-4116, T-4121, T-4142, T-4146, T-4157
+
+*3. Can't find where to add a second entity or VAT number*
+Customers can't find Settings > Company > Entities. Each case needed an agent and a help article, and one Enterprise customer searched settings for 20 minutes. Six accounts asked in one week, including one Enterprise account.
+- Accounts (6): Halvorsen Group (Ent), Tamsin & Co, Oakline Studio, Willow Vets, Marlow Print, Tidewater Surf
+- Tickets: T-4109, T-4120, T-4132, T-4147, T-4149, T-4164
+
+_Known issue: low contrast in the reports table in dark mode is already scheduled for next sprint._
